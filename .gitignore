@@ -52,3 +52,10 @@ recordings/*
 
 # run logs with viewers' usernames
 scripts/ig/*.jsonl
+
+# fonts kept in a video folder but loaded at start-up by src/series/pcl (every render needs them)
+!public/pcl/
+public/pcl/*
+!public/pcl/team-mystery/
+public/pcl/team-mystery/*
+!public/pcl/team-mystery/fonts/

@@ -4,7 +4,7 @@ This repo is the **workshop**: everything needed to make a new video with Claude
 
 ## First time
 
-Needs Linux x86-64 with `git`, `node` 20+, `python3` (with `python3-venv`), `curl`, `xz`, and Claude Code.
+Needs Linux x86-64 with `git`, `node` 20+, `python3`, `curl`, `xz`, and Claude Code.
 
 ```bash
 git clone git@github.com:nishadshanid/danish.git Videos
@@ -42,7 +42,7 @@ The package versions are pinned in `scripts/setup/requirements-*.txt` (taken fro
 
 ## What is in the repo
 
-`CLAUDE.md`, `docs/`, `.claude/skills/`, `claude-memory/`, `src/` (engine, scenes, every story JSON), `scripts/`, `characters/` and `logo/` (Danish and Jack art), `public/fonts`, `public/brand`, `public/characters`, `public/audio/sfx`, `public/movies/platforms`, the two reusable voice pieces for the YouTube version (`recordings/dd-incursion-subscribe.m4a`, `recordings/chibi-tb-youtube.wav`), and the source of the two sites in `site/`.
+`CLAUDE.md`, `docs/`, `.claude/skills/`, `claude-memory/`, `src/` (engine, scenes, every story JSON), `scripts/`, `characters/` and `logo/` (Danish and Jack art), `public/fonts`, `public/brand`, `public/characters`, `public/audio/sfx`, `public/movies/platforms`, the PCL fonts, the two reusable voice pieces for the YouTube version (`recordings/dd-incursion-subscribe.m4a`, `recordings/chibi-tb-youtube.wav`), and the source of the two sites in `site/`.
 
 ## What is not
 

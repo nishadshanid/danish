@@ -7,7 +7,7 @@
 #   bash scripts/setup.sh --save-memory   copy Claude's memory notes back into claude-memory/ (run before a commit)
 #   bash scripts/setup.sh --load-memory   overwrite Claude's memory notes with claude-memory/ (after a git pull)
 #
-# Needs: node 20+, npm, python3 with the venv module, curl, tar, xz.
+# Needs: node 20+, npm, python3, curl, tar, xz.
 # Safe to run again: finished steps are skipped.
 set -euo pipefail
 
@@ -37,7 +37,15 @@ say() { printf '\n== %s\n' "$*"; }
 for c in node npm python3 curl tar xz; do
   command -v "$c" >/dev/null || { echo "missing: $c (install it and run again)"; exit 1; }
 done
-python3 -c 'import venv, ensurepip' 2>/dev/null || { echo "missing: python3-venv (sudo apt install python3-venv)"; exit 1; }
+
+# Make a virtualenv with pip in it. Debian/Ubuntu ship python3 without ensurepip unless python3-venv is
+# installed; in that case build the venv bare and fetch pip with get-pip.py.
+mkvenv() {
+  python3 -m venv "$1" 2>/dev/null && [ -x "$1/bin/pip" ] && return 0
+  rm -rf "$1"
+  python3 -m venv --without-pip "$1"
+  curl -fsSL https://bootstrap.pypa.io/get-pip.py | "$1/bin/python" - --quiet
+}
 
 say "node packages"
 [ -d node_modules/remotion ] || npm ci
@@ -48,7 +56,7 @@ mkdir -p tools
 PIPENV="$ROOT/tools/.pipenv"
 pip_target() {  # pip_target <folder> <requirements file>
   if [ -d "$1" ] && [ -n "$(ls -A "$1" 2>/dev/null)" ]; then echo "$1 already there"; return; fi
-  [ -x "$PIPENV/bin/pip" ] || python3 -m venv "$PIPENV"
+  [ -x "$PIPENV/bin/pip" ] || mkvenv "$PIPENV"
   "$PIPENV/bin/pip" install --quiet --upgrade pip
   # Exact versions first; if this Python is too new or old for them, fall back to the newest ones.
   "$PIPENV/bin/pip" install --quiet --target "$1" -r "$2" || {
@@ -61,8 +69,8 @@ pip_target() {  # pip_target <folder> <requirements file>
 say "ffmpeg (full static build; Remotion's own ffmpeg lacks filters)"
 if [ ! -x tools/ffmpeg/ffmpeg ]; then
   tmp="$(mktemp -d)"
-  curl -fL -o "$tmp/ff.tar.xz" https://johnvansickle.com/ffmpeg/old-releases/ffmpeg-7.0.2-amd64-static.tar.xz \
-    || curl -fL -o "$tmp/ff.tar.xz" https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+  curl -fL -o "$tmp/ff.tar.xz" https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz \
+    || curl -fL -o "$tmp/ff.tar.xz" https://johnvansickle.com/ffmpeg/old-releases/ffmpeg-7.0.2-amd64-static.tar.xz
   mkdir -p tools/ffmpeg && tar -xJf "$tmp/ff.tar.xz" -C tools/ffmpeg --strip-components=1
   rm -rf "$tmp"
 fi
@@ -88,7 +96,7 @@ if [ "$LITE" = 0 ]; then
 
   say "tts-venv: torch + Malayalam Whisper for the clean-take skill (large download)"
   if [ ! -x tools/tts-venv/bin/python ]; then
-    python3 -m venv tools/tts-venv
+    mkvenv tools/tts-venv
     tools/tts-venv/bin/pip install --quiet --upgrade pip
     tools/tts-venv/bin/pip install --extra-index-url https://download.pytorch.org/whl/cpu -r "$REQ/requirements-tts-venv.txt" || {
       echo "pinned versions failed, installing current versions of the main packages instead"
