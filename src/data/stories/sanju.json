@@ -1,0 +1,339 @@
+{
+  "id": "sanju",
+  "seriesTitle": "Tribute",
+  "title": "Sanju Samson",
+  "transitionSec": 0.3,
+  "transition": "dissolve",
+  "platform": "youtube",
+  "grade": {
+    "warm": 0.5,
+    "leak": 0.3,
+    "vignette": 0.8
+  },
+  "audio": {
+    "narration": "audio/narration-sanju.wav",
+    "bgm": "audio/bgm-sanju.wav",
+    "bgmVolume": 0.75,
+    "bgmDuckedVolume": 0.2,
+    "duckDb": -9,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.35
+    }
+  },
+  "shots": [
+    {
+      "scene": "keralaToWorld",
+      "durationSec": 4.5,
+      "props": {
+        "raysAt": 1.4
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമ്മുടെ കേരളത്തിൽ നിന്ന് ലോകം മുഴുവൻ അറിയപ്പെടുന്ന ഒരാൾ ആരാണെന്നാണ് നിങ്ങൾ കരുതുന്നത്?"
+    },
+    {
+      "scene": "guessFaces",
+      "durationSec": 4.5,
+      "props": {
+        "lalAt": 0.2,
+        "mamAt": 1.59,
+        "qAt": 3.1
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമ്മുടെ ലാലേട്ടനാണോ? അതോ നമ്മുടെ മമ്മൂക്കയാണോ? അതോ വേറെ മറ്റാരെങ്കിലും?"
+    },
+    {
+      "scene": "guessFaces",
+      "durationSec": 2.5,
+      "props": {
+        "tease": true
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "എനിക്ക് തോന്നുന്നത് മറ്റൊരാളാണ്..."
+    },
+    {
+      "scene": "heroReveal",
+      "durationSec": 2.5,
+      "props": {
+        "slamAt": 0.25
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "സഞ്ജു സാംസൺ!"
+    },
+    {
+      "scene": "riseFromCoast",
+      "durationSec": 4.5,
+      "props": {
+        "topAt": 0.6
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "തിരുവനന്തപുരം വിഴിഞ്ഞത്തുനിന്ന് ക്രിക്കറ്റ് ലോകത്തിന്റെ നെറുകയിലേക്ക് എത്തിയ ഒരു മലയാളി!"
+    },
+    {
+      "scene": "debutCard",
+      "durationSec": 4.5,
+      "props": {
+        "yearAt": 0.35,
+        "ageAt": 1.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "2015-ൽ, തന്റെ ഇരുപതാം വയസ്സിൽ ഇന്ത്യൻ ടീമിനുവേണ്ടി അരങ്ങേറ്റം കുറിച്ച സഞ്ജു."
+    },
+    {
+      "scene": "waitingYears",
+      "durationSec": 6,
+      "props": {
+        "fromAt": 1.2
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ ആ അരങ്ങേറ്റത്തിന് ശേഷം തന്റെതായ ഒരു സ്ഥാനം ഇന്ത്യൻ ടീമിൽ കണ്ടെത്താൻ അദ്ദേഹത്തിന് വർഷങ്ങളോളം കാത്തിരിക്കേണ്ടി വന്നു."
+    },
+    {
+      "scene": "inOutIn",
+      "durationSec": 4,
+      "props": {
+        "inAt": 0.2,
+        "outAt": 1.38,
+        "backAt": 2.35
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ടീമിൽ വന്നു, പുറത്തായി, വീണ്ടും തിരിച്ചുവന്നു."
+    },
+    {
+      "scene": "greyBench",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "overlays": [],
+      "narration": "ഒരുപാട് കഴിവുണ്ടായിട്ടും അവസരങ്ങൾക്കായി കാത്തിരിക്കേണ്ടി വന്ന ഒരു കരിയർ."
+    },
+    {
+      "scene": "squad2024",
+      "durationSec": 4.5,
+      "props": {
+        "ringAt": 2.8,
+        "ringX": 540,
+        "ringY": 400
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "2024-ൽ ഇന്ത്യ ലോകകപ്പ് നേടിയപ്പോൾ സഞ്ജുവും ആ ടീമിലുണ്ടായിരുന്നു."
+    },
+    {
+      "scene": "squad2024",
+      "durationSec": 3.5,
+      "props": {
+        "zero": true,
+        "zeroAt": 0.9
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ ഒരു മത്സരം പോലും കളിക്കാൻ അവസരം ലഭിച്ചില്ല."
+    },
+    {
+      "scene": "thinkBeat",
+      "durationSec": 2.5,
+      "props": {},
+      "pills": [],
+      "overlays": [],
+      "narration": "ഒന്ന് ചിന്തിച്ചുനോക്കൂ..."
+    },
+    {
+      "scene": "medalNoStage",
+      "durationSec": 6.5,
+      "props": {
+        "swallowAt": 2.5,
+        "holdSec": 0.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ലോകകപ്പ് നേടിയ ടീമിന്റെ ഭാഗമായിട്ടും, സ്വന്തം കഴിവ് ആ വേദിയിൽ തെളിയിക്കാൻ കഴിയാതെ പോയ ഒരാൾ!"
+    },
+    {
+      "scene": "storyNotOver",
+      "durationSec": 2.5,
+      "props": {
+        "crackAt": 1.25
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ ആ കഥ അവിടെ അവസാനിച്ചില്ല!"
+    },
+    {
+      "scene": "timeArrives",
+      "durationSec": 5.5,
+      "props": {
+        "yearAt": 2.2
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പതിനൊന്ന് വർഷത്തെ കാത്തിരിപ്പിനൊടുവിൽ, 2026-ലെ ലോകകപ്പിൽ സഞ്ജുവിന്റെ സമയം വന്നെത്തി."
+    },
+    {
+      "scene": "knock",
+      "durationSec": 3.5,
+      "props": {
+        "which": "wi",
+        "index": 1,
+        "scoreAt": 2.2,
+        "clipSec": 2.6,
+        "ml": "വെസ്റ്റ് ഇൻഡീസിനെതിരെ പുറത്താകാതെ 97",
+        "en": "97 not out vs West Indies"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "വെസ്റ്റ് ഇൻഡീസിനെതിരെ പുറത്താകാതെ 97 റൺസ്!"
+    },
+    {
+      "scene": "knock",
+      "durationSec": 3.5,
+      "props": {
+        "which": "eng",
+        "index": 2,
+        "scoreAt": 2.1,
+        "clipSec": 99,
+        "ml": "സെമിഫൈനലിൽ ഇംഗ്ലണ്ടിനെതിരെ 89",
+        "en": "89 vs England · semi-final"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "സെമിഫൈനലിൽ ഇംഗ്ലണ്ടിനെതിരെ 89 റൺസ്!"
+    },
+    {
+      "scene": "knock",
+      "durationSec": 3.5,
+      "props": {
+        "which": "nz",
+        "index": 3,
+        "scoreAt": 2.2,
+        "clipSec": 99,
+        "ml": "ഫൈനലിൽ ന്യൂസിലൻഡിനെതിരെ വീണ്ടും 89",
+        "en": "89 again vs New Zealand · final"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഫൈനലിൽ ന്യൂസിലൻഡിനെതിരെ വീണ്ടും 89 റൺസ്!"
+    },
+    {
+      "scene": "knockoutStakes",
+      "durationSec": 7,
+      "props": {
+        "bandAt": 2.3,
+        "dieAt": 3.95
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ശ്രദ്ധിക്കേണ്ട കാര്യം ഈ 3 മാച്ചും ഒരു knock out മാച്ചുകൾ ആയിരുന്നു, തോറ്റാൽ ഇന്ത്യ പുറത്താകുമെന്ന് ഉറപ്പുള്ള മാച്ചുകൾ."
+    },
+    {
+      "scene": "crownLift",
+      "durationSec": 6.5,
+      "props": {
+        "potAt": 4.14
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അവിടെയാണ് ഇന്ത്യക്ക് വേണ്ടി സഞ്ജു ആ ലോക കിരീടം നേടി കൊടുത്തത്, സഞ്ജുവിന് player of the tournament ലഭിച്ചു."
+    },
+    {
+      "scene": "benchToHero",
+      "durationSec": 7,
+      "props": {
+        "wipeAt": 4.5
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഒരിക്കൽ ലോകകപ്പ് ടീമിലുണ്ടായിട്ടും കളിക്കാൻ അവസരം ലഭിക്കാതിരുന്ന അതേ മനുഷ്യൻ, ഇന്ന് ലോകകപ്പ് വിജയത്തിന്റെ നായകനായി മാറിയിരിക്കുന്നു."
+    },
+    {
+      "scene": "quoteCard",
+      "durationSec": 4.5,
+      "props": {
+        "line2At": 2.25
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ചില സ്വപ്നങ്ങൾ നടക്കാൻ വൈകിയേക്കാം. ചില യാത്രകൾ പ്രതീക്ഷിച്ചതിലും നീണ്ടുപോയേക്കാം."
+    },
+    {
+      "scene": "historyWritten",
+      "durationSec": 5,
+      "props": {
+        "writeAt": 2.64
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ കാത്തിരിക്കാൻ തയ്യാറുള്ളവരുടെ ജീവിതത്തിൽ ചിലപ്പോൾ ചരിത്രം തന്നെ എഴുതപ്പെടും."
+    },
+    {
+      "scene": "keralaCelebrates",
+      "durationSec": 7.5,
+      "props": {
+        "popAt": 0.3,
+        "worldAt": 3.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "സഞ്ജു സാംസൺ... ഇത് വെറുമൊരു ക്രിക്കറ്റ് താരത്തിന്റെ വിജയമല്ല. ഒരു മലയാളിയുടെ സ്വപ്നം ലോകം മുഴുവൻ ആഘോഷിച്ച കഥയാണ്!"
+    },
+    {
+      "scene": "birthdayHero",
+      "durationSec": 3.5,
+      "props": {
+        "wishAt": 2.4,
+        "cardsAt": 0.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമ്മുടെ സ്വന്തം സഞ്ജുവിന് ഹൃദയം നിറഞ്ഞ ജന്മദിനാശംസകൾ!"
+    },
+    {
+      "scene": "birthdayHero",
+      "durationSec": 5,
+      "props": {
+        "en": true,
+        "wishAt": 0.35,
+        "cardsAt": 0
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "Happy Birthday, Sanju Vishwanath Samson!"
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4.5,
+      "props": {},
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1380
+        },
+        {
+          "type": "caption",
+          "at": 0.3,
+          "ml": "നിങ്ങളുടെ ആശംസകൾ കമന്റിൽ 🎂",
+          "en": "Wish him in the comments",
+          "y": 300
+        }
+      ],
+      "narration": "",
+      "ctaNarration": {
+        "instagram": "",
+        "youtube": ""
+      }
+    }
+  ]
+}

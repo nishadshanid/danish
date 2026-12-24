@@ -1,0 +1,27 @@
+{
+ "instagram": "https://www.instagram.com/danishofalltrades",
+ "youtube": "https://youtube.com/@danishofalltrades",
+ "handle": "@danishofalltrades",
+ "recaps": {
+  "x-men": {
+   "long": "https://youtu.be/WSLwDjfIs-s",
+   "youtube": "https://youtube.com/shorts/Q5Yy2VeDlMg",
+   "instagram": "https://www.instagram.com/reel/Df3240LpEsP/"
+  },
+  "x2": {
+   "long": "https://youtu.be/_xabxPBv44g",
+   "instagram": "https://www.instagram.com/reel/Df7DBVXoM7B/"
+  },
+  "captain-america-first-avenger": {
+   "youtube": "https://youtube.com/shorts/axy6nkQNyvk",
+   "instagram": "https://www.instagram.com/reel/DgLAhRKplWh/"
+  }
+ },
+ "claim": {
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSfNik4-1pDrnivlATCZa-GSlyY_9EBEAPfqCxjVPvEmB8F_TQ/viewform?usp=pp_url",
+  "nameField": "entry.2005620554",
+  "codeField": "entry.1166974658",
+  "handleField": "entry.1045781291",
+  "direct": false
+ }
+}

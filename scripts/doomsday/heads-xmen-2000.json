@@ -1,0 +1,93 @@
+{
+ "dir": "public/doomsday/xmen-2000",
+ "heads": [
+  {
+   "name": "erik",
+   "src": "erik.jpg",
+   "cx": 615,
+   "cy": 228,
+   "size": 230,
+   "gamma": 1.5
+  },
+  {
+   "name": "logan",
+   "src": "media-src/doomsday/xmen-2000/heads/logan.png",
+   "cx": 451,
+   "cy": 634,
+   "size": 900
+  },
+  {
+   "name": "rogue",
+   "src": "media-src/doomsday/xmen-2000/heads/rogue.png",
+   "cx": 451,
+   "cy": 471,
+   "size": 600
+  },
+  {
+   "name": "xavier",
+   "src": "media-src/doomsday/xmen-2000/heads/xavier.png",
+   "cx": 480,
+   "cy": 235,
+   "size": 340
+  },
+  {
+   "name": "magneto",
+   "src": "media-src/doomsday/xmen-2000/heads/magneto.png",
+   "cx": 545,
+   "cy": 258,
+   "size": 450,
+   "gamma": 1.25
+  },
+  {
+   "name": "cyclops",
+   "src": "cyclops.mp4",
+   "t": 5.6,
+   "cx": 560,
+   "cy": 262,
+   "size": 520
+  },
+  {
+   "name": "jean",
+   "src": "media-src/doomsday/xmen-2000/heads/jean.png",
+   "cx": 403,
+   "cy": 420,
+   "size": 600
+  },
+  {
+   "name": "storm",
+   "src": "media-src/doomsday/xmen-2000/heads/storm.png",
+   "cx": 352,
+   "cy": 190,
+   "size": 330
+  },
+  {
+   "name": "sabretooth",
+   "src": "media-src/doomsday/xmen-2000/heads/sabretooth.png",
+   "cx": 480,
+   "cy": 670,
+   "size": 800
+  },
+  {
+   "name": "mystique",
+   "src": "media-src/doomsday/xmen-2000/heads/mystique.png",
+   "cx": 282,
+   "cy": 520,
+   "size": 700
+  },
+  {
+   "name": "toad",
+   "src": "media-src/doomsday/xmen-2000/heads/toad.png",
+   "cx": 510,
+   "cy": 222,
+   "size": 280
+  },
+  {
+   "name": "kelly",
+   "src": "media-src/doomsday/xmen-2000/heads/kelly.png",
+   "cx": 578,
+   "cy": 292,
+   "size": 240,
+   "gamma": 1.15
+  }
+ ]
+}

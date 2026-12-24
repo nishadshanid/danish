@@ -1,0 +1,576 @@
+{
+ "id": "dd-site-tour",
+ "source": "public/audio/narration-dd-site-tour-ig.wav",
+ "duration": 83.58,
+ "threshold_db": -47.7,
+ "script": [
+  "Watch Doomsday for free.",
+  "Athe, ningal kettathu sheriyaanu.",
+  "Avengers Doomsday kaanaan ningalkkoru free movie ticket veno?",
+  "Engil ithaa oru chance.",
+  "Nammude Doomsday countdown website-il ippol oru special giveaway live aanu.",
+  "Ivide ningalkku cheyyaan orupaadu kaaryangal undu.",
+  "First, Doomsday-kku munne kaanenda 16 must-watch Marvel movies-inte list undu.",
+  "Athu koodathe ithuvare irangittulla ella Marvel movies-inte list movie release aayathinte order-ilum, athodoppam storyline-inte order-ilum ningalkku ivide kaanaan pattum.",
+  "Kandu ningalkku tick cheythu pokaam.",
+  "Also important aaya 16 movies-inte Malayalam recap-um ningalkku ivide kaanaan pattum.",
+  "Athumaayi bandhappetta quizzes, games ellam kalikkaam.",
+  "Guess the Avenger, Which Came First, ningal ethu Doomsday character aanu thudangiya games kalichu HP points earn cheyyaam.",
+  "Ningalude target onnu maathram.",
+  "Reach the Time Keeper.",
+  "Oro level kazhiyumbolum ningalkku oro TVA cards-ukal labikkunnathaanu.",
+  "Angane 25K HP point nedi kazhinjaal ningalude own photo, name upayogichu ningalkkoru special Time Keeper card labikkum.",
+  "Athinu shesham claim submit cheyyaam.",
+  "Pakshe oru kaaryam koodi sradhikkanam.",
+  "Instagram-il nammale follow cheyyaanum, YouTube-il nammude channel subscribe cheyyaanum marakkaruthu.",
+  "Angane eligible aayavaril ninnu lucky draw vazhi randu winners-ine select cheyyum.",
+  "Two winners, two free Doomsday ticket.",
+  "Claim cheyyaanulla avasaana thiyathi December 16 aanu.",
+  "So ee website-inte link labikkaan comment-il Doom ennu comment cheyyoo.",
+  "Njaan ningalude DM-il ee link ayachu tharunnathaanu.",
+  "So enthinaanu wait cheyyunnathu?",
+  "Website visit cheyyoo, game kalikkoo, Time Keepers aavoo, ticket earn cheyyoo.",
+  "Thank you."
+ ],
+ "line_coverage": [
+  0.0,
+  1.0,
+  1.0,
+  0.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  0.86,
+  1.0,
+  1.0,
+  0.94,
+  1.0,
+  1.0,
+  1.0,
+  0.76,
+  1.0,
+  0.88,
+  1.0,
+  1.0,
+  0.18,
+  1.0,
+  0.36,
+  0.86,
+  1.0,
+  0.0,
+  0.0
+ ],
+ "line_duplicate": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "events": [],
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 1.83,
+   "text": "വാറ്റ് ഡൂൻസിന്റ് ഫ്രേ",
+   "key": "vrtnsnrpr",
+   "line": null,
+   "span": [
+    1,
+    10
+   ],
+   "score": 0.56,
+   "label": "unknown",
+   "why": "matches no script line (score 0.56)"
+  },
+  {
+   "i": 1,
+   "start": 2.24,
+   "end": 3.75,
+   "text": "അതെ നിങ്ങൾ കേട്ടത് ശരിയാണ്",
+   "key": "tnlktsryn",
+   "line": 2,
+   "span": [
+    12,
+    21
+   ],
+   "score": 0.0,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 2,
+   "start": 4.03,
+   "end": 6.69,
+   "text": "അവഞ്ചസ് വിംഗ്സേക്കാരാൻ നിങ്ങൾക്ക് ഒരു ഫ്രി മൂവിഡിക്കറ്റ് വേണാം",
+   "key": "vnsvmkskrnlkrprmvtkrvnm",
+   "line": 3,
+   "span": [
+    21,
+    44
+   ],
+   "score": 0.35,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 3,
+   "start": 7.07,
+   "end": 8.03,
+   "text": "എങ്കിൽ ഇത് അടി ചാൻസ്",
+   "key": "nkltsns",
+   "line": null,
+   "span": [
+    43,
+    49
+   ],
+   "score": 0.43,
+   "label": "unknown",
+   "why": "matches no script line (score 0.43)"
+  },
+  {
+   "i": 4,
+   "start": 8.55,
+   "end": 11.65,
+   "text": "നമ്മളെ ഡൂംസിനെ കൗണ്ടും വിംസയിന് ഇപ്പെൽ സ്പെഷ്യൽ ഗിവവയിൽ ഐവാണ്",
+   "key": "nmltmsnkntmvmsynplspsylkvylvn",
+   "line": 5,
+   "span": [
+    51,
+    81
+   ],
+   "score": 0.38,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 5,
+   "start": 12.08,
+   "end": 14.01,
+   "text": "ഇവിടെ നിങ്ങൾക്ക് ചെയ്യാൻ ഒരു പടു കാര്യങ്ങളുണ്ട്",
+   "key": "vtnlksynrptkrynlnt",
+   "line": 6,
+   "span": [
+    81,
+    99
+   ],
+   "score": 0.0,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 6,
+   "start": 14.42,
+   "end": 18.34,
+   "text": "ഫസ്റ്റേറ് ഡൂംസ്റേകുമുന്നെ കാണെമെന്റ് പതിനാർ മസ്റ്റ് വാറ്റ് മാർവെയ്ൻ മൂവീസിന്റെ ലിസ്റ്റുണ്ടേ",
+   "key": "psrtmsrkmnknmnrptnrmsrvrmrvynmvsnrlsrnt",
+   "line": 7,
+   "span": [
+    99,
+    135
+   ],
+   "score": 0.38,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 7,
+   "start": 18.62,
+   "end": 23.32,
+   "text": "അതുകൂടാതെ എതുവനെ അറിങ്ങിയിട്ടലെ എല്ലാ മാറും മൂവിസ്സിന് ലിസ്റ്റ് മോവി റിനിയിച്ചതിൻ ടോടർങ്ങളും",
+   "key": "tktvnrntlmrmvsnlsrmvrnstntrnlm",
+   "line": 8,
+   "span": [
+    135,
+    169
+   ],
+   "score": 0.3,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 8,
+   "start": 23.56,
+   "end": 26.29,
+   "text": "അതോടുപ്പം സ്റ്റോരിലേന്റ് ഔടർനില്ന് നികൾക് ഇവിടെ കാണാമ്പറ്റും",
+   "key": "tpmsrlnrtrnlnklkvtknmprm",
+   "line": 8,
+   "span": [
+    169,
+    194
+   ],
+   "score": 0.33,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 9,
+   "start": 26.46,
+   "end": 27.9,
+   "text": "കണ്ടെ ദിങ്ങൾ കിട്ടിക്കുച്ചീതുപോവാർ",
+   "key": "kntnlktkstpvr",
+   "line": 9,
+   "span": [
+    194,
+    206
+   ],
+   "score": 0.23,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 10,
+   "start": 28.11,
+   "end": 31.88,
+   "text": "ഒൽസ് ഇംബോർട്ടന്റായ പതിനാർ മോവിസിന്റെ മലയാളൻ രീക്കപ്പി നിങ്ങക്കുവിടെ കാണാമ്പറ്റും",
+   "key": "lsmprtnryptnrmvsnrmlylnrkpnkvtknmprm",
+   "line": 10,
+   "span": [
+    208,
+    243
+   ],
+   "score": 0.25,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 11,
+   "start": 32.15,
+   "end": 34.39,
+   "text": "അതുമയപതപ്പുടെ കീസിസ് ഗെയിം സെല്ലം കളിക്കാം",
+   "key": "tmyptptkskymslmklkm",
+   "line": 11,
+   "span": [
+    243,
+    262
+   ],
+   "score": 0.11,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 12,
+   "start": 34.62,
+   "end": 36.51,
+   "text": "ഗസ്ദി അവഞ്ചർ വിറ്റ്കെം ഫേസ്",
+   "key": "kstvnsrvrkmps",
+   "line": 12,
+   "span": [
+    262,
+    274
+   ],
+   "score": 0.31,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 13,
+   "start": 36.68,
+   "end": 40.78,
+   "text": "നിങ്ങളെയ്ത് ഡൂംസ്ജ കാരക്ടറാണ് തുടങ്ങ ഗെയിംസികൾച്ചെ എച്ച്പി പോയന്റുകൾ ഏൻചെയാം",
+   "key": "nlytmsjkrktrntnkymsklspynrklnsym",
+   "line": 12,
+   "span": [
+    277,
+    309
+   ],
+   "score": 0.34,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 14,
+   "start": 41.02,
+   "end": 42.56,
+   "text": "നിങ്ങളെ ടാർഗ്യറ്റെ ഒന്നു പാത്രം",
+   "key": "nltrkyrnptrm",
+   "line": 13,
+   "span": [
+    309,
+    320
+   ],
+   "score": 0.25,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 15,
+   "start": 42.88,
+   "end": 44.31,
+   "text": "രിച്ച് ടൈൻകീപ്പർ",
+   "key": "rstnkpr",
+   "line": 14,
+   "span": [
+    320,
+    327
+   ],
+   "score": 0.14,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 16,
+   "start": 44.59,
+   "end": 47.63,
+   "text": "ഓരോ ലേരു കഴിയുമ്പോരും നിങ്ങള്ക് ഓരു ടി വി അക്കാടുകിൽ ലഭിക്കുന്നതാണ്",
+   "key": "rlrklymprmnlkrtvktklpkntn",
+   "line": 15,
+   "span": [
+    327,
+    355
+   ],
+   "score": 0.2,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 17,
+   "start": 48.1,
+   "end": 54.41,
+   "text": "അങ്ങനെ ട്വനിഫൈക്കെ എച്ച്പിപോണ്ട് നേടിക്കയിഞ്ഞാൽ നിങ്ങളുടെ ഓം ഫോട്ടോനേയമുവയിച്ചെ നിങ്ങൾക്കെട്ടേം തെയ്യേപർക്കാടിലിലിപിക്കും",
+   "key": "ntvnpkspntntkynlnltmptnmvysnlktmtyprktlpkm",
+   "line": 16,
+   "span": [
+    357,
+    395
+   ],
+   "score": 0.38,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 18,
+   "start": 54.92,
+   "end": 56.48,
+   "text": "അതിനു ശേഷ്യം ക്ലെയിൻ സഭ്യന്റ് ചെയ്യാം",
+   "key": "tnsymklynspynrsym",
+   "line": 17,
+   "span": [
+    405,
+    419
+   ],
+   "score": 0.35,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 19,
+   "start": 56.98,
+   "end": 58.29,
+   "text": "പര്രിക്കാര്യം കുടി ശ്രവധി കണം",
+   "key": "prkrymktsrvtknm",
+   "line": 18,
+   "span": [
+    421,
+    435
+   ],
+   "score": 0.13,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 20,
+   "start": 58.64,
+   "end": 62.32,
+   "text": "ഇന്സെക്രാമിൽന്നമളെ ഫോളിചെയ്യാനും യൂട്യവിൽന്നമെട്ട് ചാന് സബ്സ്ക്രിചെയേനും മറുക്കരുകരുകേനുന്നത്",
+   "key": "nskrmlnmlplsynmytyvlnmtsnspskrsynmrkrkrknt",
+   "line": 19,
+   "span": [
+    435,
+    476
+   ],
+   "score": 0.24,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 21,
+   "start": 62.74,
+   "end": 66.15,
+   "text": "അങ്ങനെ എലിജിവളയിരിന്നിന്റ് ലക്യുട്രോവഴി രണ്ടു വിനശിനു സെലക്ട്രയും",
+   "key": "nljvlyrnrlkytrvlrntvnsnslktrym",
+   "line": 20,
+   "span": [
+    476,
+    508
+   ],
+   "score": 0.23,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 22,
+   "start": 66.72,
+   "end": 67.44,
+   "text": "ടുവിനേസ്",
+   "key": "tvns",
+   "line": 21,
+   "span": [
+    508,
+    511
+   ],
+   "score": 0.25,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 23,
+   "start": 67.62,
+   "end": 68.75,
+   "text": "ട്ട് ഫ്രീഡും സ്റ്റിക്കറ്റ്",
+   "key": "tprtmsrkr",
+   "line": null,
+   "span": [
+    514,
+    520
+   ],
+   "score": 0.44,
+   "label": "unknown",
+   "why": "matches no script line (score 0.44)"
+  },
+  {
+   "i": 24,
+   "start": 69.56,
+   "end": 71.74,
+   "text": "ക്ലീം ചെയ്യുള്ള അവസാനധിയത്ത് ഡിസംബർ പതിനാറാണ്",
+   "key": "klmsylvsntytsmprptnrn",
+   "line": 22,
+   "span": [
+    525,
+    545
+   ],
+   "score": 0.19,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 25,
+   "start": 72.3,
+   "end": 73.71,
+   "text": "സ്വയുവെക്സരിനിൽ ഇപിക്കാൻ",
+   "key": "svyvksrnlpkn",
+   "line": null,
+   "span": [
+    616,
+    627
+   ],
+   "score": 0.5,
+   "label": "unknown",
+   "why": "matches no script line (score 0.50)"
+  },
+  {
+   "i": 26,
+   "start": 73.86,
+   "end": 75.35,
+   "text": "കമെന്റിൽ ഡൂ അത് കമെന്റി ചെയ്യും",
+   "key": "kmnrltkmnrsym",
+   "line": 23,
+   "span": [
+    559,
+    569
+   ],
+   "score": 0.38,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 27,
+   "start": 75.56,
+   "end": 77.46,
+   "text": "ഞാൻ നിങ്ങളുടെ ലിമിൽ ഈ ലിങ്കൈച്ചതിരുന്നാണ്",
+   "key": "nltlmlnkstrn",
+   "line": 24,
+   "span": [
+    573,
+    585
+   ],
+   "score": 0.17,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 28,
+   "start": 77.74,
+   "end": 78.77,
+   "text": "സ്വന്ദ്രെ വീജ് ചെയ്യുന്നതെ",
+   "key": "svntrvjsynt",
+   "line": 25,
+   "span": [
+    587,
+    597
+   ],
+   "score": 0.27,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 29,
+   "start": 79.01,
+   "end": 81.79,
+   "text": "വെറ്റ്സിൻ രിസിച്ചെയു ഗെയ്യിക്കു ടൈൻകീപ്പ്സ് ഔ",
+   "key": "vrsnrsykyktnkps",
+   "line": null,
+   "span": [
+    601,
+    611
+   ],
+   "score": 0.53,
+   "label": "unknown",
+   "why": "matches no script line (score 0.53)"
+  },
+  {
+   "i": 30,
+   "start": 81.91,
+   "end": 82.67,
+   "text": "പ്പിക്കരെം ചെയ്യു",
+   "key": "pkrmsy",
+   "line": null,
+   "span": [
+    614,
+    617
+   ],
+   "score": 0.5,
+   "label": "unknown",
+   "why": "matches no script line (score 0.50)"
+  },
+  {
+   "i": 31,
+   "start": 82.92,
+   "end": 83.39,
+   "text": "ക്ക്യൂ",
+   "key": "ky",
+   "line": null,
+   "span": [
+    579,
+    581
+   ],
+   "score": 0.0,
+   "label": "filler",
+   "why": "filler / no match"
+  }
+ ]
+}

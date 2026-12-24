@@ -1,0 +1,132 @@
+{
+ "id": "deadpool-wolverine",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "The TVA's Mr. Paradox tells Wade Wilson his universe is dying, because its 'anchor being', Logan, is dead.",
+  "Wade goes looking for a replacement Wolverine and finds the worst one: a Logan who let his X-Men die.",
+  "Paradox dumps them both in the Void, a wasteland at the end of time.",
+  "The Void is ruled by Cassandra Nova, Charles Xavier's twin sister. There they meet forgotten heroes: Elektra, Blade, X-23 and Gambit.",
+  "Cassandra takes over Paradox's Time Ripper, a machine meant to wipe out Wade's universe, and plans to destroy every reality.",
+  "Wade and Logan stop it together. Logan stays on in Wade's world."
+ ],
+ "matters": "This brings Fox's X-Men world into the MCU's multiverse with the TVA and 'anchor beings'. Channing Tatum's Gambit is in the Avengers: Doomsday cast.",
+ "quiz": [
+  {
+   "q": "Why is Wade's universe dying?",
+   "o": [
+    "A Thanos snap",
+    "Its anchor being has died",
+    "An incursion",
+    "Cassandra is attacking"
+   ],
+   "a": 1,
+   "why": "Logan died in Logan (2017)."
+  },
+  {
+   "q": "Who rules the Void?",
+   "o": [
+    "Alioth",
+    "Cassandra Nova",
+    "Mr. Paradox",
+    "Kang"
+   ],
+   "a": 1,
+   "why": "Charles Xavier's twin."
+  },
+  {
+   "q": "Which TVA agent sets it all off?",
+   "o": [
+    "Mobius",
+    "Mr. Paradox",
+    "Hunter B-15",
+    "Renslayer"
+   ],
+   "a": 1,
+   "why": "He wants to speed up the end of Wade's world."
+  },
+  {
+   "q": "What's Paradox's machine called?",
+   "o": [
+    "The Temporal Loom",
+    "The Time Ripper",
+    "Cerebro",
+    "The Quantum Bridge"
+   ],
+   "a": 1,
+   "why": "It erases whole timelines."
+  },
+  {
+   "q": "Who does Chris Evans play here?",
+   "o": [
+    "Captain America",
+    "Johnny Storm",
+    "Blade",
+    "Gambit"
+   ],
+   "a": 1,
+   "why": "His Fox-era Human Torch, back for one scene."
+  }
+ ],
+ "games": [
+  {
+   "type": "match",
+   "title": "Meet the forgotten heroes",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Gambit",
+     "Charged playing cards"
+    ],
+    [
+     "Elektra",
+     "Sai-wielding assassin"
+    ],
+    [
+     "Blade",
+     "Vampire hunter"
+    ],
+    [
+     "X-23",
+     "Logan's clone daughter"
+    ],
+    [
+     "Johnny Storm",
+     "Flames on"
+    ],
+    [
+     "Cassandra Nova",
+     "Xavier's twin"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Paradox says Wade's world is dying"
+    },
+    {
+     "label": "Wade finds a new Wolverine"
+    },
+    {
+     "label": "Dumped in the Void"
+    },
+    {
+     "label": "They meet the resistance"
+    },
+    {
+     "label": "Cassandra takes the Time Ripper"
+    },
+    {
+     "label": "Wade and Logan stop it"
+    }
+   ]
+  }
+ ]
+}

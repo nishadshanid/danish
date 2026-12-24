@@ -1,0 +1,206 @@
+{
+  "danish": {
+    "hero": {
+      "file": "characters/danish/hero.png",
+      "w": 648,
+      "h": 1329
+    },
+    "hero-rays": {
+      "file": "characters/danish/hero-rays.png",
+      "w": 1182,
+      "h": 1329
+    },
+    "explaining": {
+      "file": "characters/danish/explaining.png",
+      "w": 678,
+      "h": 896
+    },
+    "pointing": {
+      "file": "characters/danish/pointing.png",
+      "w": 724,
+      "h": 831
+    },
+    "thinking": {
+      "file": "characters/danish/thinking.png",
+      "w": 715,
+      "h": 988
+    },
+    "presenting": {
+      "file": "characters/danish/presenting.png",
+      "w": 971,
+      "h": 856
+    },
+    "curious": {
+      "file": "characters/danish/curious.png",
+      "w": 697,
+      "h": 889
+    },
+    "helping": {
+      "file": "characters/danish/helping.png",
+      "w": 703,
+      "h": 909
+    },
+    "learning": {
+      "file": "characters/danish/learning.png",
+      "w": 920,
+      "h": 843
+    },
+    "creating": {
+      "file": "characters/danish/creating.png",
+      "w": 712,
+      "h": 912
+    },
+    "focused": {
+      "file": "characters/danish/focused.png",
+      "w": 960,
+      "h": 707
+    },
+    "celebrating": {
+      "file": "characters/danish/celebrating.png",
+      "w": 666,
+      "h": 935
+    },
+    "confident": {
+      "file": "characters/danish/confident.png",
+      "w": 734,
+      "h": 958
+    },
+    "outro": {
+      "file": "characters/danish/outro.png",
+      "w": 750,
+      "h": 931
+    },
+    "explaining-plain": {
+      "file": "characters/danish/explaining-plain.png",
+      "w": 647,
+      "h": 896
+    },
+    "pointing-plain": {
+      "file": "characters/danish/pointing-plain.png",
+      "w": 631,
+      "h": 831
+    },
+    "thinking-plain": {
+      "file": "characters/danish/thinking-plain.png",
+      "w": 471,
+      "h": 871
+    },
+    "presenting-plain": {
+      "file": "characters/danish/presenting-plain.png",
+      "w": 971,
+      "h": 856
+    },
+    "curious-plain": {
+      "file": "characters/danish/curious-plain.png",
+      "w": 560,
+      "h": 767
+    },
+    "helping-plain": {
+      "file": "characters/danish/helping-plain.png",
+      "w": 656,
+      "h": 909
+    },
+    "learning-plain": {
+      "file": "characters/danish/learning-plain.png",
+      "w": 920,
+      "h": 843
+    },
+    "creating-plain": {
+      "file": "characters/danish/creating-plain.png",
+      "w": 618,
+      "h": 912
+    },
+    "focused-plain": {
+      "file": "characters/danish/focused-plain.png",
+      "w": 949,
+      "h": 707
+    },
+    "celebrating-plain": {
+      "file": "characters/danish/celebrating-plain.png",
+      "w": 606,
+      "h": 898
+    },
+    "confident-plain": {
+      "file": "characters/danish/confident-plain.png",
+      "w": 515,
+      "h": 958
+    },
+    "outro-plain": {
+      "file": "characters/danish/outro-plain.png",
+      "w": 649,
+      "h": 931
+    }
+  },
+  "jack": {
+    "hero": {
+      "file": "characters/jack/hero.png",
+      "w": 1696,
+      "h": 1319
+    },
+    "hero-plain": {
+      "file": "characters/jack/hero-plain.png",
+      "w": 1681,
+      "h": 1319
+    },
+    "neutral": {
+      "file": "characters/jack/neutral.png",
+      "w": 390,
+      "h": 855
+    },
+    "shrug": {
+      "file": "characters/jack/shrug.png",
+      "w": 730,
+      "h": 796
+    },
+    "confused": {
+      "file": "characters/jack/confused.png",
+      "w": 656,
+      "h": 880
+    },
+    "bored": {
+      "file": "characters/jack/bored.png",
+      "w": 821,
+      "h": 617
+    },
+    "overwhelmed": {
+      "file": "characters/jack/overwhelmed.png",
+      "w": 764,
+      "h": 934
+    },
+    "procrastinating": {
+      "file": "characters/jack/procrastinating.png",
+      "w": 1135,
+      "h": 492
+    },
+    "trying": {
+      "file": "characters/jack/trying.png",
+      "w": 860,
+      "h": 702
+    },
+    "gaveup": {
+      "file": "characters/jack/gaveup.png",
+      "w": 845,
+      "h": 669
+    },
+    "distracted": {
+      "file": "characters/jack/distracted.png",
+      "w": 675,
+      "h": 721
+    },
+    "overconfident": {
+      "file": "characters/jack/overconfident.png",
+      "w": 708,
+      "h": 726
+    },
+    "panicking": {
+      "file": "characters/jack/panicking.png",
+      "w": 675,
+      "h": 649
+    },
+    "sleeping": {
+      "file": "characters/jack/sleeping.png",
+      "w": 958,
+      "h": 669
+    }
+  }
+}

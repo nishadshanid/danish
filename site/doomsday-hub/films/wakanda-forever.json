@@ -1,0 +1,132 @@
+{
+ "id": "wakanda-forever",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "King T'Challa dies of an illness Shuri couldn't cure in time. Wakanda mourns.",
+  "A machine built to find vibranium under the sea draws out Namor, the ruler of the hidden underwater kingdom of Talokan.",
+  "Namor demands that Wakanda hand over the machine's inventor, a student named Riri Williams. Shuri and Okoye find her first.",
+  "Talokan captures Shuri and Riri. When Wakanda frees them, Namor floods the city and Queen Ramonda dies.",
+  "Shuri recreates the heart-shaped herb and becomes the new Black Panther.",
+  "She beats Namor but spares him, and the two nations make peace. After the credits, we meet T'Challa's son."
+ ],
+ "matters": "Namor and Talokan are now a world power in the MCU, and Shuri is Black Panther. Letitia Wright, Tenoch Huerta and Winston Duke are all in the Avengers: Doomsday cast.",
+ "quiz": [
+  {
+   "q": "What is Namor's kingdom called?",
+   "o": [
+    "Atlantis",
+    "Talokan",
+    "Lemuria",
+    "K'un-Lun"
+   ],
+   "a": 1,
+   "why": "A hidden Mesoamerican-inspired city under the sea."
+  },
+  {
+   "q": "Who builds the vibranium detector?",
+   "o": [
+    "Shuri",
+    "Riri Williams",
+    "Everett Ross",
+    "Nakia"
+   ],
+   "a": 1,
+   "why": "A college student at MIT."
+  },
+  {
+   "q": "Who becomes the new Black Panther?",
+   "o": [
+    "Okoye",
+    "M'Baku",
+    "Shuri",
+    "Nakia"
+   ],
+   "a": 2,
+   "why": "With the herb she rebuilt herself."
+  },
+  {
+   "q": "Who dies when Namor attacks Wakanda?",
+   "o": [
+    "Okoye",
+    "Queen Ramonda",
+    "M'Baku",
+    "Nakia"
+   ],
+   "a": 1,
+   "why": "She saves Riri and drowns."
+  },
+  {
+   "q": "Who do we meet after the credits?",
+   "o": [
+    "T'Challa's son",
+    "Killmonger",
+    "Storm",
+    "Ironheart"
+   ],
+   "a": 0,
+   "why": "Raised in Haiti by Nakia."
+  }
+ ],
+ "games": [
+  {
+   "type": "match",
+   "title": "Who's who?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Namor",
+     "King of Talokan"
+    ],
+    [
+     "Riri Williams",
+     "Genius student at MIT"
+    ],
+    [
+     "Okoye",
+     "General of the Dora Milaje"
+    ],
+    [
+     "M'Baku",
+     "Leader of the Jabari"
+    ],
+    [
+     "Nakia",
+     "Living quietly in Haiti"
+    ],
+    [
+     "Everett Ross",
+     "CIA agent"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "T'Challa's funeral"
+    },
+    {
+     "label": "Namor visits Ramonda"
+    },
+    {
+     "label": "Shuri and Okoye find Riri"
+    },
+    {
+     "label": "Shuri is taken to Talokan"
+    },
+    {
+     "label": "Ramonda dies"
+    },
+    {
+     "label": "Shuri becomes Black Panther"
+    }
+   ]
+  }
+ ]
+}

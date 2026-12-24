@@ -1,0 +1,177 @@
+{
+ "id": "brave-new-world",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Sam Wilson is now Captain America, and Thaddeus Ross has become President of the United States.",
+  "At a White House event, Isaiah Bradley and others are triggered into trying to kill Ross. Isaiah is framed.",
+  "A new metal, adamantium, is found on Celestial Island, the giant body left in the ocean in Eternals. Every country wants it.",
+  "Sam and the new Falcon, Joaquin Torres, stop a battle at sea that someone tried to start on purpose.",
+  "The man behind it all is Samuel Sterns, a scientist Ross once used. Ross turns into the Red Hulk.",
+  "Sam talks him down. Ross steps down and goes to the Raft prison, where Sterns warns that other worlds are coming."
+ ],
+ "matters": "Sam is fully Captain America now, and Sterns' warning about other Earths points straight at Doomsday. Anthony Mackie and Danny Ramirez are both in the Avengers: Doomsday cast.",
+ "quiz": [
+  {
+   "q": "Who is President of the United States in Brave New World?",
+   "o": [
+    "Thaddeus Ross",
+    "Ellis",
+    "Everett Ross",
+    "Valentina"
+   ],
+   "a": 0,
+   "why": "Played by Harrison Ford."
+  },
+  {
+   "q": "What does Ross turn into?",
+   "o": [
+    "Abomination",
+    "Red Hulk",
+    "The Leader",
+    "She-Hulk"
+   ],
+   "a": 1,
+   "why": "In front of the White House."
+  },
+  {
+   "q": "What metal is found on Celestial Island?",
+   "o": [
+    "Vibranium",
+    "Adamantium",
+    "Uru",
+    "Carbonadium"
+   ],
+   "a": 1,
+   "why": "The same metal as Wolverine's claws."
+  },
+  {
+   "q": "Who is the new Falcon?",
+   "o": [
+    "Isaiah Bradley",
+    "Joaquin Torres",
+    "Bucky Barnes",
+    "Eli Bradley"
+   ],
+   "a": 1,
+   "why": "Trained by Sam."
+  },
+  {
+   "q": "Who is the villain behind it all in Brave New World?",
+   "o": [
+    "Sidewinder",
+    "Samuel Sterns",
+    "Valentina",
+    "John Walker"
+   ],
+   "a": 1,
+   "why": "The Leader, first seen back in The Incredible Hulk."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/sam-wilson.webp",
+     "a": "Sam Wilson"
+    },
+    {
+     "img": "films/mcu/faces/joaquin-torres.webp",
+     "a": "Joaquin Torres"
+    },
+    {
+     "img": "films/mcu/faces/thaddeus-ross.webp",
+     "a": "Thaddeus Ross"
+    },
+    {
+     "img": "films/mcu/faces/samuel-sterns.webp",
+     "a": "Samuel Sterns"
+    },
+    {
+     "img": "films/mcu/faces/isaiah-bradley.webp",
+     "a": "Isaiah Bradley"
+    },
+    {
+     "img": "films/mcu/faces/bucky-barnes.webp",
+     "a": "Bucky Barnes"
+    }
+   ],
+   "pool": [
+    "Sam Wilson",
+    "Joaquin Torres",
+    "Thaddeus Ross",
+    "Samuel Sterns",
+    "Isaiah Bradley",
+    "Bucky Barnes",
+    "Ruth Bat-Seraph",
+    "Sidewinder",
+    "Leila Taylor"
+   ]
+  },
+  {
+   "type": "match",
+   "title": "Who's who?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Isaiah Bradley",
+     "The super-soldier framed for the attack"
+    ],
+    [
+     "Joaquin Torres",
+     "The new Falcon"
+    ],
+    [
+     "Samuel Sterns",
+     "The Leader"
+    ],
+    [
+     "Ruth Bat-Seraph",
+     "Ross's security adviser"
+    ],
+    [
+     "Sidewinder",
+     "A hired mercenary"
+    ],
+    [
+     "Betty Ross",
+     "Ross's daughter"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Ross becomes President"
+    },
+    {
+     "label": "Isaiah fires at Ross"
+    },
+    {
+     "label": "The battle over Celestial Island"
+    },
+    {
+     "label": "Ross becomes the Red Hulk"
+    },
+    {
+     "label": "Ross goes to the Raft"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "Sam Wilson is fully Captain America now, with Joaquin Torres as the new Falcon.",
+  "A new President, and a secret he is hiding.",
+  "A warning near the end points straight at Doomsday."
+ ],
+ "assets": []
+}

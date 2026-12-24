@@ -1,0 +1,239 @@
+{
+ "id": "endgame",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Three weeks after the snap, the Avengers find Thanos, but he's already destroyed the stones. Thor kills him.",
+  "Five years later, Scott Lang gets out of the Quantum Realm with an idea: travel back in time for the stones.",
+  "The time heist: teams go to New York in 2012, Asgard in 2013, and Vormir and Morag in 2014. Natasha gives her life for the Soul Stone.",
+  "Hulk wears the new Gauntlet and brings everyone back. But Thanos from 2014 has followed them.",
+  "Every hero returns for the final battle. Tony takes the stones, snaps, and dies.",
+  "Steve returns the stones, stays in the past with Peggy, and hands his shield to Sam Wilson."
+ ],
+ "matters": "Sam Wilson becomes Captain America, and the 2012 Loki slips away with the Tesseract during the heist. That one slip starts the Loki series and opens the door to the multiverse.",
+ "quiz": [
+  {
+   "q": "How long after the snap does Endgame jump ahead?",
+   "o": [
+    "One year",
+    "Three years",
+    "Five years",
+    "Ten years"
+   ],
+   "a": 2,
+   "why": "Five years. Scott thinks it's been five hours."
+  },
+  {
+   "q": "Who gives up their life for the Soul Stone?",
+   "o": [
+    "Clint",
+    "Natasha",
+    "Nebula",
+    "Gamora"
+   ],
+   "a": 1,
+   "why": "Natasha lets go so Clint can live."
+  },
+  {
+   "q": "Who uses the new Gauntlet to bring everyone back?",
+   "o": [
+    "Tony",
+    "Thor",
+    "Hulk",
+    "Captain Marvel"
+   ],
+   "a": 2,
+   "why": "Bruce, because the gamma can take it. Mostly."
+  },
+  {
+   "q": "Which year do they visit New York for three stones?",
+   "o": [
+    "2008",
+    "2012",
+    "2014",
+    "2016"
+   ],
+   "a": 1,
+   "why": "The Battle of New York, from The Avengers."
+  },
+  {
+   "q": "Who gets Captain America's shield at the end?",
+   "o": [
+    "Bucky",
+    "Sam Wilson",
+    "Peggy",
+    "Spider-Man"
+   ],
+   "a": 1,
+   "why": "Old Steve hands it over on a bench by the lake."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/tony-stark.webp",
+     "a": "Tony Stark"
+    },
+    {
+     "img": "films/mcu/faces/steve-rogers.webp",
+     "a": "Steve Rogers"
+    },
+    {
+     "img": "films/mcu/faces/thor.webp",
+     "a": "Thor"
+    },
+    {
+     "img": "films/mcu/faces/bruce-banner.webp",
+     "a": "Bruce Banner"
+    },
+    {
+     "img": "films/mcu/faces/natasha-romanoff.webp",
+     "a": "Natasha Romanoff"
+    },
+    {
+     "img": "films/mcu/faces/clint-barton.webp",
+     "a": "Clint Barton"
+    },
+    {
+     "img": "films/mcu/faces/scott-lang.webp",
+     "a": "Scott Lang"
+    },
+    {
+     "img": "films/mcu/faces/nebula.webp",
+     "a": "Nebula"
+    },
+    {
+     "img": "films/mcu/faces/rocket.webp",
+     "a": "Rocket"
+    },
+    {
+     "img": "films/mcu/faces/carol-danvers.webp",
+     "a": "Carol Danvers"
+    },
+    {
+     "img": "films/mcu/faces/sam-wilson.webp",
+     "a": "Sam Wilson"
+    }
+   ],
+   "pool": [
+    "Tony Stark",
+    "Steve Rogers",
+    "Thor",
+    "Bruce Banner",
+    "Natasha Romanoff",
+    "Clint Barton",
+    "Scott Lang",
+    "Nebula",
+    "Rocket",
+    "Carol Danvers",
+    "Sam Wilson",
+    "War Machine"
+   ]
+  },
+  {
+   "type": "said",
+   "title": "Who said it?",
+   "intro": "Read the line. Pick who says it in the film.",
+   "items": [
+    {
+     "q": "I am inevitable.",
+     "a": "Thanos"
+    },
+    {
+     "q": "And I... am... Iron Man.",
+     "a": "Tony Stark"
+    },
+    {
+     "q": "On your left.",
+     "a": "Sam Wilson"
+    },
+    {
+     "q": "I knew it!",
+     "a": "Thor"
+    },
+    {
+     "q": "Avengers... assemble.",
+     "a": "Steve Rogers"
+    }
+   ],
+   "pool": [
+    "Thanos",
+    "Tony Stark",
+    "Sam Wilson",
+    "Thor",
+    "Steve Rogers",
+    "Bruce Banner",
+    "Scott Lang",
+    "Rocket",
+    "Nebula"
+   ],
+   "win": "Perfect. You know your lines.",
+   "lose": "Some of those lines are hard to place."
+  },
+  {
+   "type": "match",
+   "title": "Who went where in the time heist?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Thor & Rocket",
+     "Asgard, 2013"
+    ],
+    [
+     "Natasha & Clint",
+     "Vormir, 2014"
+    ],
+    [
+     "Rhodey & Nebula",
+     "Morag, 2014"
+    ],
+    [
+     "Bruce",
+     "The Ancient One, 2012"
+    ],
+    [
+     "Tony & Steve",
+     "New Jersey, 1970"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Thor kills Thanos"
+    },
+    {
+     "label": "Scott escapes the Quantum Realm"
+    },
+    {
+     "label": "The time heist begins"
+    },
+    {
+     "label": "Natasha falls on Vormir"
+    },
+    {
+     "label": "Hulk snaps everyone back"
+    },
+    {
+     "label": "Tony's snap"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "The Avengers' one shot at putting things right.",
+  "A time heist through the earlier films, so everything you watched pays off here.",
+  "One small slip during the heist starts the Loki series and opens the door to the multiverse."
+ ],
+ "assets": []
+}

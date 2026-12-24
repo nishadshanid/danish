@@ -1,0 +1,327 @@
+{
+ "dir": "public/doomsday/x2-2003",
+ "src": "media-src/doomsday/x2-2003",
+ "clips": {
+  "stryker": {
+   "segs": [
+    [
+     "yt-ksgsX7ElSWY.mp4",
+     7.5,
+     4.5
+    ]
+   ],
+   "min": 4
+  },
+  "team-pose": {
+   "segs": [
+    [
+     "yt-ksgsX7ElSWY.mp4",
+     60.2,
+     3.0
+    ]
+   ],
+   "min": 3
+  },
+  "magneto-helm": {
+   "segs": [
+    [
+     "yt-jZjWVUxkyqc.mp4",
+     42.8,
+     3.2
+    ]
+   ],
+   "min": 3
+  },
+  "wh-seal": {
+   "segs": [
+    [
+     "yt-SIPrQ63O7uM.mp4",
+     38.4,
+     1.2
+    ]
+   ],
+   "min": 1.8
+  },
+  "nc-hall": {
+   "segs": [
+    [
+     "yt-StnmzjqMKRo.mp4",
+     6.0,
+     5.5
+    ]
+   ],
+   "min": 4
+  },
+  "nc-oval": {
+   "segs": [
+    [
+     "yt-StnmzjqMKRo.mp4",
+     98.0,
+     4.0
+    ]
+   ],
+   "min": 3
+  },
+  "nc-dagger": {
+   "segs": [
+    [
+     "yt-StnmzjqMKRo.mp4",
+     120.5,
+     4.5
+    ]
+   ],
+   "min": 3
+  },
+  "fear": {
+   "segs": [
+    [
+     "yt-SIPrQ63O7uM.mp4",
+     3.0,
+     2.2
+    ],
+    [
+     "yt-SIPrQ63O7uM.mp4",
+     7.0,
+     1.6
+    ]
+   ],
+   "min": 3.6
+  },
+  "man-heli": {
+   "segs": [
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     84.5,
+     4.5
+    ]
+   ],
+   "min": 3,
+   "eq": "gamma=1.4"
+  },
+  "man-raid": {
+   "segs": [
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     8.0,
+     4.0
+    ]
+   ],
+   "min": 3,
+   "eq": "gamma=1.4"
+  },
+  "man-fight": {
+   "segs": [
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     66.0,
+     6.0
+    ]
+   ],
+   "min": 4,
+   "eq": "gamma=1.3"
+  },
+  "escape-kids": {
+   "segs": [
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     160.0,
+     6.0
+    ]
+   ],
+   "min": 4,
+   "eq": "gamma=1.3"
+  },
+  "iceman": {
+   "segs": [
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     26.0,
+     3.0
+    ]
+   ],
+   "min": 3
+  },
+  "cerebro-x": {
+   "segs": [
+    [
+     "yt-jZjWVUxkyqc.mp4",
+     24.5,
+     4.5
+    ]
+   ],
+   "min": 4
+  },
+  "prison-blood": {
+   "segs": [
+    [
+     "yt-JpGjeUGSi5Y.mp4",
+     72.0,
+     3.0
+    ],
+    [
+     "yt-JpGjeUGSi5Y.mp4",
+     77.0,
+     3.0
+    ]
+   ],
+   "min": 4
+  },
+  "prison-metal": {
+   "segs": [
+    [
+     "yt-JpGjeUGSi5Y.mp4",
+     90.0,
+     4.0
+    ]
+   ],
+   "min": 3
+  },
+  "prison-escape": {
+   "segs": [
+    [
+     "yt-JpGjeUGSi5Y.mp4",
+     123.0,
+     5.0
+    ]
+   ],
+   "min": 4
+  },
+  "magneto-walk": {
+   "segs": [
+    [
+     "yt-JpGjeUGSi5Y.mp4",
+     132.0,
+     5.5
+    ]
+   ],
+   "min": 4
+  },
+  "logan-alkali": {
+   "segs": [
+    [
+     "yt-RKKFD6KLPt8.mp4",
+     28.0,
+     4.0
+    ]
+   ],
+   "min": 3.5
+  },
+  "weaponx": {
+   "segs": [
+    [
+     "yt-RKKFD6KLPt8.mp4",
+     13.0,
+     2.0
+    ],
+    [
+     "yt-RKKFD6KLPt8.mp4",
+     18.0,
+     1.6
+    ]
+   ],
+   "min": 3
+  },
+  "claws-blood": {
+   "segs": [
+    [
+     "yt-RKKFD6KLPt8.mp4",
+     21.0,
+     2.5
+    ]
+   ],
+   "min": 2.5
+  },
+  "stryker-grab": {
+   "segs": [
+    [
+     "yt-84W7HrlB0PI.mp4",
+     12.0,
+     6.0
+    ]
+   ],
+   "min": 4
+  },
+  "deathstrike": {
+   "segs": [
+    [
+     "yt-RKKFD6KLPt8.mp4",
+     84.0,
+     4.0
+    ]
+   ],
+   "min": 3,
+   "eq": "gamma=1.3"
+  },
+  "ds-fight": {
+   "segs": [
+    [
+     "yt-RKKFD6KLPt8.mp4",
+     109.0,
+     5.0
+    ]
+   ],
+   "min": 3,
+   "eq": "gamma=1.3"
+  },
+  "magneto-cerebro": {
+   "segs": [
+    [
+     "yt-jZjWVUxkyqc.mp4",
+     48.0,
+     3.5
+    ]
+   ],
+   "min": 3
+  },
+  "dam": {
+   "segs": [
+    [
+     "yt-FrLqM4-W53s.mp4",
+     24.0,
+     6.0
+    ]
+   ],
+   "min": 4
+  },
+  "jean-walk": {
+   "segs": [
+    [
+     "yt-FrLqM4-W53s.mp4",
+     50.0,
+     3.0
+    ],
+    [
+     "yt-FrLqM4-W53s.mp4",
+     58.0,
+     3.0
+    ]
+   ],
+   "min": 4
+  },
+  "jean-lift": {
+   "segs": [
+    [
+     "yt-FrLqM4-W53s.mp4",
+     106.0,
+     6.0
+    ]
+   ],
+   "min": 4
+  },
+  "jean-end": {
+   "segs": [
+    [
+     "yt-FrLqM4-W53s.mp4",
+     112.0,
+     3.0
+    ],
+    [
+     "yt-FrLqM4-W53s.mp4",
+     119.5,
+     2.5
+    ]
+   ],
+   "min": 4
+  }
+ }
+}

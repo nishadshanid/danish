@@ -1,0 +1,438 @@
+{
+ "id": "cup-the-walk",
+ "seriesTitle": "My Cup of Cinema",
+ "title": "The Walk (2015)",
+ "transitionSec": 0.3,
+ "transition": "dissolve",
+ "platform": "youtube",
+ "grade": {
+  "warm": 0.3,
+  "leak": 0.2,
+  "vignette": 0.6
+ },
+ "shots": [
+  {
+   "scene": "cupClip",
+   "durationSec": 7.5,
+   "narration": "415 meter uyaramulla randu buildinginte naduviloode wire valichu kettiyittu athinidayiloode nadakkan paranja ningal nadakkuvo?",
+   "props": {
+    "ep": "the-walk",
+    "cuts": [
+     {
+      "clip": "towerup",
+      "at": 0,
+      "z0": 1.0,
+      "z1": 1.12
+     },
+     {
+      "clip": "liberty",
+      "at": 0.29,
+      "rate": 0.6,
+      "z0": 1.02,
+      "z1": 1.1
+     },
+     {
+      "clip": "roofedge",
+      "at": 0.52,
+      "z0": 1.0,
+      "z1": 1.08
+     }
+    ],
+    "counter": {
+     "at": 0.05,
+     "len": 0.17,
+     "to": 415,
+     "unit": "m",
+     "ml": "ഉയരം",
+     "y": 520,
+     "until": 0.29
+    },
+    "captions": [
+     {
+      "at": 0.3,
+      "ml": "രണ്ട് കെട്ടിടങ്ങൾക്കിടയിൽ ഒരു കമ്പി",
+      "en": "A wire between two towers",
+      "until": 0.72
+     },
+     {
+      "at": 0.74,
+      "ml": "നിങ്ങൾ നടക്കുമോ?",
+      "en": "Would you walk it?"
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "scene": "cupClip",
+   "durationSec": 2.3,
+   "narration": "Kelkkumpol vattananennu thonnumallae?",
+   "props": {
+    "ep": "the-walk",
+    "cuts": [
+     {
+      "clip": "lookdown",
+      "at": 0,
+      "wobble": 1,
+      "z0": 1.06,
+      "z1": 1.2
+     }
+    ],
+    "captions": [
+     {
+      "at": 0.12,
+      "ml": "വട്ടാണെന്ന് തോന്നുന്നുണ്ടോ?",
+      "en": "Sounds crazy?",
+      "size": 70
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupPhoto",
+   "durationSec": 4.6,
+   "narration": "Ennal ee vattu cheytha oralundu, Philippe Petit enna French high-wire artist.",
+   "props": {
+    "ep": "the-walk",
+    "photos": [
+     {
+      "src": "petit-2009.jpg",
+      "pos": "35% 0%",
+      "z0": 1.0,
+      "z1": 1.07,
+      "label": "ഫിലിപ്പ് പെറ്റി",
+      "labelAt": 1.7,
+      "sub": "French high-wire artist",
+      "chip": "REAL PERSON",
+      "credit": "Photo: Petit, 2009 · CC BY 3.0"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupPhoto",
+   "durationSec": 6.5,
+   "narration": "New York-ile World Trade Center-inte twin towers-inte idayiloode kambi kettiyittu athiloode nadakkanamennayirunnu aalude dream.",
+   "props": {
+    "ep": "the-walk",
+    "photos": [
+     {
+      "src": "wtc-aerial.jpg",
+      "at": 0,
+      "pos": "50% 0%",
+      "z0": 1.02,
+      "z1": 1.05,
+      "shiftY": 270,
+      "label": "ട്വിൻ ടവേഴ്സ്",
+      "labelAt": 0.5,
+      "sub": "World Trade Center, New York",
+      "chip": "REAL PLACE"
+     },
+     {
+      "src": "petit-1974-wire.jpg",
+      "at": 0.66,
+      "mode": "print",
+      "credit": "Philippe Petit on the wire · 1974"
+     }
+    ],
+    "wire": {
+     "at": 0.34,
+     "until": 0.66,
+     "len": 0.14,
+     "x1": 396,
+     "y1": 416,
+     "x2": 838,
+     "y2": 448,
+     "walkAt": 0.5
+    },
+    "captions": [
+     {
+      "at": 0.69,
+      "ml": "അതായിരുന്നു ആളുടെ സ്വപ്നം",
+      "en": "That was his dream",
+      "y": 1290,
+      "size": 68
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupMystery",
+   "durationSec": 3.9,
+   "narration": "Ee sambavathine adisthanamakki 2015-il oru movie vannittundu.",
+   "props": {
+    "year": "2015",
+    "yearAt": 0.42,
+    "captions": [
+     {
+      "at": 0.12,
+      "ml": "ഈ സംഭവം സിനിമയായി",
+      "en": "This true story became a movie",
+      "y": 1290,
+      "size": 68
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.55,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "cupIntro",
+   "durationSec": 4.0,
+   "narration": "Welcome to My Cup of Cinema, appo",
+   "props": {
+    "logoAt": 0.22,
+    "wordAt": 0.385,
+    "outAt": 0.74
+   }
+  },
+  {
+   "scene": "cupClip",
+   "durationSec": 8.6,
+   "narration": "Ee impossible dream set aakkanum vendittu Philippe nadathunna preparations-um challenges-um athinidayilulla tension-um ee cinema valare adipoliyayi eduthu vechittundu.",
+   "props": {
+    "ep": "the-walk",
+    "cuts": [
+     {
+      "clip": "paper",
+      "at": 0,
+      "rate": 0.75
+     },
+     {
+      "clip": "rig",
+      "at": 0.326,
+      "rate": 0.8
+     },
+     {
+      "clip": "nightcrawl",
+      "at": 0.464,
+      "rate": 0.8
+     },
+     {
+      "clip": "beams",
+      "at": 0.558
+     },
+     {
+      "clip": "face",
+      "at": 0.73,
+      "rate": 0.7,
+      "z0": 1.0,
+      "z1": 1.1
+     }
+    ],
+    "captions": [
+     {
+      "at": 0.33,
+      "ml": "തയ്യാറെടുപ്പുകൾ",
+      "en": "Preparations",
+      "until": 0.455
+     },
+     {
+      "at": 0.464,
+      "ml": "വെല്ലുവിളികൾ",
+      "en": "Challenges",
+      "until": 0.55
+     },
+     {
+      "at": 0.62,
+      "ml": "ടെൻഷൻ",
+      "en": "Tension",
+      "until": 0.725
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupClip",
+   "durationSec": 4.0,
+   "narration": "Especially cinemayude visuals-um cinematography-yum okke vere level aanu.",
+   "props": {
+    "ep": "the-walk",
+    "cuts": [
+     {
+      "clip": "aerial",
+      "at": 0,
+      "z0": 1.0,
+      "z1": 1.12
+     },
+     {
+      "clip": "ledge",
+      "at": 0.56,
+      "z0": 1.0,
+      "z1": 1.06
+     }
+    ],
+    "captions": [
+     {
+      "at": 0.2,
+      "ml": "വിഷ്വൽസ് വേറെ ലെവൽ",
+      "en": "Visuals on another level"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupClip",
+   "durationSec": 4.7,
+   "narration": "Chila scenes ellam kanumpol sherickum aa height-il nammal nilkkunna oru feel kittum.",
+   "props": {
+    "ep": "the-walk",
+    "cuts": [
+     {
+      "clip": "walk",
+      "at": 0,
+      "from": 0.8,
+      "z0": 1.0,
+      "z1": 1.14,
+      "wobble": 0.35
+     }
+    ],
+    "captions": [
+     {
+      "at": 0.4,
+      "ml": "ആ ഉയരത്തിൽ നമ്മളും!",
+      "en": "You feel the height"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupVerdict",
+   "durationSec": 5.4,
+   "narration": "So it's an incredible true story, brilliant filmmaking, and an experience worth watching.",
+   "props": {
+    "ep": "the-walk",
+    "cuts": [
+     {
+      "clip": "walk",
+      "at": 0,
+      "from": 5.4,
+      "z0": 1.05,
+      "z1": 1.15
+     }
+    ],
+    "points": [
+     {
+      "at": 0.11,
+      "en": "Incredible true story",
+      "ml": "നടന്ന സംഭവം"
+     },
+     {
+      "at": 0.38,
+      "en": "Brilliant filmmaking",
+      "ml": "കിടിലൻ മേക്കിങ്"
+     },
+     {
+      "at": 0.62,
+      "en": "Worth the experience",
+      "ml": "കണ്ടിരിക്കേണ്ട അനുഭവം"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 2.05,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 3.3,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.22
+    }
+   ]
+  },
+  {
+   "scene": "cupReveal",
+   "durationSec": 3.8,
+   "narration": "Athanu 2015-il purathirangiya The Walk enna movie.",
+   "props": {
+    "ep": "the-walk",
+    "title": "THE WALK",
+    "year": "2015",
+    "flipAt": 0.57,
+    "captions": [
+     {
+      "at": 0.05,
+      "ml": "ആ സിനിമയാണ്…",
+      "en": "And that movie is…",
+      "y": 1300,
+      "size": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "src": "audio/sfx/chime.wav",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "cupComment",
+   "durationSec": 5.2,
+   "narration": "Ningal ee cinema kandittundenkil athinte experience thazhe comment cheyyu, kanathavarundenkil theerchayayum kandu nokkuka.",
+   "props": {
+    "ep": "the-walk",
+    "stampAt": 0.62,
+    "captions": [
+     {
+      "at": 0.08,
+      "ml": "കണ്ടവർ കമന്റ് ചെയ്യൂ",
+      "en": "Seen it? Tell me in the comments",
+      "until": 0.58,
+      "y": 1200,
+      "size": 70
+     },
+     {
+      "at": 0.6,
+      "ml": "കാണാത്തവർ ഉറപ്പായും കാണൂ",
+      "en": "Not yet? Must watch!",
+      "y": 1200,
+      "size": 70
+     }
+    ]
+   }
+  },
+  {
+   "scene": "cupOutro",
+   "durationSec": 7.5,
+   "narration": "Adutha movie suggestion-umayittu namukku veendum kanam. Athuvarekkum follow cheythu vecholu, Danish of All Trades. Thank you.",
+   "props": {
+    "ep": "the-walk",
+    "nextAt": 0.12,
+    "logoAt": 0.5
+   },
+   "overlays": [
+    {
+     "type": "cta",
+     "at": 3.0,
+     "ml": "Follow",
+     "y": 1290
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "narration": "audio/narration-cup-the-walk.wav",
+  "bgm": "audio/bgm-cup-the-walk-yt.wav",
+  "bgmVolume": 0.6,
+  "bgmDuckedVolume": 0.18,
+  "duckDb": -11,
+  "narrationOffsetSec": 0,
+  "sfx": {
+   "volume": 0.35
+  }
+ }
+}

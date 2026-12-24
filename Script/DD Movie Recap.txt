@@ -1,0 +1,14 @@
+01	X-Men (2000)
+02	X2: X-Men United (2003)
+03	Captain America: The First Avenger
+04	The Avengers
+05	Avengers: Infinity War
+06	Avengers: Endgame
+07	Loki – Seasons 1 & 2
+08	Shang-Chi and the Legend of the Ten Rings
+10	Black Panther: Wakanda Forever
+11	Captain America: Brave New World
+12	Deadpool & Wolverine
+13	Doctor Strange in the Multiverse of Madness
+14	Thunderbolts*
+15	The Fantastic Four: First Steps

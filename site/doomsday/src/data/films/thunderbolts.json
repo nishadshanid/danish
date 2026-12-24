@@ -1,0 +1,184 @@
+{
+ "id": "thunderbolts",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Yelena Belova, Natasha's sister, is doing dirty jobs for Valentina Allegra de Fontaine and wants out.",
+  "Val sends Yelena, John Walker, Ghost and Taskmaster to the same vault so they'll kill each other and bury her secret. Taskmaster dies.",
+  "The rest escape with Bob, the only survivor of Val's super-soldier project, Sentry.",
+  "Bucky Barnes, now a congressman, and Yelena's father Red Guardian join them.",
+  "Bob's dark side, the Void, swallows New York in shadow.",
+  "The team goes into the darkness and saves Bob together. Val then shows them to the world as 'the New Avengers'."
+ ],
+ "matters": "These are Doomsday's 'New Avengers'. Florence Pugh, Sebastian Stan, David Harbour, Wyatt Russell, Hannah John-Kamen and Lewis Pullman are all in the Avengers: Doomsday cast.",
+ "quiz": [
+  {
+   "q": "Who sends them all to the vault?",
+   "o": [
+    "Nick Fury",
+    "Valentina Allegra de Fontaine",
+    "Thaddeus Ross",
+    "Melina"
+   ],
+   "a": 1,
+   "why": "The CIA director who wants her secrets buried."
+  },
+  {
+   "q": "What's Bob's super-powered name?",
+   "o": [
+    "Sentry",
+    "Hyperion",
+    "Blue Marvel",
+    "Wonder Man"
+   ],
+   "a": 0,
+   "why": "With the power of a million exploding suns."
+  },
+  {
+   "q": "What's his dark side called?",
+   "o": [
+    "The Shadow",
+    "The Void",
+    "The Dark Sentry",
+    "Knull"
+   ],
+   "a": 1,
+   "why": "It turns people into shadows."
+  },
+  {
+   "q": "Who dies in the vault in Thunderbolts*?",
+   "o": [
+    "Ghost",
+    "Taskmaster",
+    "John Walker",
+    "Red Guardian"
+   ],
+   "a": 1,
+   "why": "Antonia Dreykov, killed early in the vault fight."
+  },
+  {
+   "q": "What does Val call the team?",
+   "o": [
+    "The Thunderbolts",
+    "The New Avengers",
+    "The Dark Avengers",
+    "S.W.O.R.D."
+   ],
+   "a": 1,
+   "why": "Hence the asterisk in the title."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's on the team?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/yelena-belova.webp",
+     "a": "Yelena Belova"
+    },
+    {
+     "img": "films/mcu/faces/bucky-barnes.webp",
+     "a": "Bucky Barnes"
+    },
+    {
+     "img": "films/mcu/faces/red-guardian.webp",
+     "a": "Red Guardian"
+    },
+    {
+     "img": "films/mcu/faces/john-walker.webp",
+     "a": "John Walker"
+    },
+    {
+     "img": "films/mcu/faces/ghost.webp",
+     "a": "Ghost"
+    },
+    {
+     "img": "films/mcu/faces/bob.webp",
+     "a": "Bob"
+    },
+    {
+     "img": "films/mcu/faces/valentina.webp",
+     "a": "Valentina"
+    }
+   ],
+   "pool": [
+    "Yelena Belova",
+    "Bucky Barnes",
+    "Red Guardian",
+    "John Walker",
+    "Ghost",
+    "Bob",
+    "Valentina",
+    "Taskmaster",
+    "Mel"
+   ]
+  },
+  {
+   "type": "match",
+   "title": "Meet the team",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Yelena",
+     "Trained in the Red Room"
+    ],
+    [
+     "Red Guardian",
+     "Russia's super-soldier"
+    ],
+    [
+     "John Walker",
+     "A former Captain America"
+    ],
+    [
+     "Ghost",
+     "Phases through walls"
+    ],
+    [
+     "Bucky",
+     "Metal arm, now a congressman"
+    ],
+    [
+     "Bob",
+     "The power of a million suns"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "The vault job"
+    },
+    {
+     "label": "Taskmaster is killed"
+    },
+    {
+     "label": "They meet Bob"
+    },
+    {
+     "label": "Bucky joins"
+    },
+    {
+     "label": "The Void covers New York"
+    },
+    {
+     "label": "Val names them the New Avengers"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "Yelena, Bucky, Red Guardian, John Walker and Ghost are thrown together. All of them are in the Doomsday cast.",
+  "Meet Bob, a new and very powerful face.",
+  "Stay for the post-credits scene. It leads directly towards Doomsday."
+ ],
+ "assets": []
+}

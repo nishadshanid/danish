@@ -1,0 +1,172 @@
+{
+ "id": "infinity-war",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Thanos attacks the Asgardian refugee ship, takes the Space Stone and kills Loki.",
+  "His children attack New York for the Time Stone and kidnap Doctor Strange. Iron Man and Spider-Man follow them into space.",
+  "Thor gets a new weapon, Stormbreaker, forged in a dying star. Thanos gives up Gamora on Vormir to get the Soul Stone.",
+  "On Titan the heroes almost pull off the Gauntlet. Strange gives up the Time Stone to save Tony's life.",
+  "In Wakanda the heroes protect Vision. Wanda destroys the Mind Stone, but Thanos turns back time and takes it.",
+  "Thor's axe hits Thanos in the chest, not the head. Thanos snaps, and half of all life turns to dust."
+ ],
+ "matters": "The snap is the biggest event in the MCU. Everything after Endgame, from Sam's shield to the broken multiverse, comes out of what Thanos does here.",
+ "quiz": [
+  {
+   "q": "Who dies in the opening scene?",
+   "o": [
+    "Thor",
+    "Loki",
+    "Valkyrie",
+    "Korg"
+   ],
+   "a": 1,
+   "why": "Loki, on the refugee ship, along with Heimdall."
+  },
+  {
+   "q": "Where is the Soul Stone?",
+   "o": [
+    "Knowhere",
+    "Vormir",
+    "Titan",
+    "Xandar"
+   ],
+   "a": 1,
+   "why": "A stone that demands a sacrifice: someone you love."
+  },
+  {
+   "q": "What weapon does Thor forge?",
+   "o": [
+    "Mjolnir",
+    "Stormbreaker",
+    "Jarnbjorn",
+    "The Bifrost Sword"
+   ],
+   "a": 1,
+   "why": "At Nidavellir, with the help of Eitri."
+  },
+  {
+   "q": "Why does Strange give up the Time Stone?",
+   "o": [
+    "To save Tony",
+    "He's tricked",
+    "To save Wakanda",
+    "He loses a fight"
+   ],
+   "a": 0,
+   "why": "He's seen the one future where they win."
+  },
+  {
+   "q": "Which stone does Thanos take last?",
+   "o": [
+    "Time",
+    "Soul",
+    "Mind",
+    "Reality"
+   ],
+   "a": 2,
+   "why": "Ripped from Vision's forehead in Wakanda."
+  }
+ ],
+ "games": [
+  {
+   "type": "said",
+   "title": "Who said it?",
+   "intro": "Read the line. Pick who says it in the film.",
+   "items": [
+    {
+     "q": "Dread it. Run from it. Destiny arrives all the same.",
+     "a": "Thanos"
+    },
+    {
+     "q": "I don't feel so good.",
+     "a": "Peter Parker"
+    },
+    {
+     "q": "We don't trade lives.",
+     "a": "Steve Rogers"
+    },
+    {
+     "q": "Bring me Thanos!",
+     "a": "Thor"
+    },
+    {
+     "q": "We're in the endgame now.",
+     "a": "Doctor Strange"
+    }
+   ],
+   "pool": [
+    "Thanos",
+    "Peter Parker",
+    "Steve Rogers",
+    "Thor",
+    "Doctor Strange",
+    "Tony Stark",
+    "Gamora",
+    "Star-Lord",
+    "T'Challa"
+   ],
+   "win": "Perfect. You know your lines.",
+   "lose": "Some of those lines are hard to place."
+  },
+  {
+   "type": "match",
+   "title": "Where was each stone?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Space Stone",
+     "Kept in the Tesseract"
+    ],
+    [
+     "Mind Stone",
+     "In Vision's forehead"
+    ],
+    [
+     "Time Stone",
+     "Inside Strange's amulet"
+    ],
+    [
+     "Soul Stone",
+     "Hidden on Vormir"
+    ],
+    [
+     "Reality Stone",
+     "With the Collector on Knowhere"
+    ],
+    [
+     "Power Stone",
+     "Taken from Xandar"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Thanos takes the Space Stone"
+    },
+    {
+     "label": "Strange is kidnapped in New York"
+    },
+    {
+     "label": "Gamora on Vormir"
+    },
+    {
+     "label": "The battle on Titan"
+    },
+    {
+     "label": "The battle of Wakanda"
+    },
+    {
+     "label": "The snap"
+    }
+   ]
+  }
+ ]
+}

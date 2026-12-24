@@ -1,0 +1,3874 @@
+[
+ {
+  "q": "Who directed X-Men (2000)?",
+  "o": [
+   "Sam Raimi",
+   "Brett Ratner",
+   "James Mangold",
+   "Bryan Singer"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Magneto in X-Men (2000)?",
+  "o": [
+   "Brian Cox",
+   "Patrick Stewart",
+   "Ian McKellen",
+   "Christopher Lee"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Storm in X-Men (2000)?",
+  "o": [
+   "Anna Paquin",
+   "Rebecca Romijn",
+   "Famke Janssen",
+   "Halle Berry"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Rogue in X-Men (2000)?",
+  "o": [
+   "Famke Janssen",
+   "Halle Berry",
+   "Elliot Page",
+   "Anna Paquin"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Jean Grey in X-Men (2000)?",
+  "o": [
+   "Halle Berry",
+   "Anna Paquin",
+   "Famke Janssen",
+   "Rebecca Romijn"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), what is Rogue's real first name?",
+  "o": [
+   "Marie",
+   "Jubilee",
+   "Jean",
+   "Kitty"
+  ],
+  "a": 0,
+  "why": "She tells Logan her name is Marie."
+ },
+ {
+  "q": "In X-Men (2000), where does Rogue first meet Logan?",
+  "o": [
+   "A diner in New York",
+   "Xavier's school",
+   "A train station",
+   "A bar in Canada"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), how is Logan earning money when we first meet him?",
+  "o": [
+   "Driving a truck",
+   "Working as a bodyguard",
+   "Cage fighting",
+   "Working as a lumberjack"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), what happens to Senator Kelly after Magneto changes him?",
+  "o": [
+   "He becomes invisible",
+   "He turns to stone",
+   "He grows claws",
+   "His body turns to water"
+  ],
+  "a": 3,
+  "why": "The forced mutation is unstable and kills him."
+ },
+ {
+  "q": "In X-Men (2000), on which landmark does Magneto set up his machine?",
+  "o": [
+   "The Golden Gate Bridge",
+   "The Brooklyn Bridge",
+   "The Statue of Liberty",
+   "The Empire State Building"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), on which island are the world leaders meeting?",
+  "o": [
+   "Genosha",
+   "Ellis Island",
+   "Muir Island",
+   "Alcatraz"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), who is Mystique disguised as at the end of the film?",
+  "o": [
+   "Cyclops",
+   "Senator Kelly",
+   "Professor X",
+   "The President"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), what is Magneto's prison made of?",
+  "o": [
+   "Plastic",
+   "Adamantium",
+   "Steel",
+   "Concrete"
+  ],
+  "a": 0,
+  "why": "No metal, so he has nothing to control."
+ },
+ {
+  "q": "In X-Men (2000), which game do Xavier and Magneto play in the last scene?",
+  "o": [
+   "Backgammon",
+   "Chess",
+   "Cards",
+   "Checkers"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), which mutant attacks with a very long tongue?",
+  "o": [
+   "Mystique",
+   "Sabretooth",
+   "Toad",
+   "Pyro"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), which costume does Cyclops joke about instead of black leather?",
+  "o": [
+   "Yellow spandex",
+   "Green armour",
+   "Red capes",
+   "Blue jeans"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), what happens when Rogue touches someone?",
+  "o": [
+   "She drains their life and powers",
+   "She copies their face",
+   "She reads their mind",
+   "She freezes them"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), what does Magneto's helmet protect him from?",
+  "o": [
+   "Storm's lightning",
+   "Cyclops's eye beams",
+   "Wolverine's claws",
+   "Xavier's telepathy"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), what does Logan give Rogue before he leaves?",
+  "o": [
+   "A photograph",
+   "His motorcycle keys",
+   "His jacket",
+   "His dog tags"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), which US state does Rogue come from?",
+  "o": [
+   "Texas",
+   "Alaska",
+   "Mississippi",
+   "New York"
+  ],
+  "a": 2,
+  "why": "She runs away from Meridian, Mississippi."
+ },
+ {
+  "q": "In X-Men (2000), who does Wolverine fight on top of the Statue of Liberty?",
+  "o": [
+   "Toad",
+   "Magneto",
+   "Mystique",
+   "Sabretooth"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), who secretly damages Cerebro so that it hurts Xavier?",
+  "o": [
+   "Senator Kelly",
+   "Sabretooth",
+   "Mystique",
+   "Toad"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X-Men (2000), which villain does Storm strike with lightning?",
+  "o": [
+   "Sabretooth",
+   "Magneto",
+   "Toad",
+   "Mystique"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In which year was X2 released?",
+  "o": [
+   "2002",
+   "2003",
+   "2004",
+   "2001"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Nightcrawler in X2?",
+  "o": [
+   "Aaron Stanford",
+   "Brian Cox",
+   "Shawn Ashmore",
+   "Alan Cumming"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays William Stryker in X2?",
+  "o": [
+   "Ian McKellen",
+   "Brian Cox",
+   "Bruce Davison",
+   "Alan Cumming"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, what is Nightcrawler's real name?",
+  "o": [
+   "Jason Stryker",
+   "John Allerdyce",
+   "Bobby Drake",
+   "Kurt Wagner"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In X2, which mutant with metal claws works for Stryker?",
+  "o": [
+   "Jubilee",
+   "Mystique",
+   "Lady Deathstrike",
+   "Kitty Pryde"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X2, how does Wolverine defeat Lady Deathstrike?",
+  "o": [
+   "He drowns her in the lake",
+   "He throws her off the dam",
+   "He fills her with liquid adamantium",
+   "He cuts off her claws"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X2, what is the power of Stryker's son Jason?",
+  "o": [
+   "Creating illusions",
+   "Controlling metal",
+   "Controlling fire",
+   "Super strength"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X2, where did Nightcrawler once perform?",
+  "o": [
+   "In a theatre",
+   "In a rock band",
+   "In a magic show",
+   "In a circus"
+  ],
+  "a": 3,
+  "why": "He was a star of the Munich Circus."
+ },
+ {
+  "q": "In X2, whose family home do Logan and the students hide in?",
+  "o": [
+   "Bobby Drake's",
+   "Rogue's",
+   "Jean Grey's",
+   "Pyro's"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X2, who calls the police while the mutants are at Bobby's house?",
+  "o": [
+   "His mother",
+   "A neighbour",
+   "His father",
+   "His brother"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In X2, what is Pyro's real name?",
+  "o": [
+   "Kurt Wagner",
+   "John Allerdyce",
+   "Bobby Drake",
+   "Piotr Rasputin"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, what is the limit of Pyro's power?",
+  "o": [
+   "He can only use it at night",
+   "He cannot touch water",
+   "He cannot create fire himself",
+   "He burns himself each time"
+  ],
+  "a": 2,
+  "why": "He carries a lighter because he can only control fire."
+ },
+ {
+  "q": "In X2, what is Iceman's real name?",
+  "o": [
+   "Scott Summers",
+   "Bobby Drake",
+   "Kurt Wagner",
+   "John Allerdyce"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, what shape glows under the lake in the last shot?",
+  "o": [
+   "A helmet",
+   "A fiery bird",
+   "A giant X",
+   "A human face"
+  ],
+  "a": 1,
+  "why": "It hints at Jean returning as the Phoenix."
+ },
+ {
+  "q": "In X2, who does Magneto turn Stryker's Cerebro against?",
+  "o": [
+   "All humans",
+   "All mutants",
+   "The X-Men",
+   "The US army"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X2, who is left chained to die at Alkali Lake?",
+  "o": [
+   "William Stryker",
+   "Pyro",
+   "Magneto",
+   "Jason Stryker"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X2, which famous building is attacked in the opening scene?",
+  "o": [
+   "The United Nations",
+   "The White House",
+   "The Pentagon",
+   "The Statue of Liberty"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, what message is tied to the knife left for the President?",
+  "o": [
+   "Free Magneto",
+   "Mutants Are Coming",
+   "Mutant Freedom Now",
+   "No More Humans"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X2, how does Storm shake off the fighter jets chasing the X-Jet?",
+  "o": [
+   "She creates tornadoes",
+   "She strikes them with hail",
+   "She hides the jet in fog",
+   "She freezes their engines"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X2, who catches the falling X-Jet just before it hits the ground?",
+  "o": [
+   "Nightcrawler",
+   "Storm",
+   "Magneto",
+   "Jean Grey"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In X2, which student escapes the school attack by walking through walls?",
+  "o": [
+   "Jubilee",
+   "Kitty Pryde",
+   "Siryn",
+   "Rogue"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, which student turns his skin into steel during the school attack?",
+  "o": [
+   "Colossus",
+   "Pyro",
+   "Iceman",
+   "Cyclops"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In X2, who does Mystique pretend to be to get inside Stryker's base?",
+  "o": [
+   "Cyclops",
+   "Wolverine",
+   "Stryker",
+   "Nightcrawler"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, what is Stryker's secret base built inside?",
+  "o": [
+   "A submarine",
+   "A prison",
+   "A dam",
+   "A volcano"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who directed Captain America: The First Avenger?",
+  "o": [
+   "Joss Whedon",
+   "Jon Favreau",
+   "Kenneth Branagh",
+   "Joe Johnston"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which year was Captain America: The First Avenger released?",
+  "o": [
+   "2008",
+   "2011",
+   "2012",
+   "2010"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Peggy Carter in Captain America: The First Avenger?",
+  "o": [
+   "Natalie Portman",
+   "Hayley Atwell",
+   "Scarlett Johansson",
+   "Emily VanCamp"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Red Skull in Captain America: The First Avenger?",
+  "o": [
+   "Stanley Tucci",
+   "Tommy Lee Jones",
+   "Hugo Weaving",
+   "Toby Jones"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Bucky Barnes in Captain America: The First Avenger?",
+  "o": [
+   "Chris Evans",
+   "Anthony Mackie",
+   "Sebastian Stan",
+   "Dominic Cooper"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Dr. Erskine in Captain America: The First Avenger?",
+  "o": [
+   "Toby Jones",
+   "Stanley Tucci",
+   "Tommy Lee Jones",
+   "Hugo Weaving"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what is Red Skull's real name?",
+  "o": [
+   "Arnim Zola",
+   "Helmut Zemo",
+   "Johann Schmidt",
+   "Heinz Kruger"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, who is Red Skull's top scientist?",
+  "o": [
+   "Heinz Kruger",
+   "Howard Stark",
+   "Abraham Erskine",
+   "Arnim Zola"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what is Steve's special team called?",
+  "o": [
+   "The Invaders",
+   "The Strategic Reserve",
+   "The Liberty Squad",
+   "The Howling Commandos"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, how does Bucky seem to die?",
+  "o": [
+   "He dies in a plane crash",
+   "He is shot by Red Skull",
+   "He falls from a train",
+   "He is caught in an explosion"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what does Steve throw himself on in training?",
+  "o": [
+   "A grenade",
+   "A land mine",
+   "A barbed wire fence",
+   "A burning flag"
+  ],
+  "a": 0,
+  "why": "It was a dummy, used to test the recruits."
+ },
+ {
+  "q": "In Captain America: The First Avenger, who makes Steve's round shield?",
+  "o": [
+   "Howard Stark",
+   "Peggy Carter",
+   "Dr. Erskine",
+   "Colonel Phillips"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, how long has Steve slept when he wakes up?",
+  "o": [
+   "Almost 70 years",
+   "Almost 20 years",
+   "Almost 100 years",
+   "Almost 40 years"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what tells Steve the hospital room is fake?",
+  "o": [
+   "The nurse's accent",
+   "A wrong date on the calendar",
+   "A modern phone on the table",
+   "An old baseball game on the radio"
+  ],
+  "a": 3,
+  "why": "He had been at that game himself in 1941."
+ },
+ {
+  "q": "In Captain America: The First Avenger, whose photo is inside Steve's compass?",
+  "o": [
+   "Peggy Carter",
+   "Dr. Erskine",
+   "Bucky Barnes",
+   "His mother"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, who kills Dr. Erskine?",
+  "o": [
+   "Arnim Zola",
+   "A Hydra spy",
+   "Red Skull",
+   "Colonel Phillips"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, how does Steve get the flag off the pole?",
+  "o": [
+   "He pulls the pin so the pole falls",
+   "He asks Bucky to lift him",
+   "He climbs to the top",
+   "He throws his shield at it"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what do Hydra soldiers shout?",
+  "o": [
+   "Long live the Skull",
+   "Hail Hydra",
+   "Glory to Hydra",
+   "Hydra forever"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, where does Red Skull find the Tesseract?",
+  "o": [
+   "Austria",
+   "Norway",
+   "Germany",
+   "Italy"
+  ],
+  "a": 1,
+  "why": "It was hidden in a church in Tonsberg."
+ },
+ {
+  "q": "In Captain America: The First Avenger, what happens when Red Skull holds the Tesseract?",
+  "o": [
+   "He vanishes into a beam of light",
+   "He freezes solid",
+   "He becomes a giant",
+   "He turns to dust"
+  ],
+  "a": 0,
+  "why": "It sent him to Vormir, as Infinity War later shows."
+ },
+ {
+  "q": "In Captain America: The First Avenger, who is Steve talking to as the plane goes down?",
+  "o": [
+   "Colonel Phillips",
+   "Peggy Carter",
+   "Howard Stark",
+   "Bucky Barnes"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what is Bucky's full name?",
+  "o": [
+   "John Buchanan Barnes",
+   "James Buchanan Barnes",
+   "James Bradley Barnes",
+   "Benjamin James Barnes"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: The First Avenger, what does Erskine ask Steve to stay?",
+  "o": [
+   "A brave leader",
+   "A good man",
+   "A perfect soldier",
+   "A loyal friend"
+  ],
+  "a": 1,
+  "why": "'Not a perfect soldier, but a good man.'"
+ },
+ {
+  "q": "Who plays Hawkeye in The Avengers (2012)?",
+  "o": [
+   "Clark Gregg",
+   "Mark Ruffalo",
+   "Jeremy Renner",
+   "Chris Hemsworth"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Bruce Banner in The Avengers (2012)?",
+  "o": [
+   "Jeremy Renner",
+   "Mark Ruffalo",
+   "Eric Bana",
+   "Clark Gregg"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Nick Fury in The Avengers (2012)?",
+  "o": [
+   "Laurence Fishburne",
+   "Don Cheadle",
+   "Idris Elba",
+   "Samuel L. Jackson"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), what food does the team eat after the battle?",
+  "o": [
+   "Shawarma",
+   "Tacos",
+   "Burgers",
+   "Pizza"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), what is S.H.I.E.L.D.'s flying base called?",
+  "o": [
+   "The Helicarrier",
+   "The Milano",
+   "The Triskelion",
+   "The Quinjet"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), what secret does Banner share before turning into Hulk?",
+  "o": [
+   "He can no longer change",
+   "He is never afraid",
+   "He feels no pain",
+   "He is always angry"
+  ],
+  "a": 3,
+  "why": "'That's my secret, Cap. I'm always angry.'"
+ },
+ {
+  "q": "In The Avengers (2012), in which country does Natasha find Bruce Banner?",
+  "o": [
+   "Russia",
+   "India",
+   "Canada",
+   "Brazil"
+  ],
+  "a": 1,
+  "why": "He is working as a doctor in Kolkata."
+ },
+ {
+  "q": "In The Avengers (2012), in which country do the heroes first capture Loki?",
+  "o": [
+   "Germany",
+   "Norway",
+   "France",
+   "Russia"
+  ],
+  "a": 0,
+  "why": "He gives himself up in Stuttgart."
+ },
+ {
+  "q": "In The Avengers (2012), where is the portal machine set up?",
+  "o": [
+   "In Central Park",
+   "On the Empire State Building",
+   "On the Helicarrier",
+   "On top of Stark Tower"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), who closes the portal over the city?",
+  "o": [
+   "Iron Man",
+   "Hawkeye",
+   "Thor",
+   "Black Widow"
+  ],
+  "a": 3,
+  "why": "She uses Loki's scepter on the machine."
+ },
+ {
+  "q": "In The Avengers (2012), which scientist does Loki control to build the portal?",
+  "o": [
+   "Hank Pym",
+   "Erik Selvig",
+   "Jane Foster",
+   "Bruce Banner"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), what does Coulson want Captain America to sign?",
+  "o": [
+   "A poster",
+   "His trading cards",
+   "A comic book",
+   "His shield"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), which hero does Thor fight first in the forest?",
+  "o": [
+   "Hawkeye",
+   "Hulk",
+   "Captain America",
+   "Iron Man"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), how does Tony describe himself to Steve?",
+  "o": [
+   "Genius, billionaire, playboy",
+   "Soldier, hero, legend",
+   "Rich, smart, handsome",
+   "Inventor, pilot, dreamer"
+  ],
+  "a": 0,
+  "why": "He adds 'philanthropist' at the end."
+ },
+ {
+  "q": "In The Avengers (2012), how does Natasha free Hawkeye from Loki's control?",
+  "o": [
+   "A kiss",
+   "A special serum",
+   "Breaking the scepter",
+   "A hard hit to the head"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), what does Loki drop from the Helicarrier with Thor inside?",
+  "o": [
+   "A cargo container",
+   "A Quinjet",
+   "A glass cage built for Hulk",
+   "An escape pod"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), which letter is left on Stark Tower at the end?",
+  "o": [
+   "A",
+   "T",
+   "S",
+   "K"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), who tells Loki 'We have a Hulk'?",
+  "o": [
+   "Nick Fury",
+   "Tony Stark",
+   "Steve Rogers",
+   "Thor"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), what one-word order does Captain America give Hulk?",
+  "o": [
+   "Roar",
+   "Jump",
+   "Smash",
+   "Charge"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), where does Thor take Loki at the end?",
+  "o": [
+   "Asgard",
+   "Jotunheim",
+   "Vormir",
+   "A S.H.I.E.L.D. prison"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), who does Tony try to call while carrying the missile?",
+  "o": [
+   "James Rhodes",
+   "Bruce Banner",
+   "Pepper Potts",
+   "Nick Fury"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In The Avengers (2012), who plays S.H.I.E.L.D. agent Maria Hill?",
+  "o": [
+   "Hayley Atwell",
+   "Gwyneth Paltrow",
+   "Cobie Smulders",
+   "Scarlett Johansson"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In which year was Avengers: Infinity War released?",
+  "o": [
+   "2018",
+   "2019",
+   "2017",
+   "2016"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Thanos in Avengers: Infinity War?",
+  "o": [
+   "Peter Dinklage",
+   "Dave Bautista",
+   "James Spader",
+   "Josh Brolin"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, what is Thanos's home planet?",
+  "o": [
+   "Titan",
+   "Xandar",
+   "Sakaar",
+   "Knowhere"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, which child of Thanos kidnaps Doctor Strange?",
+  "o": [
+   "Ebony Maw",
+   "Proxima Midnight",
+   "Cull Obsidian",
+   "Corvus Glaive"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, where does Thor go to get a new weapon?",
+  "o": [
+   "Nidavellir",
+   "Vormir",
+   "Knowhere",
+   "Xandar"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who plays the giant dwarf Eitri?",
+  "o": [
+   "Peter Dinklage",
+   "Benicio del Toro",
+   "Idris Elba",
+   "Josh Brolin"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who provides the handle for Stormbreaker?",
+  "o": [
+   "Thor",
+   "Eitri",
+   "Rocket",
+   "Groot"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who guards the Soul Stone?",
+  "o": [
+   "Heimdall",
+   "The Collector",
+   "Red Skull",
+   "Ebony Maw"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who was keeping the Reality Stone?",
+  "o": [
+   "The Collector",
+   "Doctor Strange",
+   "Nova Corps",
+   "The Grandmaster"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, how many futures does Strange see where they win?",
+  "o": [
+   "Fourteen",
+   "One",
+   "None",
+   "Three"
+  ],
+  "a": 1,
+  "why": "One out of 14,000,605."
+ },
+ {
+  "q": "In Avengers: Infinity War, whose anger ruins the plan to take the Gauntlet on Titan?",
+  "o": [
+   "Star-Lord",
+   "Drax",
+   "Nebula",
+   "Tony Stark"
+  ],
+  "a": 0,
+  "why": "He attacks Thanos after learning Gamora is dead."
+ },
+ {
+  "q": "In Avengers: Infinity War, what animal does Thor keep calling Rocket?",
+  "o": [
+   "Squirrel",
+   "Fox",
+   "Rabbit",
+   "Raccoon"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who has to destroy the Mind Stone?",
+  "o": [
+   "Shuri",
+   "Captain America",
+   "Wanda",
+   "Thor"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who says 'I don't feel so good' while fading away?",
+  "o": [
+   "Bucky Barnes",
+   "Groot",
+   "Doctor Strange",
+   "Peter Parker"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, what does Thanos say Thor should have aimed for?",
+  "o": [
+   "The Gauntlet",
+   "The heart",
+   "The arm",
+   "The head"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who does Nick Fury signal before he turns to dust?",
+  "o": [
+   "Captain Marvel",
+   "Thor",
+   "Tony Stark",
+   "Captain America"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, what does Banner fight in when Hulk refuses to come out?",
+  "o": [
+   "A Wakandan fighter jet",
+   "A Quinjet",
+   "The Iron Spider suit",
+   "The Hulkbuster armour"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, who does Heimdall send to Earth in the opening scene?",
+  "o": [
+   "Hulk",
+   "Thor",
+   "Valkyrie",
+   "Loki"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, what is Thanos's goal?",
+  "o": [
+   "To wipe out half of all life",
+   "To bring back his home planet",
+   "To rule the whole universe",
+   "To destroy Earth"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, in which country are Wanda and Vision hiding at the start?",
+  "o": [
+   "France",
+   "Norway",
+   "Scotland",
+   "Sokovia"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, which stone does Thanos already have when the film begins?",
+  "o": [
+   "The Power Stone",
+   "The Soul Stone",
+   "The Reality Stone",
+   "The Space Stone"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, which of these Guardians survives the snap?",
+  "o": [
+   "Drax",
+   "Rocket",
+   "Groot",
+   "Mantis"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Infinity War, what holds the Time Stone?",
+  "o": [
+   "The Tesseract",
+   "The Aether",
+   "The Eye of Agamotto",
+   "The Orb"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who rescues Tony and Nebula from deep space?",
+  "o": [
+   "Rocket",
+   "Thor",
+   "Captain Marvel",
+   "Doctor Strange"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who kills Thanos at the start of the film?",
+  "o": [
+   "Captain Marvel",
+   "Tony Stark",
+   "Thor",
+   "Nebula"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, what sets Scott Lang free from the Quantum Realm?",
+  "o": [
+   "A power cut",
+   "Hank Pym",
+   "His daughter Cassie",
+   "A rat"
+  ],
+  "a": 3,
+  "why": "It walks over the controls in the van."
+ },
+ {
+  "q": "In Avengers: Endgame, what name is used for Clint's sword-carrying vigilante look?",
+  "o": [
+   "Ronin",
+   "Hunter",
+   "Nomad",
+   "Shadow"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, what is the name of Tony Stark's daughter?",
+  "o": [
+   "Lila",
+   "Cassie",
+   "Maria",
+   "Morgan"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who first says 'I love you 3000'?",
+  "o": [
+   "Pepper Potts",
+   "Peter Parker",
+   "Morgan Stark",
+   "Tony Stark"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, what is the town where Thor lives on Earth called?",
+  "o": [
+   "Little Asgard",
+   "New Asgard",
+   "Valhalla",
+   "Thorsby"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, which year do Tony and Steve visit to get the Tesseract?",
+  "o": [
+   "1945",
+   "1970",
+   "1991",
+   "1985"
+  ],
+  "a": 1,
+  "why": "They go to Camp Lehigh in New Jersey."
+ },
+ {
+  "q": "In Avengers: Endgame, who does Tony meet in the past at the army camp?",
+  "o": [
+   "His father Howard",
+   "His mother Maria",
+   "A young Nick Fury",
+   "Dr. Erskine"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who does Thor meet again on Asgard?",
+  "o": [
+   "His mother Frigga",
+   "His brother Loki",
+   "His father Odin",
+   "Heimdall"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, on which planet do Rhodey and Nebula take the Power Stone?",
+  "o": [
+   "Titan",
+   "Vormir",
+   "Morag",
+   "Xandar"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, what does Cap whisper to get the scepter in the elevator?",
+  "o": [
+   "Avengers assemble",
+   "Code green",
+   "Hail Hydra",
+   "Fury sent me"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who gives Hulk the Time Stone in 2012?",
+  "o": [
+   "The Ancient One",
+   "Wong",
+   "Doctor Strange",
+   "Mordo"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who says 'Avengers, assemble' before the final battle?",
+  "o": [
+   "Black Panther",
+   "Captain America",
+   "Iron Man",
+   "Thor"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who does Steve go back in time to live his life with?",
+  "o": [
+   "Sharon Carter",
+   "Peggy Carter",
+   "Bucky Barnes",
+   "Natasha Romanoff"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who does Thor leave in charge of New Asgard?",
+  "o": [
+   "Loki",
+   "Korg",
+   "Sif",
+   "Valkyrie"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, what does Thanos say just before Tony's snap?",
+  "o": [
+   "I am unstoppable",
+   "I am destiny",
+   "I am inevitable",
+   "I am the end"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who destroys Thanos's warship in the final battle?",
+  "o": [
+   "Scarlet Witch",
+   "Captain Marvel",
+   "Thor",
+   "Iron Man"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who does Captain America fight in 2012 New York?",
+  "o": [
+   "His past self",
+   "Crossbones",
+   "The Winter Soldier",
+   "Loki"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who escapes with the Tesseract in 2012?",
+  "o": [
+   "Thanos",
+   "Red Skull",
+   "Nebula",
+   "Loki"
+  ],
+  "a": 3,
+  "why": "This escape is where the Loki series begins."
+ },
+ {
+  "q": "In Avengers: Endgame, which video game is Thor playing in his house?",
+  "o": [
+   "Fortnite",
+   "Minecraft",
+   "FIFA",
+   "Call of Duty"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, what does Scott Lang call the time travel mission?",
+  "o": [
+   "A time heist",
+   "Operation Rewind",
+   "A time jump",
+   "The long shot"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Avengers: Endgame, who plays the Ancient One?",
+  "o": [
+   "Brie Larson",
+   "Rachel McAdams",
+   "Cate Blanchett",
+   "Tilda Swinton"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which year did Loki season 1 come out?",
+  "o": [
+   "2020",
+   "2021",
+   "2019",
+   "2022"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, who is said to have created the TVA?",
+  "o": [
+   "The Celestials",
+   "The Time-Keepers",
+   "The Watchers",
+   "The Elders of Asgard"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, how many Time-Keepers are there?",
+  "o": [
+   "Five",
+   "Two",
+   "Three",
+   "Seven"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what are the Time-Keepers revealed to be?",
+  "o": [
+   "Robots",
+   "Skrulls",
+   "Ghosts",
+   "Loki variants"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Sylvie in Loki season 1?",
+  "o": [
+   "Wunmi Mosaku",
+   "Tara Strong",
+   "Gugu Mbatha-Raw",
+   "Sophia Di Martino"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Ravonna Renslayer in Loki season 1?",
+  "o": [
+   "Sophia Di Martino",
+   "Wunmi Mosaku",
+   "Sasha Lane",
+   "Gugu Mbatha-Raw"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what does Mobius dream of riding one day?",
+  "o": [
+   "A motorcycle",
+   "A speedboat",
+   "A jet ski",
+   "A horse"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what does the TVA call the one approved flow of time?",
+  "o": [
+   "The Golden Path",
+   "The Prime Line",
+   "The True Branch",
+   "The Sacred Timeline"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what is an event that creates a new branch called?",
+  "o": [
+   "A variance",
+   "A Nexus event",
+   "A red line",
+   "A time quake"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what really happens to people who are pruned?",
+  "o": [
+   "They are erased forever",
+   "They are sent to the Void",
+   "They are frozen in time",
+   "They are sent back home"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, which animal is one of the Loki variants in the Void?",
+  "o": [
+   "A snake",
+   "A wolf",
+   "A raven",
+   "An alligator"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, who plays Classic Loki?",
+  "o": [
+   "Owen Wilson",
+   "Richard E. Grant",
+   "Jonathan Majors",
+   "Anthony Hopkins"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what does Classic Loki create to distract Alioth?",
+  "o": [
+   "A second Alioth",
+   "A giant wall of ice",
+   "An illusion of Asgard",
+   "An army of Lokis"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, who kills He Who Remains?",
+  "o": [
+   "Sylvie",
+   "Loki",
+   "Mobius",
+   "Ravonna Renslayer"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what is the handheld device TVA agents use to open time doors?",
+  "o": [
+   "A Time Stick",
+   "A TemPad",
+   "A Reset Charge",
+   "A Loom Key"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what does Loki find lying in a TVA desk drawer?",
+  "o": [
+   "His old helmet",
+   "Pym Particles",
+   "Infinity Stones",
+   "Thor's hammer"
+  ],
+  "a": 2,
+  "why": "TVA staff use them as paperweights."
+ },
+ {
+  "q": "In Loki season 1, where does Sylvie hide from the TVA?",
+  "o": [
+   "Inside apocalypses",
+   "At the end of time",
+   "Inside the TVA itself",
+   "On Asgard"
+  ],
+  "a": 0,
+  "why": "Nothing done there can change the timeline."
+ },
+ {
+  "q": "In Loki season 1, which real-life plane hijacker is Loki shown to have been?",
+  "o": [
+   "D.B. Cooper",
+   "Butch Cassidy",
+   "Frank Abagnale",
+   "Jesse James"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what is about to destroy Lamentis-1?",
+  "o": [
+   "A black hole",
+   "A falling moon",
+   "A giant flood",
+   "A dying sun"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who directed all the episodes of Loki season 1?",
+  "o": [
+   "Sam Raimi",
+   "Kate Herron",
+   "Jac Schaeffer",
+   "Matt Shakman"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "How many episodes are in Loki season 1?",
+  "o": [
+   "Ten",
+   "Six",
+   "Four",
+   "Eight"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, who plays Hunter B-15?",
+  "o": [
+   "Wunmi Mosaku",
+   "Sophia Di Martino",
+   "Gugu Mbatha-Raw",
+   "Lashana Lynch"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 1, what does Loki see in the TVA after Sylvie sends him back?",
+  "o": [
+   "A statue of himself",
+   "A statue of He Who Remains",
+   "A statue of Thanos",
+   "An empty building"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In which year did Loki season 2 come out?",
+  "o": [
+   "2023",
+   "2022",
+   "2024",
+   "2021"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, at which event do they find Victor Timely in 1893?",
+  "o": [
+   "A London science show",
+   "The Paris Exhibition",
+   "The New York Stock Exchange",
+   "The Chicago World's Fair"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, where is Sylvie working in 1982?",
+  "o": [
+   "A record shop",
+   "A petrol station",
+   "A cinema",
+   "McDonald's"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, what is Hunter X-5's job on the timeline?",
+  "o": [
+   "School teacher",
+   "Police officer",
+   "Film actor",
+   "Jet ski salesman"
+  ],
+  "a": 2,
+  "why": "He lives as movie star Brad Wolfe."
+ },
+ {
+  "q": "In Loki season 2, what does Mobius sell in his life on the timeline?",
+  "o": [
+   "Used cars",
+   "Watches",
+   "Insurance",
+   "Jet skis"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, which dessert do Loki and Mobius share at the TVA?",
+  "o": [
+   "Ice cream",
+   "Key lime pie",
+   "Chocolate cake",
+   "Apple pie"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, who wrote the TVA guidebook?",
+  "o": [
+   "Casey",
+   "Miss Minutes",
+   "O.B.",
+   "Mobius"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, what happens when Victor Timely first walks towards the Loom?",
+  "o": [
+   "He is torn into threads",
+   "He is frozen in time",
+   "He fixes it at once",
+   "He falls off the walkway"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, who voices Miss Minutes?",
+  "o": [
+   "Kate Dickie",
+   "Tara Strong",
+   "Gugu Mbatha-Raw",
+   "Sophia Di Martino"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, what does Loki do to the Temporal Loom in the end?",
+  "o": [
+   "He makes it bigger",
+   "He hides it in the Void",
+   "He destroys it",
+   "He hands it to Sylvie"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "How many episodes are in Loki season 2?",
+  "o": [
+   "Nine",
+   "Six",
+   "Five",
+   "Eight"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, how long does Loki spend learning how to fix the Loom?",
+  "o": [
+   "Centuries",
+   "A few days",
+   "One year",
+   "Ten years"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What is the title of the final episode of Loki season 2?",
+  "o": [
+   "Journey into Mystery",
+   "The End of Time",
+   "Glorious Purpose",
+   "For All Time. Always."
+  ],
+  "a": 2,
+  "why": "The very first episode of the series has the same title."
+ },
+ {
+  "q": "In Loki season 2, what device is made to help the Loom handle more branches?",
+  "o": [
+   "The Branch Splitter",
+   "The Reset Charge",
+   "The Throughput Multiplier",
+   "The Time Ripper"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, where does Ravonna Renslayer end up at the end?",
+  "o": [
+   "In the Void",
+   "On a throne at the end of time",
+   "In a TVA cell",
+   "In 1893 Chicago"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who directed most of the episodes of Loki season 2?",
+  "o": [
+   "Kate Herron",
+   "Justin Benson and Aaron Moorhead",
+   "Daniel Kwan and Daniel Scheinert",
+   "Anthony and Joe Russo"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, what is the name of the film Brad Wolfe stars in?",
+  "o": [
+   "Kingo",
+   "Zaniac",
+   "Time Hunter",
+   "Nightcrawler"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, who does Mobius quietly go to watch at the end?",
+  "o": [
+   "His sons on the timeline",
+   "Loki on his throne",
+   "Sylvie at work",
+   "Victor Timely as a boy"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, who travels with Ravonna Renslayer to find Victor Timely?",
+  "o": [
+   "General Dox",
+   "Miss Minutes",
+   "Hunter X-5",
+   "Sylvie"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, what colour do the timelines glow when Loki takes hold of them?",
+  "o": [
+   "Blue",
+   "Red",
+   "Gold",
+   "Green"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Loki season 2, what is the name Mobius uses in his life on the timeline?",
+  "o": [
+   "Don",
+   "Victor",
+   "Brad",
+   "Doug"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays the hero in Shang-Chi and the Legend of the Ten Rings?",
+  "o": [
+   "Simu Liu",
+   "Daniel Wu",
+   "Tony Leung",
+   "Steven Yeun"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Katy in Shang-Chi and the Legend of the Ten Rings?",
+  "o": [
+   "Awkwafina",
+   "Meng'er Zhang",
+   "Fala Chen",
+   "Michelle Yeoh"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Wenwu in Shang-Chi and the Legend of the Ten Rings?",
+  "o": [
+   "Ben Kingsley",
+   "Tony Leung",
+   "Simu Liu",
+   "Benedict Wong"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who directed Shang-Chi and the Legend of the Ten Rings?",
+  "o": [
+   "Taika Waititi",
+   "Destin Daniel Cretton",
+   "Ryan Coogler",
+   "Chloe Zhao"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In which year was Shang-Chi and the Legend of the Ten Rings released?",
+  "o": [
+   "2021",
+   "2022",
+   "2020",
+   "2019"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what is Shang-Chi's sister called?",
+  "o": [
+   "Ying Nan",
+   "Ying Li",
+   "Katy",
+   "Xialing"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, who plays Shang-Chi's aunt Ying Nan?",
+  "o": [
+   "Fala Chen",
+   "Awkwafina",
+   "Meng'er Zhang",
+   "Michelle Yeoh"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what name does Shang-Chi use in America?",
+  "o": [
+   "Shaun",
+   "Steve",
+   "Charlie",
+   "Sam"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, where does the big bus fight happen?",
+  "o": [
+   "New York",
+   "Hong Kong",
+   "San Francisco",
+   "Macau"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, which fighter has a blade for an arm?",
+  "o": [
+   "Wenwu",
+   "Death Dealer",
+   "Abomination",
+   "Razor Fist"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, in which city is Xialing's fight club?",
+  "o": [
+   "Shanghai",
+   "San Francisco",
+   "Beijing",
+   "Macau"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, which actor returns as Trevor Slattery?",
+  "o": [
+   "Ben Kingsley",
+   "Benedict Wong",
+   "Tony Leung",
+   "Tim Roth"
+  ],
+  "a": 0,
+  "why": "He was the fake Mandarin in Iron Man 3."
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what is Trevor's faceless furry friend called?",
+  "o": [
+   "Milo",
+   "Morris",
+   "Toothless",
+   "Boris"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, whose voice does Wenwu hear calling him?",
+  "o": [
+   "His father's",
+   "His daughter's",
+   "The dragon's",
+   "His dead wife's"
+  ],
+  "a": 3,
+  "why": "The Dweller-in-Darkness is tricking him."
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what weapon does Katy use in the last battle?",
+  "o": [
+   "A staff",
+   "Rope darts",
+   "A bow and arrow",
+   "A sword"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what are Ta Lo's weapons made from?",
+  "o": [
+   "Vibranium",
+   "Dragon scales",
+   "Adamantium",
+   "Jade"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, who leads the Ten Rings group at the end?",
+  "o": [
+   "Shang-Chi",
+   "Katy",
+   "Xialing",
+   "Razor Fist"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what do Shang-Chi and Katy love doing at night?",
+  "o": [
+   "Video games",
+   "Karaoke",
+   "Street racing",
+   "Bowling"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, what do the two pendants reveal?",
+  "o": [
+   "Their mother's grave",
+   "Where the rings came from",
+   "A hidden bank vault",
+   "The way to Ta Lo"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, who fights Wong in the fight club?",
+  "o": [
+   "Abomination",
+   "Death Dealer",
+   "Razor Fist",
+   "Xialing"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, about how long has Wenwu lived?",
+  "o": [
+   "A hundred years",
+   "A thousand years",
+   "Three hundred years",
+   "Ten thousand years"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Shang-Chi and the Legend of the Ten Rings, how old was Shang-Chi on his first kill mission?",
+  "o": [
+   "21",
+   "18",
+   "14",
+   "10"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who directed Spider-Man: No Way Home?",
+  "o": [
+   "Marc Webb",
+   "Jon Favreau",
+   "Jon Watts",
+   "Sam Raimi"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In which year was Spider-Man: No Way Home released?",
+  "o": [
+   "2019",
+   "2022",
+   "2021",
+   "2020"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays MJ in Spider-Man: No Way Home?",
+  "o": [
+   "Laura Harrier",
+   "Emma Stone",
+   "Kirsten Dunst",
+   "Zendaya"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, which lawyer helps Peter with his legal trouble?",
+  "o": [
+   "Jennifer Walters",
+   "Matt Murdock",
+   "Happy Hogan",
+   "Foggy Nelson"
+  ],
+  "a": 1,
+  "why": "Charlie Cox returns as Daredevil's alter ego."
+ },
+ {
+  "q": "In Spider-Man: No Way Home, which college do Peter, MJ and Ned want to attend?",
+  "o": [
+   "Columbia",
+   "MIT",
+   "Empire State University",
+   "Harvard"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Doctor Octopus in Spider-Man: No Way Home?",
+  "o": [
+   "Jamie Foxx",
+   "Willem Dafoe",
+   "Rhys Ifans",
+   "Alfred Molina"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays the Green Goblin in Spider-Man: No Way Home?",
+  "o": [
+   "Thomas Haden Church",
+   "James Franco",
+   "Willem Dafoe",
+   "Alfred Molina"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Electro in Spider-Man: No Way Home?",
+  "o": [
+   "Paul Giamatti",
+   "Rhys Ifans",
+   "Jamie Foxx",
+   "Alfred Molina"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, whose Spider-Man catches MJ when she falls?",
+  "o": [
+   "Tobey Maguire's",
+   "Miles Morales's",
+   "Andrew Garfield's",
+   "Tom Holland's"
+  ],
+  "a": 2,
+  "why": "He could not save Gwen Stacy in his own world."
+ },
+ {
+  "q": "In Spider-Man: No Way Home, who tells Peter that great power brings great responsibility?",
+  "o": [
+   "MJ",
+   "Doctor Strange",
+   "Aunt May",
+   "Happy Hogan"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, where does Peter trap Doctor Strange?",
+  "o": [
+   "The Mirror Dimension",
+   "The Quantum Realm",
+   "The Dark Dimension",
+   "The Sanctum basement"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, what does Peter use to beat Strange in their fight?",
+  "o": [
+   "The Iron Spider legs",
+   "Strange's own cloak",
+   "A magic ring",
+   "Geometry"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, who opens portals that bring in the other two Peters?",
+  "o": [
+   "Wong",
+   "Doctor Strange",
+   "MJ",
+   "Ned"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, whose apartment do they use to try to cure the villains?",
+  "o": [
+   "Happy Hogan's",
+   "Doctor Strange's",
+   "Aunt May's",
+   "Ned's"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, which villain is the first to be cured?",
+  "o": [
+   "Lizard",
+   "Electro",
+   "Sandman",
+   "Doctor Octopus"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, who stops Peter from killing the Green Goblin?",
+  "o": [
+   "Andrew Garfield's Peter",
+   "Tobey Maguire's Peter",
+   "MJ",
+   "Doctor Strange"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, which character appears in the mid-credits bar scene?",
+  "o": [
+   "Nick Fury",
+   "Wade Wilson",
+   "Matt Murdock",
+   "Eddie Brock"
+  ],
+  "a": 3,
+  "why": "He leaves a bit of the Venom symbiote behind."
+ },
+ {
+  "q": "Who plays J. Jonah Jameson in Spider-Man: No Way Home?",
+  "o": [
+   "J.K. Simmons",
+   "Jon Favreau",
+   "Michael Keaton",
+   "Bryan Cranston"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, what does Electro use to power himself up?",
+  "o": [
+   "Doc Ock's chip",
+   "The Tesseract",
+   "A power station",
+   "An arc reactor"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, what did Peter first want the world to forget?",
+  "o": [
+   "That Tony Stark died",
+   "That the Blip happened",
+   "That he is Spider-Man",
+   "That Mysterio existed"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, which villain comes from Andrew Garfield's films?",
+  "o": [
+   "Doctor Octopus",
+   "Green Goblin",
+   "Electro",
+   "Sandman"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Spider-Man: No Way Home, what does Peter make for himself at the very end?",
+  "o": [
+   "A memory spell",
+   "A new mask for MJ",
+   "A new web shooter",
+   "A new suit"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Ned in Spider-Man: No Way Home?",
+  "o": [
+   "Angourie Rice",
+   "Tony Revolori",
+   "Jacob Batalon",
+   "Tom Holland"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who directed Doctor Strange in the Multiverse of Madness?",
+  "o": [
+   "Taika Waititi",
+   "Sam Raimi",
+   "Scott Derrickson",
+   "Jon Watts"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In which year was Doctor Strange in the Multiverse of Madness released?",
+  "o": [
+   "2023",
+   "2020",
+   "2021",
+   "2022"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays America Chavez in Doctor Strange in the Multiverse of Madness?",
+  "o": [
+   "Xochitl Gomez",
+   "Hailee Steinfeld",
+   "Iman Vellani",
+   "Rachel McAdams"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Wanda in Doctor Strange in the Multiverse of Madness?",
+  "o": [
+   "Elizabeth Olsen",
+   "Hayley Atwell",
+   "Rachel McAdams",
+   "Lashana Lynch"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, whose wedding does Strange attend?",
+  "o": [
+   "Wong's",
+   "Mordo's",
+   "Christine Palmer's",
+   "Wanda's"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what is the one-eyed monster called?",
+  "o": [
+   "Gargantos",
+   "Alioth",
+   "Dormammu",
+   "Shuma-Gorath"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, which book is the opposite of the Darkhold?",
+  "o": [
+   "The Book of Cagliostro",
+   "The Book of the Damned",
+   "The Book of Vishanti",
+   "The Book of Agamotto"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what are Wanda's sons called?",
+  "o": [
+   "Peter and Paul",
+   "Billy and Tommy",
+   "Tommy and Teddy",
+   "Pietro and Erik"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what is taking over another self called?",
+  "o": [
+   "Soul riding",
+   "Dreamwalking",
+   "Time-slipping",
+   "Mind jumping"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, who plays Reed Richards?",
+  "o": [
+   "John Krasinski",
+   "Pedro Pascal",
+   "Miles Teller",
+   "Ioan Gruffudd"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, who is Sorcerer Supreme on Earth-838?",
+  "o": [
+   "Mordo",
+   "Stephen Strange",
+   "The Ancient One",
+   "Wong"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what number is the main MCU universe given?",
+  "o": [
+   "Earth-199",
+   "Earth-1218",
+   "Earth-838",
+   "Earth-616"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what opens on Strange's forehead at the end?",
+  "o": [
+   "A red scar",
+   "The Time Stone",
+   "A glowing star",
+   "A third eye"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, who plays Clea in the mid-credits scene?",
+  "o": [
+   "Tilda Swinton",
+   "Emilia Clarke",
+   "Charlize Theron",
+   "Cate Blanchett"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what does Strange dreamwalk into?",
+  "o": [
+   "A stone statue",
+   "His own dead body",
+   "Wong's body",
+   "Wanda's body"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, which Illuminati member can kill with a whisper?",
+  "o": [
+   "Mordo",
+   "Captain Carter",
+   "Black Bolt",
+   "Captain Marvel"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, which place does Wanda attack to reach America?",
+  "o": [
+   "Kamar-Taj",
+   "The New York Sanctum",
+   "Avengers Tower",
+   "The Illuminati base"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what do two Stranges fight with in a duel?",
+  "o": [
+   "Playing cards",
+   "Swords of fire",
+   "Chess pieces",
+   "Musical notes"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, what finally makes Wanda stop?",
+  "o": [
+   "America sends her away",
+   "Wong destroys her book",
+   "Her sons are afraid of her",
+   "Strange takes her powers"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, who plays Captain Carter?",
+  "o": [
+   "Hayley Atwell",
+   "Lashana Lynch",
+   "Rachel McAdams",
+   "Elizabeth Olsen"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, who is the Sorcerer Supreme of the main world?",
+  "o": [
+   "Stephen Strange",
+   "America Chavez",
+   "Mordo",
+   "Wong"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Doctor Strange in the Multiverse of Madness, who plays Christine Palmer?",
+  "o": [
+   "Elizabeth Olsen",
+   "Rachel McAdams",
+   "Charlize Theron",
+   "Xochitl Gomez"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who directed Black Panther: Wakanda Forever?",
+  "o": [
+   "Ryan Coogler",
+   "Barry Jenkins",
+   "Jordan Peele",
+   "Destin Daniel Cretton"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In which year was Black Panther: Wakanda Forever released?",
+  "o": [
+   "2020",
+   "2021",
+   "2023",
+   "2022"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Shuri in Black Panther: Wakanda Forever?",
+  "o": [
+   "Dominique Thorne",
+   "Lupita Nyong'o",
+   "Letitia Wright",
+   "Danai Gurira"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Queen Ramonda in Black Panther: Wakanda Forever?",
+  "o": [
+   "Viola Davis",
+   "Lupita Nyong'o",
+   "Angela Bassett",
+   "Danai Gurira"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what is Riri Williams's hero name?",
+  "o": [
+   "War Machine",
+   "Iron Lass",
+   "Ironheart",
+   "Rescue"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, where does Riri Williams study?",
+  "o": [
+   "Stanford",
+   "Wakanda Design Group",
+   "Harvard",
+   "MIT"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what name do Namor's people call him?",
+  "o": [
+   "Namora",
+   "Attuma",
+   "K'uk'ulkan",
+   "Talokan"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what does Namor have on his ankles?",
+  "o": [
+   "Gills",
+   "Gold chains",
+   "Fins",
+   "Wings"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, where is T'Challa's son being raised?",
+  "o": [
+   "Kenya",
+   "Wakanda",
+   "Haiti",
+   "London"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, who is the mother of T'Challa's son?",
+  "o": [
+   "Nakia",
+   "Ayo",
+   "Okoye",
+   "Shuri"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, who does Shuri meet on the ancestral plane?",
+  "o": [
+   "T'Chaka",
+   "Ramonda",
+   "Killmonger",
+   "T'Challa"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what does Shuri recreate in her lab?",
+  "o": [
+   "Namor's spear",
+   "The heart-shaped herb",
+   "T'Challa's suit",
+   "The vibranium detector"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, who is removed from the Dora Milaje?",
+  "o": [
+   "Aneka",
+   "Ayo",
+   "Nakia",
+   "Okoye"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, how does T'Challa die?",
+  "o": [
+   "In battle with Namor",
+   "He is poisoned by a rival",
+   "From an illness",
+   "In a plane crash"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what are the new blue suits of armour called?",
+  "o": [
+   "Midnight Angels",
+   "Sea Panthers",
+   "Night Riders",
+   "Dora Shields"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, who plays CIA agent Everett Ross?",
+  "o": [
+   "Michael B. Jordan",
+   "Martin Freeman",
+   "Daniel Kaluuya",
+   "Andy Serkis"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, who arrives to challenge for the throne at the end?",
+  "o": [
+   "Nakia",
+   "M'Baku",
+   "Shuri",
+   "Okoye"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Which singer performs 'Lift Me Up' for Black Panther: Wakanda Forever?",
+  "o": [
+   "SZA",
+   "Kendrick Lamar",
+   "Beyonce",
+   "Rihanna"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what does Shuri do after she beats Namor?",
+  "o": [
+   "She spares him",
+   "She locks him in Wakanda",
+   "She kills him",
+   "She takes his throne"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what does Shuri burn on the beach at the end?",
+  "o": [
+   "Her funeral robes",
+   "Namor's bracelet",
+   "T'Challa's mask",
+   "The heart-shaped herb"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Black Panther: Wakanda Forever, what colour is the skin of most Talokan people on land?",
+  "o": [
+   "Blue",
+   "Gold",
+   "Grey",
+   "Green"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays M'Baku in Black Panther: Wakanda Forever?",
+  "o": [
+   "Daniel Kaluuya",
+   "Michael B. Jordan",
+   "Tenoch Huerta",
+   "Winston Duke"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who directed Deadpool & Wolverine?",
+  "o": [
+   "David Leitch",
+   "Shawn Levy",
+   "James Mangold",
+   "Tim Miller"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In which year was Deadpool & Wolverine released?",
+  "o": [
+   "2024",
+   "2023",
+   "2025",
+   "2022"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Cassandra Nova in Deadpool & Wolverine?",
+  "o": [
+   "Jennifer Garner",
+   "Morena Baccarin",
+   "Dafne Keen",
+   "Emma Corrin"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Mr. Paradox in Deadpool & Wolverine?",
+  "o": [
+   "Aaron Stanford",
+   "Owen Wilson",
+   "Matthew Macfadyen",
+   "Rob Delaney"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, Cassandra Nova is the twin of which X-Men character?",
+  "o": [
+   "Magneto",
+   "Charles Xavier",
+   "Emma Frost",
+   "Jean Grey"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, who was the anchor being of Wade's universe?",
+  "o": [
+   "Wade himself",
+   "Vanessa",
+   "Charles Xavier",
+   "Logan"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, what job does Wade have at the start?",
+  "o": [
+   "Taxi driver",
+   "Pizza delivery man",
+   "Used car salesman",
+   "Security guard"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, what number is Wade's universe given?",
+  "o": [
+   "Earth-838",
+   "Earth-616",
+   "Earth-10005",
+   "Earth-828"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, who returns as Elektra?",
+  "o": [
+   "Halle Berry",
+   "Jennifer Garner",
+   "Rebecca Romijn",
+   "Jessica Alba"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, who returns as Blade?",
+  "o": [
+   "Idris Elba",
+   "Mahershala Ali",
+   "Wesley Snipes",
+   "Will Smith"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, who plays Laura, also known as X-23?",
+  "o": [
+   "Blake Lively",
+   "Elliot Page",
+   "Emma Corrin",
+   "Dafne Keen"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, what is Nicepool's dog known as?",
+  "o": [
+   "Dogpool",
+   "Barkpool",
+   "Wade Junior",
+   "Pupverine"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, who interviews Wade when he tries to join the Avengers?",
+  "o": [
+   "Tony Stark",
+   "Happy Hogan",
+   "Pepper Potts",
+   "Nick Fury"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, what colours is Wolverine's suit?",
+  "o": [
+   "Green and gold",
+   "Brown and orange",
+   "Yellow and blue",
+   "Black and red"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, which song plays during the opening fight?",
+  "o": [
+   "Bye Bye Bye",
+   "Angel of the Morning",
+   "Careless Whisper",
+   "Like a Prayer"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, what does Wade use as weapons in the opening fight?",
+  "o": [
+   "Cable's rifle",
+   "Two golden guns",
+   "TVA pruning sticks",
+   "Logan's bones"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, what is Cassandra Nova's base in the Void built in?",
+  "o": [
+   "A crashed Helicarrier",
+   "The ruins of Avengers Tower",
+   "A giant Ant-Man skeleton",
+   "A broken Sentinel"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, which actor appears briefly as a Wolverine variant?",
+  "o": [
+   "Tom Hardy",
+   "Henry Cavill",
+   "Taron Egerton",
+   "Daniel Radcliffe"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, in which car do the two heroes have a long fight?",
+  "o": [
+   "A Honda Odyssey",
+   "A Volkswagen Beetle",
+   "A Ford Mustang",
+   "A Toyota Prius"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, how is this Wolverine known in his own world?",
+  "o": [
+   "The first Wolverine",
+   "The last Wolverine",
+   "The lost Wolverine",
+   "The worst Wolverine"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, which TVA hunter from Loki arrests Mr. Paradox?",
+  "o": [
+   "Hunter D-90",
+   "Hunter X-5",
+   "Hunter B-15",
+   "Hunter C-20"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, which song plays as the two heroes save the timeline?",
+  "o": [
+   "My Heart Will Go On",
+   "Bye Bye Bye",
+   "I Will Always Love You",
+   "Like a Prayer"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Deadpool & Wolverine, who plays Vanessa?",
+  "o": [
+   "Emma Corrin",
+   "Morena Baccarin",
+   "Blake Lively",
+   "Jennifer Garner"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who directed Captain America: Brave New World?",
+  "o": [
+   "Jake Schreier",
+   "Joe Johnston",
+   "Matt Shakman",
+   "Julius Onah"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which year was Captain America: Brave New World released?",
+  "o": [
+   "2025",
+   "2026",
+   "2023",
+   "2024"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Sam Wilson in Captain America: Brave New World?",
+  "o": [
+   "Danny Ramirez",
+   "Anthony Mackie",
+   "Don Cheadle",
+   "Carl Lumbly"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Joaquin Torres in Captain America: Brave New World?",
+  "o": [
+   "Xosha Roquemore",
+   "Giancarlo Esposito",
+   "Danny Ramirez",
+   "Anthony Mackie"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Samuel Sterns in Captain America: Brave New World?",
+  "o": [
+   "Giancarlo Esposito",
+   "Carl Lumbly",
+   "Tim Roth",
+   "Tim Blake Nelson"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which earlier film did Samuel Sterns of Brave New World first appear?",
+  "o": [
+   "Captain America: Civil War",
+   "Thor",
+   "The Incredible Hulk (2008)",
+   "Iron Man 2"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, who shoots at the President in the White House?",
+  "o": [
+   "Joaquin Torres",
+   "Sidewinder",
+   "Ruth Bat-Seraph",
+   "Isaiah Bradley"
+  ],
+  "a": 3,
+  "why": "He was being mind-controlled."
+ },
+ {
+  "q": "In Captain America: Brave New World, what sets off Sterns's mind control?",
+  "o": [
+   "A flashing red light",
+   "A song",
+   "A phone number",
+   "A code word"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, which city does Red Hulk smash up?",
+  "o": [
+   "Tokyo",
+   "Washington, D.C.",
+   "Chicago",
+   "New York"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, which country nearly goes to war with the USA?",
+  "o": [
+   "India",
+   "Japan",
+   "Wakanda",
+   "Russia"
+  ],
+  "a": 1,
+  "why": "The two navies face off near Celestial Island."
+ },
+ {
+  "q": "In Captain America: Brave New World, who plays the villain Sidewinder?",
+  "o": [
+   "Giancarlo Esposito",
+   "Tim Blake Nelson",
+   "Harrison Ford",
+   "Danny Ramirez"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, how is Sam unlike Steve Rogers?",
+  "o": [
+   "He has no army training",
+   "He cannot use the shield",
+   "He works alone",
+   "He never took the super serum"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, where is Ross locked up at the end?",
+  "o": [
+   "The Fridge",
+   "The Vault",
+   "The Raft",
+   "Camp Echo One"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, which old friend comes to talk to Sam at the hospital?",
+  "o": [
+   "Nick Fury",
+   "Bucky Barnes",
+   "Steve Rogers",
+   "Sharon Carter"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, what does President Ross ask Sam to rebuild?",
+  "o": [
+   "S.H.I.E.L.D.",
+   "The Thunderbolts",
+   "The Avengers",
+   "The Sokovia Accords"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who played Thaddeus Ross before Captain America: Brave New World?",
+  "o": [
+   "Sam Elliott",
+   "Tommy Lee Jones",
+   "William Hurt",
+   "Jeff Bridges"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, who plays Isaiah Bradley?",
+  "o": [
+   "Anthony Mackie",
+   "Carl Lumbly",
+   "Giancarlo Esposito",
+   "Don Cheadle"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Captain America: Brave New World, what did Sterns hide in Ross's heart pills?",
+  "o": [
+   "Gamma radiation",
+   "Super soldier serum",
+   "Adamantium dust",
+   "A tracking chip"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who directed Thunderbolts*?",
+  "o": [
+   "Cate Shortland",
+   "Julius Onah",
+   "Jake Schreier",
+   "Matt Shakman"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In which year was Thunderbolts* released?",
+  "o": [
+   "2026",
+   "2025",
+   "2024",
+   "2023"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Yelena Belova in Thunderbolts*?",
+  "o": [
+   "Florence Pugh",
+   "Scarlett Johansson",
+   "Hannah John-Kamen",
+   "Olga Kurylenko"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Bob in Thunderbolts*?",
+  "o": [
+   "Lewis Pullman",
+   "David Harbour",
+   "Wyatt Russell",
+   "Sebastian Stan"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Red Guardian in Thunderbolts*?",
+  "o": [
+   "Wyatt Russell",
+   "David Harbour",
+   "Lewis Pullman",
+   "Sebastian Stan"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays John Walker in Thunderbolts*?",
+  "o": [
+   "Chris Bauer",
+   "David Harbour",
+   "Lewis Pullman",
+   "Wyatt Russell"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, what is Ghost's real name?",
+  "o": [
+   "Antonia Dreykov",
+   "Hope van Dyne",
+   "Melina Vostokoff",
+   "Ava Starr"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, who kills Taskmaster?",
+  "o": [
+   "Bob",
+   "John Walker",
+   "Yelena",
+   "Ghost"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, what is Valentina's government job?",
+  "o": [
+   "Vice President",
+   "Director of the CIA",
+   "Head of S.W.O.R.D.",
+   "Secretary of State"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, what job does Bucky Barnes have?",
+  "o": [
+   "Army general",
+   "Bodyguard",
+   "FBI agent",
+   "Congressman"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, what is Valentina's secret company called?",
+  "o": [
+   "Cross Technologies",
+   "Hammer Industries",
+   "O.X.E. Group",
+   "Roxxon"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, what is Red Guardian's day job?",
+  "o": [
+   "Security guard",
+   "Truck driver",
+   "Gym trainer",
+   "Limo driver"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, where does the name 'Thunderbolts' come from?",
+  "o": [
+   "Valentina's code word",
+   "Yelena's childhood soccer team",
+   "A comic book Bob reads",
+   "A secret army unit"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, which city does the Void cover in darkness?",
+  "o": [
+   "Moscow",
+   "Washington, D.C.",
+   "Los Angeles",
+   "New York"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, what is the old Avengers Tower now called?",
+  "o": [
+   "Sentry Tower",
+   "The Watchtower",
+   "The Citadel",
+   "Liberty Tower"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, how is the Void finally stopped?",
+  "o": [
+   "Bucky shoots him",
+   "The team holds on to Bob",
+   "Ghost traps him in a vault",
+   "Valentina uses a kill switch"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, whose ship is seen coming to Earth after the credits?",
+  "o": [
+   "The Guardians of the Galaxy's",
+   "Thanos's",
+   "The Skrulls'",
+   "The Fantastic Four's"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, in which country does Yelena's opening mission take place?",
+  "o": [
+   "Japan",
+   "Hungary",
+   "Malaysia",
+   "Russia"
+  ],
+  "a": 2,
+  "why": "She jumps off the Merdeka 118 tower in Kuala Lumpur."
+ },
+ {
+  "q": "In which film did Ghost from Thunderbolts* first appear?",
+  "o": [
+   "Black Widow",
+   "Ant-Man and the Wasp",
+   "Captain America: Civil War",
+   "Ant-Man"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In Thunderbolts*, who plays Valentina Allegra de Fontaine?",
+  "o": [
+   "Rachel Weisz",
+   "Geraldine Viswanathan",
+   "Florence Pugh",
+   "Julia Louis-Dreyfus"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who directed The Fantastic Four: First Steps?",
+  "o": [
+   "Matt Shakman",
+   "Jake Schreier",
+   "Josh Trank",
+   "Tim Story"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In which year was The Fantastic Four: First Steps released?",
+  "o": [
+   "2026",
+   "2024",
+   "2023",
+   "2025"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays the Silver Surfer in The Fantastic Four: First Steps?",
+  "o": [
+   "Anya Taylor-Joy",
+   "Vanessa Kirby",
+   "Natasha Lyonne",
+   "Julia Garner"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Galactus in The Fantastic Four: First Steps?",
+  "o": [
+   "Paul Walter Hauser",
+   "Josh Brolin",
+   "Ralph Ineson",
+   "Javier Bardem"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "The world of The Fantastic Four: First Steps looks like a future version of which decade?",
+  "o": [
+   "The 1980s",
+   "The 1920s",
+   "The 1990s",
+   "The 1960s"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what is the team's New York home called?",
+  "o": [
+   "The Baxter Building",
+   "The Triskelion",
+   "The Watchtower",
+   "Avengers Tower"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, how did the team get their powers?",
+  "o": [
+   "A super soldier serum",
+   "Cosmic rays in space",
+   "A lab accident on Earth",
+   "An Infinity Stone"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, how is Johnny related to Sue?",
+  "o": [
+   "He is her cousin",
+   "He is her husband",
+   "He is her son",
+   "He is her brother"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what is Reed Richards's power?",
+  "o": [
+   "Bursting into flame",
+   "Stretching his body",
+   "Turning invisible",
+   "Rock-hard skin"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what is Reed Richards's hero name?",
+  "o": [
+   "Mister Fantastic",
+   "Mister Elastic",
+   "Doctor Cosmos",
+   "The Thinker"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what are Sue Storm's powers?",
+  "o": [
+   "Invisibility and force fields",
+   "Stretching and shrinking",
+   "Fire and flight",
+   "Mind reading and flight"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what is Galactus known as?",
+  "o": [
+   "The Living Planet",
+   "The Devourer of Worlds",
+   "The Mad Titan",
+   "The Conqueror"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, who gives the last push that sends Galactus away?",
+  "o": [
+   "The Silver Surfer",
+   "Johnny Storm",
+   "Reed Richards",
+   "The Thing"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, who brings Sue back to life at the end?",
+  "o": [
+   "H.E.R.B.I.E.",
+   "The Silver Surfer",
+   "Baby Franklin",
+   "Reed Richards"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, which underground ruler shelters the people of New York?",
+  "o": [
+   "Attuma",
+   "Puppet Master",
+   "Namor",
+   "Mole Man"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what is the team's flying car called?",
+  "o": [
+   "The Fantasticar",
+   "The Pogo Plane",
+   "The Blue Bird",
+   "The Quinjet"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who wrote the music for The Fantastic Four: First Steps?",
+  "o": [
+   "Hans Zimmer",
+   "Alan Silvestri",
+   "Michael Giacchino",
+   "Ludwig Goransson"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, where is Sue when her baby is born?",
+  "o": [
+   "On the team's spaceship",
+   "In a city hospital",
+   "Underground with Mole Man",
+   "In the Baxter Building"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, who plays Mole Man?",
+  "o": [
+   "John Malkovich",
+   "Ebon Moss-Bachrach",
+   "Paul Walter Hauser",
+   "Ralph Ineson"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In The Fantastic Four: First Steps, what is the Thing's real name?",
+  "o": [
+   "Harvey Elder",
+   "Ben Grimm",
+   "Johnny Storm",
+   "Victor Creed"
+  ],
+  "a": 1,
+  "why": ""
+ }
+]

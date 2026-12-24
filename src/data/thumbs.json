@@ -1,0 +1,6097 @@
+[
+  {
+    "id": "dd-xmen-2000",
+    "folder": "doomsday/movie-recap",
+    "template": "doom",
+    "type": "recap",
+    "layout": "portrait",
+    "props": {
+      "label": "EP 01   ·   2000",
+      "title": "X-MEN",
+      "logo": "doomsday/src/xmen/logo.png",
+      "logoAr": 6.583,
+      "elements": [
+        {
+          "src": "doomsday/src/xmen/o0.jpg",
+          "crop": [
+            0.05,
+            0.2,
+            0.9,
+            0.52
+          ],
+          "x": -110,
+          "y": 640,
+          "w": 1300,
+          "opacity": 0.4,
+          "feather": "radial"
+        },
+        {
+          "src": "doomsday/src/xmen/o1.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.4
+          ],
+          "x": 80,
+          "y": 440,
+          "w": 920,
+          "feather": [
+            4,
+            3,
+            20,
+            3
+          ]
+        },
+        {
+          "src": "doomsday/src/xmen/o1.jpg",
+          "crop": [
+            0,
+            0.52,
+            1,
+            0.42
+          ],
+          "x": 80,
+          "y": 1450,
+          "w": 920,
+          "opacity": 0.3,
+          "feather": [
+            22,
+            3,
+            40,
+            3
+          ]
+        }
+      ],
+      "kind": "MOVIE RECAP",
+      "logoW": 780
+    }
+  },
+  {
+    "id": "dd-x2-2003",
+    "folder": "doomsday/movie-recap",
+    "template": "doom",
+    "type": "recap",
+    "layout": "portrait",
+    "props": {
+      "label": "EP 02   ·   2003",
+      "title": "X-MEN UNITED",
+      "logo": "doomsday/src/x2/x2-mark.png",
+      "logoAr": 2.619047619047619,
+      "elements": [
+        {
+          "src": "doomsday/src/x2/o2.jpg",
+          "ar": 0.7013,
+          "crop": [
+            0,
+            0,
+            1,
+            0.8
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ],
+          "filter": "brightness(0.92) contrast(1.08)"
+        },
+        {
+          "src": "doomsday/src/x2/o1.jpg",
+          "crop": [
+            0,
+            0.6,
+            1,
+            0.36
+          ],
+          "x": 0,
+          "y": 1440,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.32,
+          "feather": [
+            22,
+            0,
+            30,
+            0
+          ],
+          "filter": "brightness(0.8)"
+        }
+      ],
+      "kind": "MOVIE RECAP",
+      "logoW": 440,
+      "logoSub": "X-MEN UNITED",
+      "topFade": true
+    }
+  },
+  {
+    "id": "dd-captain-america-2011",
+    "folder": "doomsday/movie-recap",
+    "template": "doom",
+    "type": "recap",
+    "layout": "portrait",
+    "props": {
+      "label": "EP 03   ·   2011",
+      "title": "CAPTAIN AMERICA",
+      "logo": "doomsday/src/capfa/logo.png",
+      "logoAr": 3.589,
+      "logoW": 780,
+      "elements": [
+        {
+          "src": "doomsday/src/capfa/o1.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.8
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ],
+          "filter": "brightness(0.95) contrast(1.08)"
+        },
+        {
+          "src": "doomsday/src/capfa/o1.jpg",
+          "crop": [
+            0,
+            0.66,
+            1,
+            0.34
+          ],
+          "x": 0,
+          "y": 1440,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.32,
+          "feather": [
+            22,
+            0,
+            30,
+            0
+          ],
+          "filter": "brightness(0.8)"
+        }
+      ],
+      "kind": "MOVIE RECAP",
+      "topFade": true
+    }
+  },
+  {
+    "id": "chibi-avengers-2012",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "FULL MOVIE   ·   2012",
+      "tab": "CARTOON",
+      "logo": "doomsday/src/avengers/logo.png",
+      "logoAr": 3.005,
+      "title": "THE AVENGERS",
+      "logoW": 600,
+      "cast": [
+        {
+          "who": "hulk",
+          "x": 480,
+          "y": 520,
+          "s": 1.25,
+          "pose": "roar",
+          "eyes": "angry",
+          "mouth": "roar"
+        },
+        {
+          "who": "thor",
+          "x": 150,
+          "y": 540,
+          "s": 1.25,
+          "pose": "raiseR",
+          "eyes": "angry",
+          "mouth": "grin",
+          "hold": "hammer"
+        },
+        {
+          "who": "cap",
+          "x": 810,
+          "y": 540,
+          "s": 1.25,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "shield",
+          "flip": true
+        },
+        {
+          "who": "ironman",
+          "x": 310,
+          "y": 575,
+          "s": 1.2,
+          "pose": "point",
+          "hold": "repulsor"
+        },
+        {
+          "who": "loki",
+          "x": 660,
+          "y": 575,
+          "s": 1.1,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk"
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/avengers/o2.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP"
+    }
+  },
+  {
+    "id": "chibi-infinity-war",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "FULL MOVIE   ·   2018",
+      "tab": "CARTOON",
+      "logo": "doomsday/src/infinitywar/logo.png",
+      "logoAr": 2.507,
+      "title": "INFINITY WAR",
+      "logoW": 600,
+      "logoFilter": "invert(1)",
+      "cast": [
+        {
+          "who": "thanos",
+          "x": 480,
+          "y": 520,
+          "s": 1.15,
+          "pose": "raiseR",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "hold": "gauntlet"
+        },
+        {
+          "who": "thorIW",
+          "x": 150,
+          "y": 540,
+          "s": 1.2,
+          "pose": "sceptre",
+          "eyes": "angry",
+          "mouth": "teeth",
+          "hold": "stormbreaker"
+        },
+        {
+          "who": "capIW",
+          "x": 810,
+          "y": 540,
+          "s": 1.2,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "flip": true
+        },
+        {
+          "who": "ironman",
+          "x": 300,
+          "y": 575,
+          "s": 1.15,
+          "pose": "point",
+          "hold": "repulsor"
+        },
+        {
+          "who": "spidey",
+          "x": 665,
+          "y": 575,
+          "s": 1.1,
+          "pose": "land"
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/infinitywar/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP"
+    }
+  },
+  {
+    "id": "chibi-infinity-war-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "FULL MOVIE   ·   2018",
+      "logo": "doomsday/src/infinitywar/logo.png",
+      "logoAr": 2.507,
+      "title": "INFINITY WAR",
+      "logoW": 600,
+      "logoFilter": "invert(1)",
+      "cast": [
+        {
+          "who": "thanos",
+          "x": 480,
+          "y": 520,
+          "s": 1.15,
+          "pose": "raiseR",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "hold": "gauntlet"
+        },
+        {
+          "who": "thorIW",
+          "x": 150,
+          "y": 540,
+          "s": 1.2,
+          "pose": "sceptre",
+          "eyes": "angry",
+          "mouth": "teeth",
+          "hold": "stormbreaker"
+        },
+        {
+          "who": "capIW",
+          "x": 810,
+          "y": 540,
+          "s": 1.2,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "flip": true
+        },
+        {
+          "who": "ironman",
+          "x": 300,
+          "y": 575,
+          "s": 1.15,
+          "pose": "point",
+          "hold": "repulsor"
+        },
+        {
+          "who": "spidey",
+          "x": 665,
+          "y": 575,
+          "s": 1.1,
+          "pose": "land"
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/infinitywar/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP"
+    }
+  },
+  {
+    "id": "chibi-endgame",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "FULL MOVIE   ·   2019",
+      "tab": "CARTOON",
+      "logo": "doomsday/src/endgame/logo.png",
+      "logoAr": 2.563,
+      "title": "ENDGAME",
+      "logoW": 600,
+      "logoFilter": "invert(1)",
+      "cast": [
+        {
+          "who": "smarthulk",
+          "x": 480,
+          "y": 515,
+          "s": 1.1,
+          "pose": "hips",
+          "mouth": "grin"
+        },
+        {
+          "who": "fatthor",
+          "x": 150,
+          "y": 540,
+          "s": 1.2,
+          "pose": "sceptre",
+          "mouth": "grin",
+          "hold": "stormbreaker"
+        },
+        {
+          "who": "cmarvel",
+          "x": 815,
+          "y": 540,
+          "s": 1.2,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "flip": true
+        },
+        {
+          "who": "ironman",
+          "x": 305,
+          "y": 575,
+          "s": 1.15,
+          "pose": "raiseR",
+          "hold": "nanoGauntlet"
+        },
+        {
+          "who": "cap",
+          "x": 660,
+          "y": 575,
+          "s": 1.15,
+          "pose": "raiseR",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "hammer",
+          "flip": true
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/endgame/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP"
+    }
+  },
+  {
+    "id": "chibi-endgame-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "FULL MOVIE   ·   2019",
+      "logo": "doomsday/src/endgame/logo.png",
+      "logoAr": 2.563,
+      "title": "ENDGAME",
+      "logoW": 600,
+      "logoFilter": "invert(1)",
+      "cast": [
+        {
+          "who": "smarthulk",
+          "x": 480,
+          "y": 515,
+          "s": 1.1,
+          "pose": "hips",
+          "mouth": "grin"
+        },
+        {
+          "who": "fatthor",
+          "x": 150,
+          "y": 540,
+          "s": 1.2,
+          "pose": "sceptre",
+          "mouth": "grin",
+          "hold": "stormbreaker"
+        },
+        {
+          "who": "cmarvel",
+          "x": 815,
+          "y": 540,
+          "s": 1.2,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "flip": true
+        },
+        {
+          "who": "ironman",
+          "x": 305,
+          "y": 575,
+          "s": 1.15,
+          "pose": "raiseR",
+          "hold": "nanoGauntlet"
+        },
+        {
+          "who": "cap",
+          "x": 660,
+          "y": 575,
+          "s": 1.15,
+          "pose": "raiseR",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "hammer",
+          "flip": true
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/endgame/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP"
+    }
+  },
+  {
+    "id": "chibi-loki-s1-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "FULL SEASON   ·   2021",
+      "logo": "doomsday/src/loki/logo.png",
+      "logoAr": 3.43,
+      "title": "LOKI",
+      "logoW": 640,
+      "cast": [
+        {
+          "who": "loki",
+          "x": 480,
+          "y": 525,
+          "s": 1.2,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk"
+        },
+        {
+          "who": "sylvie",
+          "x": 150,
+          "y": 540,
+          "s": 1.2,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "dagger"
+        },
+        {
+          "who": "mobius",
+          "x": 815,
+          "y": 540,
+          "s": 1.2,
+          "pose": "point",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "flip": true
+        },
+        {
+          "who": "classicloki",
+          "x": 305,
+          "y": 575,
+          "s": 1.1,
+          "pose": "cheer",
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "who": "kidloki",
+          "x": 660,
+          "y": 585,
+          "s": 1.15,
+          "pose": "wave",
+          "eyes": "happy",
+          "mouth": "grin"
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/loki/o1.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "SERIES RECAP"
+    }
+  },
+  {
+    "id": "chibi-loki-s2-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "yellow",
+      "label": "SEASON 2  ·  2023",
+      "logo": "doomsday/src/loki/logo.png",
+      "logoAr": 3.43,
+      "title": "LOKI",
+      "logoW": 640,
+      "cast": [
+        {
+          "who": "sylvie",
+          "x": 150,
+          "y": 545,
+          "s": 1.15,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "dagger"
+        },
+        {
+          "who": "ob",
+          "x": 305,
+          "y": 580,
+          "s": 1.1,
+          "pose": "cheer",
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "who": "lokiGod",
+          "x": 480,
+          "y": 520,
+          "s": 1.3,
+          "pose": "roar",
+          "eyes": "smug",
+          "mouth": "smirk"
+        },
+        {
+          "who": "timely",
+          "x": 660,
+          "y": 585,
+          "s": 1.1,
+          "pose": "wave",
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "who": "mobius",
+          "x": 820,
+          "y": 545,
+          "s": 1.15,
+          "pose": "point",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "flip": true
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/loki/o2.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "SERIES RECAP",
+      "labelPx": 70
+    }
+  },
+  {
+    "id": "chibi-shang-chi-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "label": "FULL MOVIE  ·  2021",
+      "logo": "doomsday/src/shangchi/l0.png",
+      "logoAr": 3.74,
+      "title": "SHANG-CHI",
+      "logoW": 760,
+      "cast": [
+        {
+          "who": "katy",
+          "x": 110,
+          "y": 560,
+          "s": 1.1,
+          "pose": "cheer",
+          "eyes": "happy",
+          "mouth": "grin",
+          "holdL": "katyBow"
+        },
+        {
+          "who": "shangChi",
+          "x": 350,
+          "y": 540,
+          "s": 1.35,
+          "pose": "punch",
+          "eyes": "angry",
+          "mouth": "teeth",
+          "hold": "rings",
+          "holdL": "rings"
+        },
+        {
+          "who": "wenwu",
+          "x": 650,
+          "y": 545,
+          "s": 1.25,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "hold": "rings",
+          "holdL": "rings",
+          "flip": true
+        },
+        {
+          "who": "xialing",
+          "x": 880,
+          "y": 565,
+          "s": 1.1,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "ropeDart",
+          "flip": true
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/shangchi/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP",
+      "labelPx": 56
+    }
+  },
+  {
+    "id": "chibi-nwh-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "label": "FULL MOVIE  ·  2021",
+      "logo": "doomsday/src/nwh/l0.png",
+      "logoAr": 3.23,
+      "title": "SPIDER-MAN: NO WAY HOME",
+      "logoW": 760,
+      "cast": [
+        {
+          "who": "ock",
+          "x": 120,
+          "y": 560,
+          "s": 1.05,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk"
+        },
+        {
+          "who": "tobey",
+          "x": 320,
+          "y": 560,
+          "s": 1.1,
+          "pose": "point",
+          "eyes": "happy"
+        },
+        {
+          "who": "tom",
+          "x": 490,
+          "y": 535,
+          "s": 1.3,
+          "pose": "cheer",
+          "eyes": "happy"
+        },
+        {
+          "who": "andrew",
+          "x": 660,
+          "y": 560,
+          "s": 1.1,
+          "pose": "hips",
+          "eyes": "happy",
+          "flip": true
+        },
+        {
+          "who": "strangeN",
+          "x": 850,
+          "y": 565,
+          "s": 1.1,
+          "pose": "sceptre",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "hold": "rune",
+          "flip": true
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/nwh/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP",
+      "labelPx": 56
+    }
+  },
+  {
+    "id": "chibi-mom-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "label": "FULL MOVIE  ·  2022",
+      "logo": "doomsday/src/mom/l0.png",
+      "logoAr": 3.36,
+      "title": "DOCTOR STRANGE IN THE MULTIVERSE OF MADNESS",
+      "logoW": 760,
+      "cast": [
+        {
+          "who": "wongM",
+          "x": 130,
+          "y": 560,
+          "s": 1.0,
+          "pose": "cross",
+          "eyes": "normal",
+          "mouth": "flat"
+        },
+        {
+          "who": "america",
+          "x": 320,
+          "y": 560,
+          "s": 1.1,
+          "pose": "punch",
+          "eyes": "angry",
+          "mouth": "teeth",
+          "hold": "star"
+        },
+        {
+          "who": "strangeEye",
+          "x": 540,
+          "y": 540,
+          "s": 1.3,
+          "pose": "sceptre",
+          "eyes": "shocked",
+          "mouth": "o",
+          "hold": "rune"
+        },
+        {
+          "who": "scarlet",
+          "x": 800,
+          "y": 565,
+          "s": 1.2,
+          "pose": "sceptre",
+          "eyes": "angry",
+          "mouth": "smirk",
+          "hold": "hex",
+          "flip": true
+        }
+      ],
+      "elements": [
+        {
+          "src": "doomsday/src/mom/o0.jpg",
+          "crop": [
+            0,
+            0,
+            1,
+            0.42
+          ],
+          "x": 0,
+          "y": 340,
+          "w": 1080,
+          "blend": "normal",
+          "opacity": 0.8,
+          "blur": 5,
+          "feather": [
+            12,
+            0,
+            26,
+            0
+          ],
+          "filter": "brightness(0.8) saturate(1.15)"
+        }
+      ],
+      "kind": "MOVIE RECAP",
+      "labelPx": 56
+    }
+  },
+  {
+    "id": "dd-wolverine-long",
+    "folder": "doomsday/character-journey",
+    "template": "bold",
+    "type": "journey",
+    "layout": "wide",
+    "props": {
+      "kind": [
+        "CHARACTER",
+        "JOURNEY"
+      ],
+      "name": "WOLVERINE",
+      "cut": "thumbs/cut/wolverine.png",
+      "bg": "#DE9F1A",
+      "bgLight": "#F8D462",
+      "ink": "#6E120C",
+      "nameColor": "#F7E596"
+    }
+  },
+  {
+    "id": "dd-xmen-2000-long",
+    "folder": "doomsday/movie-recap",
+    "template": "recap",
+    "type": "recap",
+    "layout": "wide",
+    "props": {
+      "art": "doomsday/src/xmen/ob1.jpg",
+      "artX": 50,
+      "artY": 0,
+      "artFilter": "contrast(1.06) saturate(1.1) brightness(1.08)",
+      "logo": "doomsday/src/xmen/logo.png",
+      "logoAr": 6.583,
+      "logoW": 640,
+      "label": "EP 01   ·   2000",
+      "artTop": 120
+    }
+  },
+  {
+    "id": "dd-x2-2003-long",
+    "folder": "doomsday/movie-recap",
+    "template": "recap",
+    "type": "recap",
+    "layout": "wide",
+    "props": {
+      "art": "doomsday/src/x2/ob0.jpg",
+      "artY": 0,
+      "logo": "doomsday/src/x2/x2-mark.png",
+      "logoAr": 2.619,
+      "logoW": 250,
+      "logoSub": "X-MEN UNITED",
+      "label": "EP 02   ·   2003"
+    }
+  },
+  {
+    "id": "dd-captain-america-2011-long",
+    "folder": "doomsday/movie-recap",
+    "template": "recap",
+    "type": "recap",
+    "layout": "wide",
+    "props": {
+      "art": "doomsday/src/capfa/b0.jpg",
+      "artY": 0,
+      "logo": "doomsday/src/capfa/logo.png",
+      "logoAr": 3.589,
+      "logoW": 560,
+      "label": "EP 03   ·   2011",
+      "artFilter": "brightness(0.9) contrast(1.08) saturate(1.05)"
+    }
+  },
+  {
+    "id": "dd-wolverine",
+    "folder": "doomsday/character-journey",
+    "template": "bold",
+    "type": "journey",
+    "layout": "portrait",
+    "props": {
+      "kind": [
+        "CHARACTER",
+        "JOURNEY"
+      ],
+      "name": "WOLVERINE",
+      "cut": "thumbs/cut/wolverine.png",
+      "bg": "#DE9F1A",
+      "bgLight": "#F8D462",
+      "ink": "#6E120C",
+      "nameColor": "#F7E596"
+    }
+  },
+  {
+    "id": "dd-jean-grey",
+    "folder": "doomsday/character-journey",
+    "template": "bold",
+    "type": "journey",
+    "layout": "portrait",
+    "props": {
+      "kind": [
+        "CHARACTER",
+        "JOURNEY"
+      ],
+      "name": "JEAN GREY",
+      "cut": "thumbs/cut/jean.png",
+      "bg": "#160404",
+      "bgLight": "#5E1508",
+      "ink": "#F08A1C",
+      "nameColor": "#F7E596",
+      "cutH": 1000,
+      "cutY": 700,
+      "cutFade": 20,
+      "shade": "0,0,0"
+    }
+  },
+  {
+    "id": "dd-cap-journey-1",
+    "folder": "doomsday/character-journey",
+    "template": "bold",
+    "type": "journey",
+    "layout": "portrait",
+    "props": {
+      "kind": [
+        "CHARACTER",
+        "JOURNEY"
+      ],
+      "name": "CAPTAIN\nAMERICA",
+      "cut": "thumbs/cut/cap1.png",
+      "bg": "#1E4C88",
+      "bgLight": "#74A8DE",
+      "ink": "#8E1420",
+      "nameColor": "#F7E596",
+      "cutH": 1150,
+      "cutY": 500,
+      "tag": "PART 1",
+      "titleY": 1350,
+      "shade": "0,10,40",
+      "cutFade": 16
+    }
+  },
+  {
+    "id": "dd-cap-journey-2",
+    "folder": "doomsday/character-journey",
+    "template": "bold",
+    "type": "journey",
+    "layout": "portrait",
+    "props": {
+      "kind": [
+        "CHARACTER",
+        "JOURNEY"
+      ],
+      "name": "CAPTAIN\nAMERICA",
+      "cut": "thumbs/cut/cap2.png",
+      "bg": "#8C1C22",
+      "bgLight": "#DA6A58",
+      "ink": "#12264A",
+      "nameColor": "#F7E596",
+      "cutH": 1500,
+      "cutY": 420,
+      "tag": "PART 2",
+      "titleY": 1350,
+      "shade": "40,0,0"
+    }
+  },
+  {
+    "id": "dd-magneto-profx",
+    "folder": "doomsday/character-journey",
+    "template": "doom",
+    "type": "journey",
+    "layout": "portrait",
+    "props": {
+      "accent": "steel",
+      "title": "PROFESSOR X & MAGNETO",
+      "kind": "CHARACTER JOURNEY",
+      "label": "FRIENDS   ·   ENEMIES",
+      "logoAr": 10.571,
+      "topFade": false,
+      "elements": [
+        {
+          "src": "doomsday/magneto-profx/fc-charles.jpg",
+          "ar": 1.778,
+          "crop": [
+            0.275,
+            0,
+            0.45,
+            1
+          ],
+          "x": 0,
+          "y": 300,
+          "w": 540,
+          "blend": "normal",
+          "feather": [
+            8,
+            3,
+            22,
+            0
+          ]
+        },
+        {
+          "src": "doomsday/magneto-profx/fc-erik.jpg",
+          "ar": 1.778,
+          "crop": [
+            0.275,
+            0,
+            0.45,
+            1
+          ],
+          "x": 540,
+          "y": 300,
+          "w": 540,
+          "blend": "normal",
+          "feather": [
+            8,
+            0,
+            22,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-mcn",
+    "folder": "doomsday/character-journey",
+    "template": "doom",
+    "type": "journey",
+    "layout": "portrait",
+    "props": {
+      "accent": "steel",
+      "title": "MYSTIQUE · CYCLOPS · NIGHTCRAWLER",
+      "kind": "CHARACTER JOURNEY",
+      "label": "THREE X-MEN   ·   ONE VIDEO",
+      "logoAr": 16.611,
+      "topFade": false,
+      "elements": [
+        {
+          "src": "doomsday/mcn/ap-mystique.jpg",
+          "ar": 1.778,
+          "crop": [
+            0.35,
+            0,
+            0.3,
+            1
+          ],
+          "x": 0,
+          "y": 300,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            8,
+            4,
+            22,
+            0
+          ]
+        },
+        {
+          "src": "doomsday/mcn/ap-scott-glasses.jpg",
+          "ar": 1.778,
+          "crop": [
+            0.35,
+            0,
+            0.3,
+            1
+          ],
+          "x": 360,
+          "y": 300,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            8,
+            4,
+            22,
+            4
+          ]
+        },
+        {
+          "src": "doomsday/mcn/ap-nc-cage.jpg",
+          "ar": 1.778,
+          "crop": [
+            0.27,
+            0,
+            0.3,
+            1
+          ],
+          "x": 720,
+          "y": 300,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            8,
+            0,
+            22,
+            4
+          ],
+          "filter": "brightness(1.9) contrast(1.05)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-incursion",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "INCURSION",
+      "kind": "EXPLAINED",
+      "label": "MULTIVERSE   ·   PART 1",
+      "logoAr": 5.233,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/incursion/e1-0.jpg",
+          "ar": 0.5625,
+          "crop": [
+            0.2,
+            0.02,
+            0.6,
+            0.35
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "filter": "brightness(3.4) contrast(1.25) saturate(1.3)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-incursion-2",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "INCURSION",
+      "kind": "EXPLAINED",
+      "label": "MULTIVERSE   ·   PART 2",
+      "logoAr": 5.233,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/incursion2/newavengers.jpg",
+          "ar": 0.659,
+          "crop": [
+            0,
+            0,
+            1,
+            0.72
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-witches",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "LATVERIAN WITCHES",
+      "kind": "EXPLAINED",
+      "label": "DOOM'S ORIGIN",
+      "logoAr": 8.508,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/witches/cynthia.jpg",
+          "ar": 0.869,
+          "crop": [
+            0,
+            0,
+            1,
+            0.949
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-odinforce",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "ODIN FORCE",
+      "kind": "EXPLAINED",
+      "label": "THOR'S NEW POWER",
+      "logoAr": 5.233,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/odinforce/p-thor-gold.jpg",
+          "ar": 0.75,
+          "crop": [
+            0,
+            0,
+            1,
+            0.819
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-doom-bandage",
+    "folder": "doomsday/theory",
+    "template": "doom",
+    "type": "theory",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "title": "DOOM'S BANDAGE",
+      "kind": "FAN THEORY",
+      "label": "WHAT IS UNDER THE MASK?",
+      "logoAr": 7.024,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/doom-bandage/p-doom.jpg",
+          "ar": 1.119,
+          "crop": [
+            0.1,
+            0,
+            0.8,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-bnd-postcredit",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "POST-CREDIT SCENE",
+      "kind": "EXPLAINED",
+      "label": "BRAND NEW DAY   ·   RE-RELEASE",
+      "logoAr": 7.0,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/bnd-postcredit/p-strange.jpg",
+          "ar": 0.784,
+          "crop": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "x": 140,
+          "y": 240,
+          "w": 800,
+          "blend": "normal",
+          "feather": [
+            8,
+            14,
+            20,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-kang-dynasty",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "title": "KANG DYNASTY",
+      "kind": "WHAT HAPPENED?",
+      "label": "THE CANCELLED AVENGERS FILM",
+      "logoAr": 7.0,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/kang-dynasty/p-kang.jpg",
+          "ar": 0.8,
+          "crop": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "x": 140,
+          "y": 250,
+          "w": 800,
+          "blend": "normal",
+          "feather": [
+            8,
+            14,
+            20,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-trailer-top5",
+    "folder": "doomsday/trailer",
+    "template": "doom",
+    "type": "trailer",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "FINAL TRAILER",
+      "kind": "TOP 5 MOMENTS",
+      "label": "AVENGERS: DOOMSDAY",
+      "logoAr": 6.5,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/trailer-top5/doom-arms.jpg",
+          "ar": 2.388,
+          "crop": [
+            0.29,
+            0,
+            0.42,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-char-quiz",
+    "folder": "doomsday/series-extras",
+    "template": "doom",
+    "type": "quiz",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "WHICH CHARACTER ARE YOU?",
+      "kind": "QUIZ",
+      "label": "WIN A MOVIE TICKET",
+      "logoAr": 12.029,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/intro/wall-1.jpg",
+          "ar": 1.778,
+          "crop": [
+            0.2,
+            0,
+            0.6,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-site-tour",
+    "folder": "doomsday/series-extras",
+    "template": "doom",
+    "type": "promo",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "THE WATCH HUB",
+      "kind": "WEBSITE TOUR",
+      "label": "DOOMSDAYCOUNTDOWN.PAGES.DEV",
+      "logoAr": 6.5,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/site-tour/bg.jpg",
+          "ar": 1.776,
+          "crop": [
+            0.2,
+            0,
+            0.6,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-challenge",
+    "folder": "doomsday/series-extras",
+    "template": "doom",
+    "type": "promo",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "WIN A FREE TICKET",
+      "kind": "CHALLENGE",
+      "label": "NO LUCKY DRAW · TOP SCORE WINS",
+      "logoAr": 6.5,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/site-tour/bg.jpg",
+          "ar": 1.776,
+          "crop": [
+            0.2,
+            0,
+            0.6,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "doomsday-intro",
+    "folder": "doomsday/series-extras",
+    "template": "doom",
+    "type": "intro",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "30 DAYS TO DOOMSDAY",
+      "kind": "START HERE",
+      "label": "SERIES INTRO",
+      "logoAr": 9.514,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/intro/poster-doomsday.jpg",
+          "ar": 0.6667,
+          "crop": [
+            0,
+            0,
+            1,
+            0.72
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-thank-1000",
+    "folder": "doomsday/series-extras",
+    "template": "doom",
+    "type": "promo",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "THANK YOU",
+      "kind": "1000 FOLLOWERS",
+      "label": "FROM DANISH",
+      "logoAr": 5.233,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/thanks/danish-doom.png",
+          "ar": 0.583,
+          "x": 270,
+          "y": 300,
+          "w": 540,
+          "blend": "normal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deepavali",
+    "folder": "channel/festival-myth",
+    "template": "channel",
+    "type": "festival",
+    "layout": "portrait",
+    "props": {
+      "tab": "FESTIVALS EXPLAINED",
+      "headline": "ദീപാവലി\nഎന്തിന്?",
+      "accent": "എന്തിന്?",
+      "english": "Why do we celebrate Deepavali?",
+      "pose": "pointing",
+      "elements": [
+        {
+          "src": "diwali/diya-row.jpg",
+          "ar": 0.75,
+          "crop": [
+            0,
+            0,
+            1,
+            0.75
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ],
+          "filter": "brightness(1.15) saturate(1.1)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "football-e01",
+    "folder": "channel/sports",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "CLUB FOOTBALL · E01",
+      "headline": "ക്ലബ് ഫുട്ബോൾ:\nഎന്താണ് കൺഫ്യൂഷൻ?",
+      "accent": "കൺഫ്യൂഷൻ?",
+      "english": "Club football, made simple",
+      "elements": [
+        {
+          "src": "football/e01/messi-club.jpg",
+          "ar": 0.7988,
+          "crop": [
+            0,
+            0,
+            1,
+            0.784
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "explaining"
+    }
+  },
+  {
+    "id": "ronaldo-retirement",
+    "folder": "channel/sports",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "TRIBUTE",
+      "headline": "നന്ദി,\nറൊണാൾഡോ",
+      "accent": "റൊണാൾഡോ",
+      "english": "Thank you, Cristiano Ronaldo",
+      "elements": [
+        {
+          "src": "football/ronaldo/cr-iconic.jpg",
+          "ar": 0.7503,
+          "crop": [
+            0,
+            0,
+            1,
+            0.736
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "danishH": 330,
+      "pose": "celebrating"
+    }
+  },
+  {
+    "id": "sanju",
+    "folder": "channel/sports",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "TRIBUTE",
+      "headline": "നമ്മുടെ\nസഞ്ജു",
+      "accent": "സഞ്ജു",
+      "english": "Sanju Samson",
+      "elements": [
+        {
+          "src": "sanju/up/Sanju hero portrait in India blue, best quality.png",
+          "ar": 0.5629,
+          "crop": [
+            0,
+            0,
+            1,
+            0.552
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "danishH": 330,
+      "pose": "celebrating",
+      "color": "#6FB4FF"
+    }
+  },
+  {
+    "id": "us-midterm-2026",
+    "folder": "channel/news-explained",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "WORLD EXPLAINED",
+      "headline": "പാർട്ടി തോറ്റു,\nപക്ഷേ പ്രസിഡന്റ്?",
+      "accent": "പ്രസിഡന്റ്?",
+      "english": "US Midterms 2026",
+      "elements": [
+        {
+          "src": "usmidterm/trump-sad.jpg",
+          "ar": 1.0534,
+          "crop": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "thinking"
+    }
+  },
+  {
+    "id": "nvidia-ceo",
+    "folder": "channel/news-explained",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "TECH NEWS",
+      "headline": "NVIDIA CEO\nരാജിവെച്ചു!",
+      "accent": "രാജിവെച്ചു!",
+      "english": "Jensen Huang steps down?",
+      "elements": [
+        {
+          "src": "NVIDIA/up/jensen.png",
+          "ar": 1.0,
+          "crop": [
+            0,
+            0,
+            1,
+            0.981
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "curious",
+      "color": "#8FD63F"
+    }
+  },
+  {
+    "id": "jatayu",
+    "folder": "channel/festival-myth",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "MYTH MYSTERIES",
+      "headline": "ജടായു വീണത്\nഎവിടെ?",
+      "accent": "എവിടെ?",
+      "english": "Where did Jatayu fall?",
+      "elements": [
+        {
+          "src": "jatayu/jatayu-earth-center-3.jpg",
+          "ar": 1.5,
+          "crop": [
+            0.15,
+            0,
+            0.7,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "thinking"
+    }
+  },
+  {
+    "id": "chaya-1917",
+    "folder": "channel/cinema",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "CINEMA CHAYA",
+      "headline": "1917:\nഒറ്റ ഷോട്ടിലെ യുദ്ധം",
+      "accent": "ഒറ്റ ഷോട്ടിലെ",
+      "english": "A war film in one shot",
+      "elements": [
+        {
+          "src": "characters/danish/hero-rays.png",
+          "ar": 0.8894,
+          "x": 90,
+          "y": 180,
+          "w": 900,
+          "blend": "normal",
+          "filter": "none"
+        }
+      ],
+      "danishH": 0
+    }
+  },
+  {
+    "id": "chess-names",
+    "folder": "channel/cinema",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "CINEMA × HISTORY",
+      "headline": "മൂർത്തി എടുത്തത്\nആനയാണോ?",
+      "accent": "ആനയാണോ?",
+      "english": "The Jailer 2 chess scene",
+      "elements": [
+        {
+          "src": "chess/thumb.jpg",
+          "ar": 1.3466,
+          "crop": [
+            0.2,
+            0.03,
+            0.78,
+            0.97
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ],
+          "filter": "saturate(1.1) contrast(1.05)"
+        }
+      ],
+      "pose": "curious"
+    }
+  },
+  {
+    "id": "rishyasringa",
+    "folder": "channel/cinema",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "CINEMA × EPIC",
+      "headline": "ഒരു കഥാപാത്രം,\nരണ്ട് ഇതിഹാസങ്ങൾ",
+      "accent": "രണ്ട് ഇതിഹാസങ്ങൾ",
+      "english": "Rishyasringa: Vaisali × Ramayana",
+      "elements": [
+        {
+          "src": "vaisali/up/sage.png",
+          "ar": 0.9551,
+          "crop": [
+            0,
+            0,
+            1,
+            0.937
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "explaining"
+    }
+  },
+  {
+    "id": "gta6",
+    "folder": "channel/news-explained",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "TECH & GAMES",
+      "headline": "GTA 6\nവരുന്നു!",
+      "accent": "GTA 6",
+      "english": "Everything we know",
+      "elements": [
+        {
+          "src": "gta6/jason.jpg",
+          "ar": 0.7707,
+          "crop": [
+            0,
+            0,
+            1,
+            0.756
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "pointing",
+      "color": "#FF6FB5"
+    }
+  },
+  {
+    "id": "bigg-boss",
+    "folder": "channel/news-explained",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "HOW IT WORKS",
+      "headline": "ബിഗ് ബോസ്\nഎങ്ങനെ?",
+      "accent": "എങ്ങനെ?",
+      "english": "How Bigg Boss Malayalam works",
+      "elements": [
+        {
+          "src": "bb/up/logo.png",
+          "ar": 1.7758,
+          "crop": [
+            0.2,
+            0,
+            0.6,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            22,
+            0
+          ]
+        }
+      ],
+      "pose": "explaining"
+    }
+  },
+  {
+    "id": "bigg-boss-wide",
+    "folder": "channel/news-explained",
+    "template": "channel",
+    "type": "channel",
+    "layout": "wide",
+    "props": {
+      "tab": "HOW IT WORKS",
+      "headline": "ബിഗ് ബോസ്\nഎങ്ങനെ?",
+      "accent": "എങ്ങനെ?",
+      "english": "How Bigg Boss Malayalam works",
+      "elements": [
+        {
+          "src": "bb/up/logo.png",
+          "ar": 1.776,
+          "crop": [
+            0.2,
+            0,
+            0.6,
+            1
+          ],
+          "x": 760,
+          "y": -170,
+          "w": 1300,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            10,
+            28
+          ]
+        }
+      ],
+      "pose": "explaining",
+      "danishH": 380
+    }
+  },
+  {
+    "id": "marvel-team",
+    "folder": "channel/channel-series",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "GAME",
+      "headline": "ഞങ്ങളുടെ\nമാർവൽ ടീം",
+      "accent": "മാർവൽ ടീം",
+      "english": "Pick a slip, build a team",
+      "elements": [
+        {
+          "src": "marvel-team/thanos.jpg",
+          "ar": 0.75,
+          "crop": [
+            0.25,
+            0,
+            0.5,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            0,
+            3,
+            22,
+            3
+          ]
+        },
+        {
+          "src": "marvel-team/stephen-strange.jpg",
+          "ar": 0.75,
+          "crop": [
+            0.25,
+            0,
+            0.5,
+            1
+          ],
+          "x": 360,
+          "y": 0,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            0,
+            3,
+            22,
+            3
+          ]
+        },
+        {
+          "src": "marvel-team/natasha-romanoff.jpg",
+          "ar": 0.75,
+          "crop": [
+            0.25,
+            0,
+            0.5,
+            1
+          ],
+          "x": 720,
+          "y": 0,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            0,
+            3,
+            22,
+            3
+          ]
+        }
+      ],
+      "pose": "celebrating"
+    }
+  },
+  {
+    "id": "channel-intro-v2",
+    "folder": "channel/channel-series",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "START HERE",
+      "headline": "ജാക്കും\nഡാനിഷും",
+      "accent": "ഡാനിഷും",
+      "english": "Meet Danish of all Trades",
+      "elements": [
+        {
+          "src": "characters/jack/hero.png",
+          "ar": 1.2858,
+          "x": 70,
+          "y": 230,
+          "w": 430,
+          "blend": "normal",
+          "filter": "none"
+        },
+        {
+          "src": "characters/danish/hero.png",
+          "ar": 0.4876,
+          "x": 590,
+          "y": 200,
+          "w": 430,
+          "blend": "normal",
+          "filter": "none"
+        }
+      ],
+      "danishH": 0
+    }
+  },
+  {
+    "id": "ariyatha-malayalam",
+    "folder": "channel/channel-series",
+    "template": "channel",
+    "type": "channel",
+    "layout": "portrait",
+    "props": {
+      "tab": "SERIES",
+      "headline": "അറിയാത്ത\nമലയാളം",
+      "accent": "മലയാളം",
+      "english": "Words and stories you didn't know",
+      "elements": [
+        {
+          "src": "characters/danish/learning.png",
+          "ar": 1.0913,
+          "x": 140,
+          "y": 230,
+          "w": 800,
+          "blend": "normal",
+          "filter": "none"
+        }
+      ],
+      "danishH": 0
+    }
+  },
+  {
+    "id": "dd-mcn-final",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "CYCLOPS · MYSTIQUE · NIGHTCRAWLER",
+      "kind": "3 KEY X-MEN",
+      "label": "WHO ARE THEY?",
+      "logoAr": 16.611,
+      "topFade": false,
+      "elements": [
+        {
+          "src": "doomsday/mcn-final/thumb/cyclops.jpg",
+          "ar": 0.684,
+          "crop": [
+            0.12,
+            0.08,
+            0.6,
+            0.84
+          ],
+          "x": 0,
+          "y": 300,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            8,
+            4,
+            22,
+            0
+          ],
+          "filter": "brightness(1.15) contrast(1.05)"
+        },
+        {
+          "src": "doomsday/mcn-final/thumb/mystique.jpg",
+          "ar": 0.7,
+          "crop": [
+            0.17,
+            0,
+            0.66,
+            1
+          ],
+          "x": 360,
+          "y": 300,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            8,
+            4,
+            22,
+            4
+          ]
+        },
+        {
+          "src": "doomsday/mcn-final/thumb/nightcrawler.jpg",
+          "ar": 0.7,
+          "crop": [
+            0.17,
+            0,
+            0.66,
+            1
+          ],
+          "x": 720,
+          "y": 300,
+          "w": 360,
+          "blend": "normal",
+          "feather": [
+            8,
+            0,
+            22,
+            4
+          ],
+          "filter": "brightness(1.25) contrast(1.05)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-theatre-issue",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "title": "KERALA RELEASE?",
+      "kind": "WHAT HAPPENED?",
+      "label": "DISTRIBUTORS  VS  THEATRE OWNERS",
+      "logoAr": 7.0,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/theatre-issue/thumb/doom.jpg",
+          "ar": 0.933,
+          "crop": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "x": 0,
+          "y": 210,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            10,
+            0,
+            24,
+            0
+          ],
+          "filter": "brightness(1.08) contrast(1.05)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-team",
+    "folder": "doomsday/series-extras",
+    "template": "doom",
+    "type": "promo",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "BUILD YOUR TEAM",
+      "kind": "VS DOOM",
+      "label": "PICK 5 HEROES · WIN A TICKET",
+      "logoAr": 6.5,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/site-tour/bg.jpg",
+          "ar": 1.776,
+          "crop": [
+            0.2,
+            0,
+            0.6,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "chibi-tb-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "label": "FULL MOVIE  ·  2025",
+      "logo": "doomsday/src/tb/l3.png",
+      "logoAr": 5.04,
+      "title": "THUNDERBOLTS*",
+      "logoW": 820,
+      "cast": [
+        {
+          "who": "voidTB",
+          "x": 540,
+          "y": 470,
+          "s": 1.7,
+          "pose": "roar",
+          "eyes": "glow",
+          "mouth": "flat"
+        },
+        {
+          "who": "redGuardian",
+          "x": 140,
+          "y": 565,
+          "s": 1.05,
+          "pose": "cheer",
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "who": "buckyTB",
+          "x": 330,
+          "y": 560,
+          "s": 1.05,
+          "pose": "cross",
+          "eyes": "smug",
+          "mouth": "smirk"
+        },
+        {
+          "who": "yelena",
+          "x": 560,
+          "y": 555,
+          "s": 1.3,
+          "pose": "punch",
+          "eyes": "angry",
+          "mouth": "teeth",
+          "hold": "knifeTB"
+        },
+        {
+          "who": "walkerTB",
+          "x": 800,
+          "y": 565,
+          "s": 1.1,
+          "pose": "block",
+          "eyes": "angry",
+          "mouth": "flat",
+          "hold": "usShield",
+          "flip": true
+        },
+        {
+          "who": "sentry",
+          "x": 930,
+          "y": 330,
+          "s": 0.9,
+          "pose": "fly",
+          "eyes": "smug",
+          "mouth": "grin",
+          "flip": true
+        }
+      ],
+      "elements": [],
+      "kind": "MOVIE RECAP",
+      "labelPx": 56
+    }
+  },
+  {
+    "id": "chibi-wf-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "label": "FULL MOVIE  ·  2022",
+      "logo": "doomsday/src/wf/l2.png",
+      "logoAr": 2.4,
+      "title": "BLACK PANTHER: WAKANDA FOREVER",
+      "logoW": 700,
+      "cast": [
+        {
+          "who": "talokan",
+          "x": 150,
+          "y": 560,
+          "s": 1.0,
+          "pose": "punch",
+          "eyes": "angry",
+          "mouth": "teeth",
+          "hold": "spearWF"
+        },
+        {
+          "who": "okoyeWF",
+          "x": 330,
+          "y": 560,
+          "s": 1.0,
+          "pose": "cross",
+          "eyes": "angry",
+          "mouth": "flat"
+        },
+        {
+          "who": "shuriBP",
+          "x": 560,
+          "y": 540,
+          "s": 1.35,
+          "pose": "land",
+          "eyes": "glow",
+          "mouth": "flat"
+        },
+        {
+          "who": "namorWF",
+          "x": 830,
+          "y": 520,
+          "s": 1.2,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "flip": true
+        }
+      ],
+      "elements": [],
+      "kind": "MOVIE RECAP",
+      "labelPx": 56
+    }
+  },
+  {
+    "id": "chibi-dw-narrated",
+    "folder": "doomsday/cartoon-recap",
+    "template": "doom",
+    "type": "recap-cartoon",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "label": "FULL MOVIE  ·  2024",
+      "title": "DEADPOOL & WOLVERINE",
+      "logoAr": 6.2,
+      "logoW": 960,
+      "cast": [
+        {
+          "who": "lauraDW",
+          "x": 120,
+          "y": 565,
+          "s": 1.0,
+          "pose": "wave",
+          "eyes": "happy",
+          "mouth": "smile",
+          "name": "LAURA"
+        },
+        {
+          "who": "wadeDW",
+          "x": 350,
+          "y": 545,
+          "s": 1.35,
+          "pose": "cheer",
+          "eyes": "happy",
+          "mouth": "grin",
+          "hold": "boneDW",
+          "name": "WADE"
+        },
+        {
+          "who": "loganDW",
+          "x": 640,
+          "y": 545,
+          "s": 1.35,
+          "pose": "cross",
+          "eyes": "angry",
+          "mouth": "flat",
+          "flip": true,
+          "name": "LOGAN"
+        },
+        {
+          "who": "cassDW",
+          "x": 870,
+          "y": 565,
+          "s": 1.0,
+          "pose": "hips",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "flip": true,
+          "name": "CASSANDRA"
+        }
+      ],
+      "elements": [],
+      "kind": "MOVIE RECAP",
+      "labelPx": 56
+    }
+  },
+  {
+    "id": "dd-ultimate-a",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1140,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        }
+      ],
+      "hook": "ZERO TO DOOMSDAY",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          323
+        ],
+        [
+          1025,
+          323
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40,
+      "hookParts": [
+        {
+          "text": "ZERO TO",
+          "scale": 0.8,
+          "fill": "linear-gradient(180deg,#FFFFFF 0%,#E6EBEF 38%,#9AA6AE 52%,#DDE3E8 70%,#FFFFFF 100%)",
+          "glow": "73,209,139"
+        },
+        {
+          "text": "DOOMSDAY",
+          "fill": "linear-gradient(180deg,#E9FFF1 0%,#8DF5B8 30%,#2FD07A 55%,#0E8A47 78%,#0A5E31 100%)",
+          "glow": "73,209,139",
+          "edge": "#E8C25A"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-ultimate-b",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1140,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        }
+      ],
+      "hook": "ZERO TO DOOMSDAY",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          323
+        ],
+        [
+          1025,
+          323
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40,
+      "hookParts": [
+        {
+          "text": "ZERO TO",
+          "scale": 0.8,
+          "fill": "linear-gradient(180deg,#FFFFFF,#F2F4F5)",
+          "glow": "255,170,60"
+        },
+        {
+          "text": "DOOMSDAY",
+          "fill": "linear-gradient(180deg,#FFF6C9 0%,#FFD24A 32%,#FF9D1A 60%,#E0560B 85%,#B83A06 100%)",
+          "glow": "255,150,40"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-ultimate-c",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1140,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        }
+      ],
+      "hook": "ZERO TO DOOMSDAY",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          323
+        ],
+        [
+          1025,
+          323
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40,
+      "hookParts": [
+        {
+          "text": "ZERO TO",
+          "scale": 0.8,
+          "fill": "linear-gradient(180deg,#FFFFFF,#F2F4F5)",
+          "glow": "73,209,139"
+        },
+        {
+          "text": "DOOMSDAY",
+          "fill": "linear-gradient(180deg,#FFFFFF 0%,#D9DEE2 30%,#6F7A82 50%,#C9D0D5 62%,#FFFFFF 85%,#AEB6BC 100%)",
+          "glow": "73,209,139"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-ultimate-promo-a",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "promo-cover",
+    "layout": "portrait",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 800,
+      "rings": [
+        {
+          "x": 240,
+          "y": 700,
+          "r": 280,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 860,
+          "y": 740,
+          "r": 270,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 560,
+          "y": 560,
+          "r": 210,
+          "rgb": "255,80,70"
+        }
+      ],
+      "cast": [
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 890,
+          "bottom": 860,
+          "h": 290,
+          "rim": "255,80,70",
+          "z": 0
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 150,
+          "bottom": 1130,
+          "h": 540,
+          "rim": "70,150,255",
+          "z": 1
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 250,
+          "bottom": 1200,
+          "h": 500,
+          "rim": "70,150,255",
+          "z": 2
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 960,
+          "bottom": 1130,
+          "h": 470,
+          "rim": "255,190,60",
+          "z": 1
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 830,
+          "bottom": 1200,
+          "h": 560,
+          "rim": "255,190,60",
+          "z": 2,
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 540,
+          "bottom": 1260,
+          "h": 830,
+          "rim": "73,209,139",
+          "z": 5,
+          "dim": -0.18
+        }
+      ],
+      "bolts": false,
+      "hookY": 290,
+      "logoY": 1150,
+      "hook": "START HERE",
+      "chip": "FULL GUIDE ▶ YOUTUBE"
+    }
+  },
+  {
+    "id": "dd-ultimate-promo-b",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "promo-cover",
+    "layout": "portrait",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 800,
+      "rings": [
+        {
+          "x": 240,
+          "y": 700,
+          "r": 280,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 860,
+          "y": 740,
+          "r": 270,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 560,
+          "y": 560,
+          "r": 210,
+          "rgb": "255,80,70"
+        }
+      ],
+      "cast": [
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 890,
+          "bottom": 860,
+          "h": 290,
+          "rim": "255,80,70",
+          "z": 0
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 150,
+          "bottom": 1130,
+          "h": 540,
+          "rim": "70,150,255",
+          "z": 1
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 250,
+          "bottom": 1200,
+          "h": 500,
+          "rim": "70,150,255",
+          "z": 2
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 960,
+          "bottom": 1130,
+          "h": 470,
+          "rim": "255,190,60",
+          "z": 1
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 830,
+          "bottom": 1200,
+          "h": 560,
+          "rim": "255,190,60",
+          "z": 2,
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 540,
+          "bottom": 1260,
+          "h": 830,
+          "rim": "73,209,139",
+          "z": 5,
+          "dim": -0.18
+        }
+      ],
+      "bolts": false,
+      "hookY": 290,
+      "logoY": 1150,
+      "hook": "FOR EVERYONE",
+      "chip": "WATCH BEFORE DOOMSDAY",
+      "hookSub": "NEW · SOME · ALL MARVEL FANS"
+    }
+  },
+  {
+    "id": "dd-ultimate-plain",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1100,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        }
+      ],
+      "hook": "",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          283
+        ],
+        [
+          1025,
+          283
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40
+    }
+  },
+  {
+    "id": "dd-ultimate-plain-clean",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1100,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        }
+      ],
+      "hook": "",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          283
+        ],
+        [
+          1025,
+          283
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40,
+      "noLogo": true
+    }
+  },
+  {
+    "id": "dd-ultimate-more",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1140,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-storm.png",
+          "x": 70,
+          "bottom": 360,
+          "h": 300,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-rogue.png",
+          "x": 250,
+          "bottom": 330,
+          "h": 250,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-mystique.png",
+          "x": 430,
+          "bottom": 300,
+          "h": 230,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-hela.png",
+          "x": 640,
+          "bottom": 300,
+          "h": 230,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sylvie.png",
+          "x": 790,
+          "bottom": 320,
+          "h": 260,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-missmin.png",
+          "x": 960,
+          "bottom": 250,
+          "h": 170,
+          "z": -4,
+          "dim": 0.4,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-mobius.png",
+          "x": 1130,
+          "bottom": 330,
+          "h": 280,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-iwtony.png",
+          "x": 1300,
+          "bottom": 280,
+          "h": 210,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ultron.png",
+          "x": 1460,
+          "bottom": 340,
+          "h": 320,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-valk.png",
+          "x": 1640,
+          "bottom": 320,
+          "h": 260,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-okoye.png",
+          "x": 1830,
+          "bottom": 350,
+          "h": 300,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-bucky.png",
+          "x": 70,
+          "bottom": 1090,
+          "h": 400,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-peggy.png",
+          "x": 1870,
+          "bottom": 1090,
+          "h": 420,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-namor.png",
+          "x": 760,
+          "bottom": 1000,
+          "h": 260,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-nakia.png",
+          "x": 1200,
+          "bottom": 1010,
+          "h": 320,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-widow.png",
+          "x": 1290,
+          "bottom": 800,
+          "h": 300,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ross.png",
+          "x": 620,
+          "bottom": 760,
+          "h": 250,
+          "z": -2,
+          "dim": 0.32,
+          "rim": "255,80,70"
+        }
+      ],
+      "hook": "ZERO TO DOOMSDAY",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          323
+        ],
+        [
+          1025,
+          323
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40,
+      "hookParts": [
+        {
+          "text": "ZERO TO",
+          "scale": 0.8,
+          "fill": "linear-gradient(180deg,#FFFFFF 0%,#E6EBEF 38%,#9AA6AE 52%,#DDE3E8 70%,#FFFFFF 100%)",
+          "glow": "73,209,139"
+        },
+        {
+          "text": "DOOMSDAY",
+          "fill": "linear-gradient(180deg,#E9FFF1 0%,#8DF5B8 30%,#2FD07A 55%,#0E8A47 78%,#0A5E31 100%)",
+          "glow": "73,209,139",
+          "edge": "#E8C25A"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-ultimate-more-plain",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1100,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-storm.png",
+          "x": 70,
+          "bottom": 360,
+          "h": 300,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-rogue.png",
+          "x": 250,
+          "bottom": 330,
+          "h": 250,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-mystique.png",
+          "x": 430,
+          "bottom": 300,
+          "h": 230,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-hela.png",
+          "x": 640,
+          "bottom": 300,
+          "h": 230,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sylvie.png",
+          "x": 790,
+          "bottom": 320,
+          "h": 260,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-missmin.png",
+          "x": 960,
+          "bottom": 250,
+          "h": 170,
+          "z": -4,
+          "dim": 0.4,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-mobius.png",
+          "x": 1130,
+          "bottom": 330,
+          "h": 280,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-iwtony.png",
+          "x": 1300,
+          "bottom": 280,
+          "h": 210,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ultron.png",
+          "x": 1460,
+          "bottom": 340,
+          "h": 320,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-valk.png",
+          "x": 1640,
+          "bottom": 320,
+          "h": 260,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-okoye.png",
+          "x": 1830,
+          "bottom": 350,
+          "h": 300,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-bucky.png",
+          "x": 70,
+          "bottom": 1090,
+          "h": 400,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-peggy.png",
+          "x": 1870,
+          "bottom": 1090,
+          "h": 420,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-namor.png",
+          "x": 760,
+          "bottom": 1000,
+          "h": 260,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-nakia.png",
+          "x": 1200,
+          "bottom": 1010,
+          "h": 320,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-widow.png",
+          "x": 1290,
+          "bottom": 800,
+          "h": 300,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ross.png",
+          "x": 620,
+          "bottom": 760,
+          "h": 250,
+          "z": -2,
+          "dim": 0.32,
+          "rim": "255,80,70"
+        }
+      ],
+      "hook": "",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          283
+        ],
+        [
+          1025,
+          283
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40
+    }
+  },
+  {
+    "id": "dd-ultimate-more-plain-clean",
+    "folder": "doomsday/long",
+    "template": "ultimate",
+    "type": "long-guide",
+    "layout": "wide",
+    "props": {
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 720,
+      "rings": [],
+      "cast": [
+        {
+          "src": "thumbs/cut/cr-gotg.png",
+          "x": 110,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thanos.png",
+          "x": 330,
+          "bottom": 430,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-loki.png",
+          "x": 520,
+          "bottom": 520,
+          "h": 330,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sue.png",
+          "x": 700,
+          "bottom": 500,
+          "h": 300,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-johnny.png",
+          "x": 820,
+          "bottom": 480,
+          "h": 280,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-shuri.png",
+          "x": 1100,
+          "bottom": 470,
+          "h": 260,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-thing.png",
+          "x": 1260,
+          "bottom": 450,
+          "h": 200,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-carol.png",
+          "x": 1380,
+          "bottom": 520,
+          "h": 320,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tony.png",
+          "x": 1530,
+          "bottom": 470,
+          "h": 290,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ironman.png",
+          "x": 1700,
+          "bottom": 440,
+          "h": 250,
+          "z": -3,
+          "dim": 0.35,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-strange.png",
+          "x": 1850,
+          "bottom": 560,
+          "h": 400,
+          "z": -3,
+          "dim": 0.38,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-tbolts.png",
+          "x": 110,
+          "bottom": 830,
+          "h": 480,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-bp.png",
+          "x": 420,
+          "bottom": 640,
+          "h": 200,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-deadpool.png",
+          "x": 400,
+          "bottom": 880,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-spidey.png",
+          "x": 700,
+          "bottom": 760,
+          "h": 420,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-wanda.png",
+          "x": 1230,
+          "bottom": 780,
+          "h": 460,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-shangchi.png",
+          "x": 1500,
+          "bottom": 860,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-gambit.png",
+          "x": 1660,
+          "bottom": 820,
+          "h": 500,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/wolverine.png",
+          "x": 1860,
+          "bottom": 900,
+          "h": 520,
+          "z": -1,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-yelena.png",
+          "x": 640,
+          "bottom": 560,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-profx.png",
+          "x": 1840,
+          "bottom": 640,
+          "h": 260,
+          "z": -1,
+          "dim": 0.35,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-reed.png",
+          "x": 1560,
+          "bottom": 480,
+          "h": 290,
+          "z": 0,
+          "dim": 0,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/hq-thor.png",
+          "x": 250,
+          "bottom": 1080,
+          "h": 640,
+          "z": 1,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-sam.png",
+          "x": 560,
+          "bottom": 1120,
+          "h": 640,
+          "z": 2,
+          "dim": 0,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/hq-magneto.png",
+          "x": 1730,
+          "bottom": 1100,
+          "h": 560,
+          "z": 1,
+          "dim": 0,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/hq-cyclops.png",
+          "x": 1380,
+          "bottom": 1110,
+          "h": 680,
+          "z": 2,
+          "dim": 0,
+          "rim": "255,190,60",
+          "flip": true
+        },
+        {
+          "src": "thumbs/cut/hq-doom.png",
+          "x": 960,
+          "bottom": 1100,
+          "h": 900,
+          "z": 5,
+          "dim": -0.2,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-storm.png",
+          "x": 70,
+          "bottom": 360,
+          "h": 300,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-rogue.png",
+          "x": 250,
+          "bottom": 330,
+          "h": 250,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-mystique.png",
+          "x": 430,
+          "bottom": 300,
+          "h": 230,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-hela.png",
+          "x": 640,
+          "bottom": 300,
+          "h": 230,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "73,209,139"
+        },
+        {
+          "src": "thumbs/cut/cr-sylvie.png",
+          "x": 790,
+          "bottom": 320,
+          "h": 260,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-missmin.png",
+          "x": 960,
+          "bottom": 250,
+          "h": 170,
+          "z": -4,
+          "dim": 0.4,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-mobius.png",
+          "x": 1130,
+          "bottom": 330,
+          "h": 280,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-iwtony.png",
+          "x": 1300,
+          "bottom": 280,
+          "h": 210,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ultron.png",
+          "x": 1460,
+          "bottom": 340,
+          "h": 320,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-valk.png",
+          "x": 1640,
+          "bottom": 320,
+          "h": 260,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-okoye.png",
+          "x": 1830,
+          "bottom": 350,
+          "h": 300,
+          "z": -4,
+          "dim": 0.42,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-bucky.png",
+          "x": 70,
+          "bottom": 1090,
+          "h": 400,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-peggy.png",
+          "x": 1870,
+          "bottom": 1090,
+          "h": 420,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-namor.png",
+          "x": 760,
+          "bottom": 1000,
+          "h": 260,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "70,150,255"
+        },
+        {
+          "src": "thumbs/cut/cr-nakia.png",
+          "x": 1200,
+          "bottom": 1010,
+          "h": 320,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,190,60"
+        },
+        {
+          "src": "thumbs/cut/cr-widow.png",
+          "x": 1290,
+          "bottom": 800,
+          "h": 300,
+          "z": -2,
+          "dim": 0.3,
+          "rim": "255,80,70"
+        },
+        {
+          "src": "thumbs/cut/cr-ross.png",
+          "x": 620,
+          "bottom": 760,
+          "h": 250,
+          "z": -2,
+          "dim": 0.32,
+          "rim": "255,80,70"
+        }
+      ],
+      "hook": "",
+      "bolts": false,
+      "eyes": [
+        [
+          976,
+          283
+        ],
+        [
+          1025,
+          283
+        ]
+      ],
+      "washes": [
+        {
+          "x": 300,
+          "y": 450,
+          "r": 700,
+          "rgb": "70,150,255"
+        },
+        {
+          "x": 1650,
+          "y": 420,
+          "r": 700,
+          "rgb": "255,190,60"
+        },
+        {
+          "x": 1250,
+          "y": 150,
+          "r": 450,
+          "rgb": "255,80,70"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "r": 520,
+          "rgb": "73,209,139"
+        }
+      ],
+      "hazeZ": 0,
+      "hookStyle": "clean",
+      "hookFont": "'Montserrat', sans-serif",
+      "hookWeight": 900,
+      "hookSize": 150,
+      "hookY": 40,
+      "noLogo": true
+    }
+  },
+  {
+    "id": "dd-review-short",
+    "folder": "doomsday/review",
+    "template": "doom",
+    "type": "review",
+    "layout": "portrait",
+    "props": {
+      "accent": "green",
+      "title": "AVENGERS: DOOMSDAY",
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 760,
+      "kind": "REVIEW",
+      "label": "100% SPOILER-FREE",
+      "labelPx": 44,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/src/doomsday/o0.jpg",
+          "ar": 0.6667,
+          "crop": [
+            0,
+            0,
+            1,
+            0.72
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd-ending-nomad",
+    "folder": "doomsday/explained",
+    "template": "doom",
+    "type": "lore",
+    "layout": "portrait",
+    "props": {
+      "accent": "red",
+      "title": "AVENGERS: DOOMSDAY",
+      "logo": "doomsday/src/doomsday/l0.png",
+      "logoAr": 2.510030864197531,
+      "logoW": 620,
+      "kind": "NOMAD",
+      "label": "ENDING EXPLAINED  ·  P1",
+      "labelPx": 44,
+      "topFade": true,
+      "elements": [
+        {
+          "src": "doomsday/ending-nomad/thumb-steve.jpg",
+          "ar": 0.6667,
+          "crop": [
+            0,
+            0,
+            1,
+            0.8
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "blend": "normal",
+          "feather": [
+            0,
+            0,
+            24,
+            0
+          ],
+          "filter": "brightness(1.45) contrast(1.1) saturate(1.1)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cup-the-walk",
+    "folder": "channel/my-cup-of-cinema",
+    "template": "cup",
+    "layout": "portrait",
+    "props": {
+      "art": "cinema/the-walk/thumb-bg.jpg",
+      "episode": 1
+    }
+  },
+  {
+    "id": "ms-xmas-ott",
+    "folder": "channel/movies-series",
+    "template": "movies",
+    "layout": "portrait",
+    "props": {
+      "kicker": "CHRISTMAS WEEK",
+      "title": [
+        "OTT",
+        "RELEASES"
+      ],
+      "count": "12 TITLES",
+      "dates": "DEC 24 – 25",
+      "season": "xmas",
+      "posters": [
+        "movies/xmas-ott/cosmic-samson.jpg",
+        "movies/xmas-ott/aakasamlo-oka-tara.jpg",
+        "movies/xmas-ott/hail-mary.jpg",
+        "movies/xmas-ott/harry-potter-series.jpg",
+        "movies/xmas-ott/haiwaan.jpg"
+      ],
+      "platforms": [
+        "netflix",
+        "jiohotstar",
+        "sonyliv",
+        "zee5",
+        "sunnxt",
+        "manoramamax"
+      ]
+    }
+  },
+  {
+    "id": "ms-one-night",
+    "folder": "channel/movies-series",
+    "template": "movies",
+    "layout": "portrait",
+    "props": {
+      "kicker": "MOVIE SUGGESTION",
+      "title": [
+        "ONE",
+        "NIGHT"
+      ],
+      "count": "2 MOVIES",
+      "dates": "1 NIGHT EACH",
+      "season": "plain",
+      "pw": 500,
+      "spread": 470,
+      "posters": [
+        "movies/one-night/ak-vs-ak.jpg",
+        "movies/one-night/maanagaram.jpg"
+      ],
+      "platforms": []
+    }
+  },
+  {
+    "id": "ms-1917",
+    "folder": "channel/movies-series",
+    "template": "movies",
+    "layout": "portrait",
+    "props": {
+      "kicker": "MOVIE SUGGESTION",
+      "title": [
+        "ONE",
+        "SHOT"
+      ],
+      "count": "WAR FILM",
+      "dates": "3 OSCARS",
+      "season": "plain",
+      "pw": 500,
+      "spread": 0,
+      "posters": [
+        "movies/1917/poster.jpg"
+      ],
+      "platforms": []
+    }
+  },
+  {
+    "id": "ms-1917-making",
+    "folder": "channel/movies-series",
+    "template": "movies",
+    "layout": "portrait",
+    "props": {
+      "kicker": "HOW 1917 WAS SHOT",
+      "title": [
+        "HIDDEN",
+        "CUTS"
+      ],
+      "count": "5 STEPS",
+      "dates": "NOT ONE SHOT",
+      "season": "noir",
+      "pw": 500,
+      "spread": 0,
+      "posters": [
+        "movies/1917/poster.jpg"
+      ],
+      "platforms": []
+    }
+  }
+]

@@ -1,0 +1,2212 @@
+{
+ "dir": "public/doomsday/ult",
+ "src": "media-src/doomsday",
+ "h": 1080,
+ "clips": {
+  "before--agatha-arms-out": {
+   "segs": [
+    [
+     "before/agatha/R9pXbNz6Vbw.mp4",
+     64.26,
+     1.73
+    ]
+   ],
+   "crop": "1920:804:0:138",
+   "min": 2.0,
+   "eq": "gamma=1.4"
+  },
+  "before--agatha-coven-walk": {
+   "segs": [
+    [
+     "before/agatha/R9pXbNz6Vbw.mp4",
+     71.4,
+     0.91
+    ]
+   ],
+   "crop": "1920:804:0:138",
+   "min": 1.44
+  },
+  "before--ant-man-hank-pym": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     54.1,
+     2.25
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 3.0
+  },
+  "before--ant-man-scott-face": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     56.55,
+     1.95
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 2.8
+  },
+  "before--ant-man-scott-helmet-open": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     123.2,
+     1.05
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 1.68
+  },
+  "before--ant-man-shrinks": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     72.2,
+     0.78
+    ],
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     73.42,
+     0.62
+    ],
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     75.62,
+     0.8
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 3.0
+  },
+  "before--ant-man-shrunk-run": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     85.15,
+     1.85
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 2.8
+  },
+  "before--ant-man-suit": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     60.6,
+     1.05
+    ],
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     64.98,
+     0.55
+    ],
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     71.7,
+     1.05
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 3.4
+  },
+  "before--ant-man-toy-train": {
+   "segs": [
+    [
+     "before/ant-man/pWdKf3MneyI.mp4",
+     137.75,
+     1.9
+    ]
+   ],
+   "crop": "1920:1036:0:0",
+   "min": 2.8
+  },
+  "before--black-widow-alexei-family-table": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     134.15,
+     1.15
+    ],
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     138.98,
+     0.9
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:800:0:140"
+  },
+  "before--black-widow-family-dinner": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     127.7,
+     1.3
+    ],
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     129.25,
+     1.05
+    ],
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     130.52,
+     0.95
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--black-widow-natasha-field": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     11.4,
+     1.3
+    ],
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     69.0,
+     0.6
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--black-widow-natasha-laughing": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     16.5,
+     2.7
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--black-widow-red-guardian-fight": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     73.95,
+     0.65
+    ],
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     75.75,
+     0.9
+    ]
+   ],
+   "min": 2.45,
+   "crop": "1920:800:0:140"
+  },
+  "before--black-widow-yelena-natasha-car": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     82.7,
+     2.2
+    ],
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     86.25,
+     1.2
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--black-widow-yelena-table": {
+   "segs": [
+    [
+     "before/black-widow/ybji16u608U.mp4",
+     13.9,
+     2.3
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--bnd-peter-bed": {
+   "segs": [
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     22.41,
+     1.15
+    ],
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     24.5,
+     1.0
+    ]
+   ],
+   "min": 3.39
+  },
+  "before--bnd-peter-bruised": {
+   "segs": [
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     118.09,
+     1.5
+    ]
+   ],
+   "min": 2.37
+  },
+  "before--bnd-peter-grave": {
+   "segs": [
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     127.1,
+     1.7
+    ]
+   ],
+   "min": 2.68
+  },
+  "before--bnd-spidey-alone": {
+   "segs": [
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     136.74,
+     0.85
+    ],
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     137.78,
+     2.5
+    ]
+   ]
+  },
+  "before--bnd-spidey-stretch": {
+   "segs": [
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     144.24,
+     1.5
+    ]
+   ],
+   "min": 2.37
+  },
+  "before--bnd-spidey-swing": {
+   "segs": [
+    [
+     "jean-grey/yt-62bIsvRcPv0.mp4",
+     41.43,
+     1.8
+    ]
+   ],
+   "min": 2.84
+  },
+  "before--bnw-red-hulk-roar": {
+   "segs": [
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     145.95,
+     0.85
+    ]
+   ],
+   "min": 1.34
+  },
+  "before--bnw-ross": {
+   "segs": [
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     57.2,
+     2.7
+    ]
+   ]
+  },
+  "before--bnw-sam-face": {
+   "segs": [
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     32.0,
+     2.55
+    ]
+   ],
+   "min": 3.6
+  },
+  "before--bnw-sam-shield-landing": {
+   "segs": [
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     66.63,
+     3.0
+    ]
+   ]
+  },
+  "before--bnw-sam-shield-throw": {
+   "segs": [
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     143.37,
+     2.4
+    ]
+   ]
+  },
+  "before--bnw-sam-wings-face": {
+   "segs": [
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     61.91,
+     0.7
+    ],
+    [
+     "before/bnw/1pHDWnXmK7Y.mp4",
+     62.79,
+     0.4
+    ]
+   ],
+   "min": 1.73
+  },
+  "before--doomsday-bucky-hug": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     121.95,
+     0.85
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     123.45,
+     1.2
+    ]
+   ],
+   "min": 3.2
+  },
+  "before--doomsday-doom-cape-back": {
+   "segs": [
+    [
+     "mcn/yt-X1aFkAkFASk.mp4",
+     70.3,
+     1.6
+    ]
+   ],
+   "min": 2.5
+  },
+  "before--doomsday-doom-mask-profile": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     22.44,
+     1.8
+    ]
+   ],
+   "min": 2.84
+  },
+  "before--doomsday-doom-mask-side": {
+   "segs": [
+    [
+     "mcn/yt-X1aFkAkFASk.mp4",
+     26.7,
+     1.75
+    ]
+   ],
+   "min": 2.76
+  },
+  "before--doomsday-doom-witches-walk": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     83.9,
+     1.95
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     85.97,
+     0.55
+    ]
+   ],
+   "min": 3.8
+  },
+  "before--doomsday-f4-wakanda-handshake": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     67.03,
+     2.4
+    ]
+   ],
+   "min": 3.6
+  },
+  "before--doomsday-f4-walk-ship": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     33.66,
+     1.45
+    ]
+   ],
+   "min": 2.29
+  },
+  "before--doomsday-loki": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     63.36,
+     1.0
+    ]
+   ],
+   "min": 1.55
+  },
+  "before--doomsday-magneto-chair": {
+   "segs": [
+    [
+     "magneto-profx/yt-kH1XlwHQv9o.mp4",
+     41.4,
+     2.75
+    ]
+   ],
+   "min": 3.8
+  },
+  "before--doomsday-namor": {
+   "segs": [
+    [
+     "before/doomsday/399Ez7WHK5s.mp4",
+     24.0,
+     3.4
+    ]
+   ]
+  },
+  "before--doomsday-sam": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     147.3,
+     1.7
+    ]
+   ],
+   "min": 2.68
+  },
+  "before--doomsday-sam-shield": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     85.59,
+     1.4
+    ]
+   ],
+   "min": 2.2
+  },
+  "before--doomsday-shang-chi": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     151.0,
+     1.7
+    ]
+   ],
+   "min": 2.68
+  },
+  "before--doomsday-shuri-black-panther": {
+   "segs": [
+    [
+     "mcn/yt-X1aFkAkFASk.mp4",
+     65.5,
+     1.25
+    ]
+   ],
+   "min": 1.97
+  },
+  "before--doomsday-shuri-mbaku": {
+   "segs": [
+    [
+     "before/doomsday/399Ez7WHK5s.mp4",
+     30.4,
+     2.75
+    ]
+   ],
+   "min": 3.6
+  },
+  "before--doomsday-shuri-mbaku-palace": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     43.05,
+     2.3
+    ]
+   ],
+   "min": 3.6
+  },
+  "before--doomsday-steve-baby": {
+   "segs": [
+    [
+     "before/doomsday/UiMg566PREA.mp4",
+     39.0,
+     6.0
+    ]
+   ]
+  },
+  "before--doomsday-steve-face": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     77.8,
+     2.95
+    ]
+   ],
+   "min": 4.0
+  },
+  "before--doomsday-steve-lifts-mjolnir": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     112.82,
+     5.5
+    ]
+   ]
+  },
+  "before--doomsday-steve-peggy-home": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     73.3,
+     1.95
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     75.4,
+     2.15
+    ]
+   ]
+  },
+  "before--doomsday-steve-peggy-night": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     5.5,
+     1.65
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     11.3,
+     1.5
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     12.95,
+     1.95
+    ]
+   ]
+  },
+  "before--doomsday-steve-teaser-face": {
+   "segs": [
+    [
+     "before/doomsday/UiMg566PREA.mp4",
+     48.0,
+     5.0
+    ]
+   ]
+  },
+  "before--doomsday-sue-wave": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     83.09,
+     1.3
+    ]
+   ],
+   "min": 2.05
+  },
+  "before--doomsday-thor-faces-camera": {
+   "segs": [
+    [
+     "witches/yt-AVjdUMbaEsA.mp4",
+     40.38,
+     1.2
+    ]
+   ],
+   "min": 1.85
+  },
+  "before--doomsday-thor-lightning-eyes": {
+   "segs": [
+    [
+     "mcn/yt-X1aFkAkFASk.mp4",
+     77.93,
+     2.0
+    ]
+   ],
+   "min": 3.0
+  },
+  "before--doomsday-thor-steve-talk": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     175.6,
+     1.3
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     177.05,
+     0.9
+    ],
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     178.1,
+     1.25
+    ]
+   ]
+  },
+  "before--doomsday-yelena": {
+   "segs": [
+    [
+     "trailer-top5/yt-Wb8Tq_HD4E8.mp4",
+     149.2,
+     1.1
+    ]
+   ],
+   "min": 1.7
+  },
+  "before--dpw-bar": {
+   "segs": [
+    [
+     "wolverine/yt-73_1biulkYk.mp4",
+     12.65,
+     3.8
+    ]
+   ]
+  },
+  "before--dpw-cassandra-nova": {
+   "segs": [
+    [
+     "wolverine/yt-73_1biulkYk.mp4",
+     108.58,
+     1.0
+    ]
+   ],
+   "min": 1.58
+  },
+  "before--dpw-void-base": {
+   "segs": [
+    [
+     "wolverine/yt-73_1biulkYk.mp4",
+     110.85,
+     2.45
+    ]
+   ],
+   "min": 3.5
+  },
+  "before--dpw-wolverine-yellow-suit": {
+   "segs": [
+    [
+     "wolverine/yt-73_1biulkYk.mp4",
+     35.22,
+     3.0
+    ]
+   ]
+  },
+  "before--encore-cap-leads-charge": {
+   "segs": [
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     42.02,
+     1.3
+    ],
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     43.52,
+     0.95
+    ]
+   ],
+   "min": 3.55
+  },
+  "before--encore-portals-army": {
+   "segs": [
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     38.64,
+     2.1
+    ]
+   ],
+   "min": 3.3
+  },
+  "before--encore-spider-man-portal": {
+   "segs": [
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     37.0,
+     1.45
+    ]
+   ],
+   "min": 2.29
+  },
+  "before--encore-steve-time-platform": {
+   "segs": [
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     71.8,
+     0.8
+    ],
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     72.8,
+     1.0
+    ],
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     73.96,
+     0.6
+    ]
+   ],
+   "min": 3.79
+  },
+  "before--encore-tony-snap": {
+   "segs": [
+    [
+     "cap-journey-2/L2NAh3CIdig.mkv",
+     80.12,
+     0.72
+    ]
+   ],
+   "min": 1.13
+  },
+  "before--endgame-natasha-range": {
+   "segs": [
+    [
+     "cap-journey-2/TcMBFSGVi1c.mkv",
+     99.65,
+     3.35
+    ]
+   ],
+   "crop": "1920:796:0:142"
+  },
+  "before--endgame-scott-lang-house": {
+   "segs": [
+    [
+     "cap-journey-2/TcMBFSGVi1c.mkv",
+     75.7,
+     3.5
+    ]
+   ],
+   "crop": "1920:796:0:142"
+  },
+  "before--endgame-steve-face": {
+   "segs": [
+    [
+     "cap-journey-2/TcMBFSGVi1c.mkv",
+     90.35,
+     1.15
+    ]
+   ],
+   "crop": "1920:796:0:142",
+   "min": 1.8
+  },
+  "before--endgame-thor-face": {
+   "segs": [
+    [
+     "cap-journey-2/TcMBFSGVi1c.mkv",
+     135.6,
+     2.3
+    ]
+   ],
+   "crop": "1920:796:0:142",
+   "min": 3.0
+  },
+  "before--endgame-tony-adrift": {
+   "segs": [
+    [
+     "cap-journey-2/TcMBFSGVi1c.mkv",
+     6.4,
+     1.7
+    ]
+   ],
+   "crop": "1920:796:0:142",
+   "min": 2.7
+  },
+  "before--endgame-white-suits": {
+   "segs": [
+    [
+     "cap-journey-2/TcMBFSGVi1c.mkv",
+     112.0,
+     5.6
+    ]
+   ],
+   "crop": "1920:796:0:142"
+  },
+  "before--f4-ben-kitchen": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     40.89,
+     1.9
+    ]
+   ],
+   "min": 3.0
+  },
+  "before--f4-galactus-shadow": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     75.6,
+     3.75
+    ]
+   ]
+  },
+  "before--f4-galactus-street": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     155.6,
+     4.9
+    ]
+   ]
+  },
+  "before--f4-johnny-space": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     91.15,
+     2.2
+    ]
+   ],
+   "min": 3.47
+  },
+  "before--f4-reed-podium": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     145.8,
+     1.7
+    ]
+   ],
+   "min": 2.68
+  },
+  "before--f4-ship": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     9.07,
+     1.65
+    ]
+   ],
+   "min": 2.6
+  },
+  "before--f4-silver-surfer": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     81.89,
+     1.75
+    ]
+   ],
+   "min": 2.76
+  },
+  "before--f4-sue-powers": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     141.7,
+     2.1
+    ]
+   ],
+   "min": 3.3
+  },
+  "before--f4-suiting-up": {
+   "segs": [
+    [
+     "before/f4/pAsmrKyMqaA.mp4",
+     103.74,
+     4.3
+    ]
+   ]
+  },
+  "before--fatws-john-walker-stadium": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     67.85,
+     0.9
+    ],
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     68.95,
+     1.65
+    ]
+   ],
+   "min": 3.4,
+   "crop": "1920:800:0:140"
+  },
+  "before--fatws-sam-bucky-therapy": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     4.25,
+     2.65
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:800:0:140"
+  },
+  "before--fatws-sam-cap-banner": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     44.7,
+     2.0
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--fatws-sam-flying": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     20.75,
+     1.6
+    ],
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     56.42,
+     0.65
+    ],
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     57.22,
+     0.85
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--fatws-sam-plane-suit": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     12.0,
+     2.9
+    ],
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     16.38,
+     1.05
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--fatws-sam-shield-throw": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     47.3,
+     1.15
+    ],
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     48.62,
+     0.55
+    ]
+   ],
+   "min": 2.7,
+   "crop": "1920:800:0:140"
+  },
+  "before--fatws-truck-fight": {
+   "segs": [
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     79.8,
+     0.95
+    ],
+    [
+     "before/fatws/IWBsDaFWyTE.mp4",
+     80.95,
+     1.5
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--infinity-war-tony-titan": {
+   "segs": [
+    [
+     "cap-journey-2/6ZfuNTqbHE8.mkv",
+     98.2,
+     2.7
+    ]
+   ],
+   "crop": "1920:798:0:0"
+  },
+  "before--loki-s1-loki-mobius-projector": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     60.85,
+     1.7
+    ]
+   ],
+   "min": 2.7,
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-loki-mobius-tva-city": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     68.75,
+     2.05
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-mobius": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     25.7,
+     2.1
+    ],
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     28.92,
+     0.85
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-timeline-branch": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     62.8,
+     1.1
+    ],
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     65.0,
+     0.68
+    ]
+   ],
+   "min": 2.84,
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-tva-arrest": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     3.6,
+     3.3
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-tva-atrium": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     10.0,
+     1.9
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-tva-escort": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     7.2,
+     2.55
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s1-tva-hall": {
+   "segs": [
+    [
+     "kang/yt-nW948Va-l10.mp4",
+     18.95,
+     2.45
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:800:0:140"
+  },
+  "before--loki-s2-hwr-mural": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     49.7,
+     4.25
+    ]
+   ],
+   "crop": "1920:872:0:104"
+  },
+  "before--loki-s2-loki-automat": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     67.8,
+     1.75
+    ],
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     69.8,
+     1.85
+    ]
+   ],
+   "crop": "1920:872:0:104"
+  },
+  "before--loki-s2-loki-mobius-tux": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     132.75,
+     1.2
+    ],
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     134.3,
+     0.95
+    ],
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     135.62,
+     0.85
+    ]
+   ],
+   "crop": "1920:872:0:104"
+  },
+  "before--loki-s2-loki-time-slip": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     37.9,
+     1.25
+    ],
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     41.95,
+     2.3
+    ]
+   ],
+   "crop": "1920:872:0:104"
+  },
+  "before--loki-s2-ob-workshop": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     10.4,
+     3.2
+    ]
+   ],
+   "crop": "1920:872:0:104"
+  },
+  "before--loki-s2-sylvie-door": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     47.0,
+     2.4
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:872:0:104"
+  },
+  "before--loki-s2-temporal-loom": {
+   "segs": [
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     85.1,
+     0.95
+    ],
+    [
+     "witches/yt-dug56u8NN7g.mp4",
+     120.22,
+     0.9
+    ]
+   ],
+   "min": 2.95,
+   "crop": "1920:872:0:104"
+  },
+  "before--marvels-carol-house": {
+   "segs": [
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     50.15,
+     1.15
+    ],
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     53.78,
+     0.55
+    ],
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     62.42,
+     0.6
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--marvels-carol-space-close": {
+   "segs": [
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     34.1,
+     1.1
+    ]
+   ],
+   "min": 1.76,
+   "crop": "1920:800:0:140"
+  },
+  "before--marvels-monica-rambeau": {
+   "segs": [
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     64.35,
+     0.65
+    ],
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     66.35,
+     1.9
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--marvels-monica-touches-tear": {
+   "segs": [
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     39.45,
+     1.05
+    ],
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     40.72,
+     0.6
+    ],
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     41.85,
+     0.3
+    ]
+   ],
+   "min": 3.1,
+   "crop": "1920:800:0:140"
+  },
+  "before--marvels-tear-in-space": {
+   "segs": [
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     79.75,
+     1.0
+    ]
+   ],
+   "min": 1.6,
+   "crop": "1920:800:0:140"
+  },
+  "before--marvels-trio-walk-fight": {
+   "segs": [
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     116.87,
+     0.72
+    ],
+    [
+     "before/marvels/wS_qbDztgVY.mp4",
+     118.95,
+     1.5
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--mom-kamar-taj-cloud": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     56.3,
+     2.25
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:804:0:138"
+  },
+  "before--mom-scarlet-witch-face": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     110.75,
+     0.85
+    ],
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     113.9,
+     1.4
+    ]
+   ],
+   "min": 3.4,
+   "crop": "1920:804:0:138"
+  },
+  "before--mom-scarlet-witch-meditating": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     46.72,
+     1.05
+    ]
+   ],
+   "min": 1.68,
+   "crop": "1920:804:0:138"
+  },
+  "before--mom-strange-illuminati-cuffs": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     70.1,
+     1.05
+    ],
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     78.3,
+     1.7
+    ]
+   ],
+   "crop": "1920:804:0:138"
+  },
+  "before--mom-strange-meets-sinister": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     92.78,
+     0.9
+    ],
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     93.88,
+     1.45
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:804:0:138"
+  },
+  "before--mom-strange-overgrown-city": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     66.5,
+     2.6
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:804:0:138"
+  },
+  "before--mom-wanda-strange-orchard": {
+   "segs": [
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     48.85,
+     1.0
+    ],
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     49.98,
+     0.57
+    ],
+    [
+     "incursion/yt-aWzlQ2N6qqg-hq.mp4",
+     50.7,
+     0.65
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:804:0:138"
+  },
+  "before--ms-marvel-costume-smile": {
+   "segs": [
+    [
+     "before/ms-marvel/m9EX0f6V11Y.mp4",
+     92.75,
+     1.26
+    ]
+   ],
+   "crop": "1920:804:0:138",
+   "min": 1.99
+  },
+  "before--ms-marvel-flying-purple": {
+   "segs": [
+    [
+     "before/ms-marvel/m9EX0f6V11Y.mp4",
+     61.9,
+     1.86
+    ]
+   ],
+   "crop": "1920:804:0:138",
+   "min": 2.0
+  },
+  "before--ms-marvel-kamala-room": {
+   "segs": [
+    [
+     "before/ms-marvel/m9EX0f6V11Y.mp4",
+     38.12,
+     3.34
+    ]
+   ],
+   "crop": "1920:804:0:138"
+  },
+  "before--nwh-doc-ock-arrives": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     50.95,
+     1.55
+    ],
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     117.5,
+     1.45
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--nwh-mirror-dimension": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     126.8,
+     1.35
+    ],
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     128.35,
+     0.95
+    ]
+   ],
+   "min": 3.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--nwh-peter-rain": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     6.5,
+     3.0
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--nwh-pumpkin-bomb": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     37.05,
+     2.75
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:800:0:140"
+  },
+  "before--nwh-sky-cracking": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     160.75,
+     0.8
+    ],
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     161.75,
+     0.5
+    ],
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     165.45,
+     1.95
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--nwh-spell-goes-wrong": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     31.5,
+     0.45
+    ],
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     34.65,
+     2.15
+    ]
+   ],
+   "min": 3.4,
+   "crop": "1920:800:0:140"
+  },
+  "before--nwh-strange-astral-push": {
+   "segs": [
+    [
+     "before/nwh/JfVOs4VSpmA.mp4",
+     110.65,
+     2.95
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-family-suits": {
+   "segs": [
+    [
+     "kang/yt-ZlNFpri-Y40.mp4",
+     117.15,
+     1.8
+    ]
+   ],
+   "min": 2.8,
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-kang-city-view": {
+   "segs": [
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     46.05,
+     1.7
+    ],
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     47.98,
+     1.2
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-kang-empire": {
+   "segs": [
+    [
+     "kang/yt-ZlNFpri-Y40.mp4",
+     89.1,
+     1.75
+    ],
+    [
+     "kang/yt-ZlNFpri-Y40.mp4",
+     91.1,
+     1.75
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-kang-reveal": {
+   "segs": [
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     37.15,
+     1.3
+    ],
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     39.7,
+     1.4
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-kang-vs-scott": {
+   "segs": [
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     118.48,
+     1.25
+    ],
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     119.93,
+     1.3
+    ]
+   ],
+   "min": 3.4,
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-kang-walks": {
+   "segs": [
+    [
+     "kang/yt-5WfTEZJnv_8.mp4",
+     30.9,
+     3.1
+    ]
+   ],
+   "eq": "gamma=1.4",
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-quantum-realm-landscape": {
+   "segs": [
+    [
+     "kang/yt-ZlNFpri-Y40.mp4",
+     60.1,
+     3.7
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--quantumania-quantum-realm-vista": {
+   "segs": [
+    [
+     "kang/yt-ZlNFpri-Y40.mp4",
+     54.0,
+     2.7
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--shang-chi-rings-attack": {
+   "segs": [
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     7.95,
+     1.25
+    ],
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     9.38,
+     0.55
+    ]
+   ],
+   "min": 2.8,
+   "crop": "1920:804:0:138"
+  },
+  "before--shang-chi-rings-duel": {
+   "segs": [
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     98.7,
+     1.0
+    ],
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     99.88,
+     0.35
+    ],
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     100.38,
+     0.55
+    ],
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     101.78,
+     1.25
+    ]
+   ],
+   "crop": "1920:804:0:138"
+  },
+  "before--shang-chi-shang-chi-wakes": {
+   "segs": [
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     15.3,
+     1.85
+    ]
+   ],
+   "min": 2.9,
+   "crop": "1920:804:0:138"
+  },
+  "before--shang-chi-ten-rings-arm": {
+   "segs": [
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     1.0,
+     2.0
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:804:0:138"
+  },
+  "before--shang-chi-wenwu-and-son": {
+   "segs": [
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     12.0,
+     1.15
+    ],
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     13.4,
+     1.65
+    ]
+   ],
+   "crop": "1920:804:0:138"
+  },
+  "before--shang-chi-wenwu-rings-battle": {
+   "segs": [
+    [
+     "before/shang-chi/8YjFbMbfXaQ.mp4",
+     91.0,
+     1.35
+    ]
+   ],
+   "min": 2.1,
+   "crop": "1920:804:0:138"
+  },
+  "before--thunderbolts-bob-silhouette": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     57.2,
+     0.97
+    ]
+   ],
+   "min": 1.5
+  },
+  "before--thunderbolts-bucky-desert": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     38.22,
+     2.25
+    ]
+   ],
+   "min": 3.4
+  },
+  "before--thunderbolts-group-crowd": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     101.37,
+     1.1
+    ]
+   ],
+   "min": 1.73
+  },
+  "before--thunderbolts-group-elevator": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     35.09,
+     1.45
+    ]
+   ],
+   "min": 2.29
+  },
+  "before--thunderbolts-group-lineup": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     108.21,
+     0.78
+    ]
+   ],
+   "min": 1.23
+  },
+  "before--thunderbolts-group-sees-void": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     64.46,
+     0.85
+    ],
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     65.5,
+     0.8
+    ]
+   ],
+   "min": 2.6
+  },
+  "before--thunderbolts-red-guardian": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     74.93,
+     1.1
+    ]
+   ],
+   "min": 1.73
+  },
+  "before--thunderbolts-trio-ghost": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     36.72,
+     1.3
+    ]
+   ],
+   "min": 2.0
+  },
+  "before--thunderbolts-yelena-close": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     109.17,
+     1.15
+    ]
+   ],
+   "min": 1.8
+  },
+  "before--thunderbolts-yelena-face": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     0.1,
+     3.0
+    ]
+   ]
+  },
+  "before--thunderbolts-yelena-roof": {
+   "segs": [
+    [
+     "before/thunderbolts/-sAOWhvheK8.mp4",
+     45.15,
+     2.35
+    ]
+   ],
+   "min": 3.4
+  },
+  "before--visionquest-bearded-man-vision": {
+   "segs": [
+    [
+     "witches/yt-oSVTAUKyrL8.mp4",
+     73.76,
+     3.35
+    ]
+   ],
+   "crop": "2488:1400:680:280"
+  },
+  "before--visionquest-trio": {
+   "segs": [
+    [
+     "witches/yt-oSVTAUKyrL8.mp4",
+     46.56,
+     1.5
+    ]
+   ],
+   "min": 2.37,
+   "crop": "2488:1400:680:280"
+  },
+  "before--visionquest-ultron-robot": {
+   "segs": [
+    [
+     "witches/yt-oSVTAUKyrL8.mp4",
+     53.15,
+     0.95
+    ]
+   ],
+   "min": 1.5,
+   "crop": "2488:1400:680:280"
+  },
+  "before--visionquest-vision-human": {
+   "segs": [
+    [
+     "witches/yt-oSVTAUKyrL8.mp4",
+     29.42,
+     2.35
+    ]
+   ],
+   "min": 3.5,
+   "crop": "2488:1400:680:280"
+  },
+  "before--visionquest-vision-human-2": {
+   "segs": [
+    [
+     "witches/yt-oSVTAUKyrL8.mp4",
+     54.28,
+     1.5
+    ]
+   ],
+   "min": 2.37,
+   "crop": "2488:1400:680:280"
+  },
+  "before--visionquest-white-vision": {
+   "segs": [
+    [
+     "witches/yt-oSVTAUKyrL8.mp4",
+     21.2,
+     5.2
+    ]
+   ],
+   "crop": "2488:1400:680:280"
+  },
+  "before--wakanda-forever-funeral-dance": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     12.6,
+     2.3
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-funeral-white": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     3.25,
+     1.9
+    ],
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     5.42,
+     2.45
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-namor-attacks-wakanda": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     91.4,
+     1.45
+    ]
+   ],
+   "min": 2.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-namor-ramonda-beach": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     75.1,
+     0.85
+    ],
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     76.15,
+     1.05
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-namor-rises": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     31.3,
+     2.0
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-namor-throne": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     34.0,
+     2.2
+    ]
+   ],
+   "min": 3.0,
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-talokan-sun": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     28.35,
+     2.65
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-talokan-underwater": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     103.6,
+     1.0
+    ],
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     105.95,
+     0.45
+    ]
+   ],
+   "min": 2.3,
+   "crop": "1920:800:0:140"
+  },
+  "before--wakanda-forever-tchalla-mural": {
+   "segs": [
+    [
+     "before/wakanda-forever/_Z3QKkl1WyM.mp4",
+     25.0,
+     3.05
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "before--wandavision-couch-bw": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     69.3,
+     3.5
+    ]
+   ]
+  },
+  "before--wandavision-kitchen": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     11.95,
+     1.7
+    ],
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     14.85,
+     1.0
+    ]
+   ],
+   "min": 3.3
+  },
+  "before--wandavision-town-arrival": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     3.5,
+     1.3
+    ],
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     5.05,
+     1.55
+    ]
+   ]
+  },
+  "before--wandavision-vision-dinner": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     27.35,
+     2.4
+    ]
+   ],
+   "min": 3.2
+  },
+  "before--wandavision-vision-night-face": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     54.4,
+     2.3
+    ],
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     58.35,
+     0.75
+    ]
+   ],
+   "crop": "1920:1080:0:0"
+  },
+  "before--wandavision-vision-over-town": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     46.85,
+     0.6
+    ],
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     47.6,
+     1.4
+    ]
+   ],
+   "min": 3.2,
+   "crop": "1920:1080:0:0"
+  },
+  "before--wandavision-wanda-dinner": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     25.05,
+     2.05
+    ]
+   ],
+   "min": 3.0
+  },
+  "before--wandavision-wanda-vision-70s": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     41.4,
+     1.8
+    ],
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     43.4,
+     0.95
+    ]
+   ],
+   "min": 3.4
+  },
+  "before--wandavision-wedding-dip": {
+   "segs": [
+    [
+     "before/wandavision/sj9J2ecsSpo.mp4",
+     8.7,
+     2.95
+    ]
+   ]
+  },
+  "before--winter-soldier-helicarrier-crash": {
+   "segs": [
+    [
+     "cap-journey-1/yt-tbayiPxkUMM.mp4",
+     132.65,
+     2.9
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "cap1-long--peggy": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     199.7,
+     1.8
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     208.5,
+     0.9
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     223.5,
+     1.8
+    ]
+   ],
+   "min": 6.4
+  },
+  "cap1-long--peggy-radio": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     18.7,
+     7.7
+    ]
+   ]
+  },
+  "x2-2003-long--nc-face": {
+   "segs": [
+    [
+     "x2-2003/yt-00GutDs0eYI.mp4",
+     100.0,
+     4.5
+    ]
+   ],
+   "min": 4.5,
+   "eq": "gamma=1.35"
+  },
+  "x2-2003-long--nc-hall": {
+   "segs": [
+    [
+     "x2-2003/yt-StnmzjqMKRo.mp4",
+     6.0,
+     5.5
+    ]
+   ],
+   "min": 4.5
+  },
+  "x2-2003-long--nc-oval": {
+   "segs": [
+    [
+     "x2-2003/yt-StnmzjqMKRo.mp4",
+     98.0,
+     4.0
+    ]
+   ],
+   "min": 4.5
+  }
+ }
+}

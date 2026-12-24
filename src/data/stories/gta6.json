@@ -1,0 +1,362 @@
+{
+  "id": "gta6",
+  "seriesTitle": "Tech & Games",
+  "title": "GTA 6",
+  "transitionSec": 0.25,
+  "transition": "whip",
+  "grade": {
+    "warm": 0.3,
+    "leak": 0.3,
+    "vignette": 0.6
+  },
+  "audio": {
+    "narration": "audio/narration-gta6.wav",
+    "bgm": "audio/bgm-gta6.wav",
+    "bgmVolume": 0.55,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.4
+    }
+  },
+  "shots": [
+    {
+      "scene": "worldWaits",
+      "durationSec": 4,
+      "props": {
+        "crowdAt": 1.65,
+        "clockAt": 2.59
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ലോകം കാത്തിരിക്കുന്നു",
+          "en": "The world is waiting"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഒരു വീഡിയോ ഗെയിമിനുവേണ്ടി ലോകം മുഴുവൻ ഇത്രയധികം കാത്തിരിക്കുന്നത് എന്തിനാണെന്ന് നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ?"
+    },
+    {
+      "scene": "logoSlam",
+      "durationSec": 4,
+      "props": {
+        "slamAt": 0.75
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതാണ് GTA 6!"
+    },
+    {
+      "scene": "hitShelf",
+      "durationSec": 4,
+      "props": {
+        "vcAt": 2.26,
+        "saAt": 3.17,
+        "g5At": 3.97,
+        "rockstarAt": 6.65
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "Rockstar-ന്റെ ഹിറ്റുകൾ",
+          "en": "Rockstar's hits"
+        }
+      ],
+      "overlays": [],
+      "narration": "നമ്മളിൽ പലരും കളിച്ചിട്ടുള്ള GTA Vice City, GTA San Andreas, GTA 5... അങ്ങനെ ഒരുപാട് ഹിറ്റുകൾ സമ്മാനിച്ച Rockstar Games-ന്റെ അടുത്ത വലിയ ഗെയിമാണ് GTA 6."
+    },
+    {
+      "scene": "calendarFlip",
+      "durationSec": 4,
+      "props": {
+        "mode": "year",
+        "yearAt": 2.51
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "അവസാന GTA",
+          "en": "The last GTA"
+        }
+      ],
+      "overlays": [],
+      "narration": "അവസാനമായി GTA 5 പുറത്തിറങ്ങിയത് 2013-ലാണ്."
+    },
+    {
+      "scene": "calendarFlip",
+      "durationSec": 4,
+      "props": {
+        "mode": "wait",
+        "flyAt": 0.3,
+        "endAt": 2.6
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതായത് ഏകദേശം 13 വർഷത്തെ കാത്തിരിപ്പിനുശേഷമാണ് പുതിയൊരു GTA ഗെയിം എത്തുന്നത്!"
+    },
+    {
+      "scene": "questionCard",
+      "durationSec": 4,
+      "props": {
+        "qAt": 0.99,
+        "ml": "ഏറ്റവും വലിയ പ്രത്യേകത?",
+        "en": "The biggest highlight?"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "എന്നാൽ ഈ ഗെയിമിന്റെ ഏറ്റവും വലിയ പ്രത്യേകത എന്താണെന്നറിയാമോ?"
+    },
+    {
+      "scene": "budgetStack",
+      "durationSec": 4,
+      "props": {
+        "countAt": 0.42,
+        "estAt": 4.07
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "നിർമ്മാണച്ചെലവ്",
+          "en": "Budget"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഏകദേശം 10000 കോടി രൂപയ്ക്കു മുകളിലാണ് GTA 6-ന്റെ നിർമ്മാണച്ചെലവ് എന്നാണ് കരുതുന്നത്."
+    },
+    {
+      "scene": "leonidaMap",
+      "durationSec": 4,
+      "props": {
+        "mapAt": 1.41,
+        "vcAt": 6.0
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇത്തവണ കഥ നടക്കുന്നത് Leonida എന്ന സാങ്കൽപ്പിക അമേരിക്കൻ സംസ്ഥാനത്താണ്. അതിലെ ഏറ്റവും പ്രധാനപ്പെട്ട സ്ഥലമാണ് Vice City."
+    },
+    {
+      "scene": "duoCards",
+      "durationSec": 4,
+      "props": {
+        "jasonAt": 1.77,
+        "luciaAt": 2.27
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "Jason & Lucia"
+        }
+      ],
+      "overlays": [],
+      "narration": "കഥയിലെ പ്രധാന കഥാപാത്രങ്ങൾ Jason-ഉം Lucia-യും ആണ്."
+    },
+    {
+      "scene": "duoCards",
+      "durationSec": 4,
+      "props": {
+        "crime": true,
+        "heartAt": 0.66,
+        "crimeAt": 1.12
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ബന്ധം + കുറ്റകൃത്യം",
+          "en": "Love & crime"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഇവരുടെ ബന്ധവും കുറ്റകൃത്യങ്ങളുടെ ലോകത്തെ ജീവിതവുമാണ് കഥയുടെ പ്രധാന കേന്ദ്രം."
+    },
+    {
+      "scene": "notJustGraphics",
+      "durationSec": 4,
+      "props": {
+        "wipeAt": 0.55,
+        "noAt": 3.12
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ GTA 6 GTA 5-ൽ നിന്നും വെറുമൊരു ഗ്രാഫിക്സ് അപ്ഡേറ്റ് മാത്രമല്ല വരുന്നത്."
+    },
+    {
+      "scene": "livingWorld",
+      "durationSec": 4,
+      "props": {
+        "tileTimes": [
+          0.81,
+          1.31,
+          2.8,
+          3.74,
+          4.48,
+          5.11
+        ],
+        "worldAt": 9.03
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ചെറിയ കാര്യങ്ങൾ വരെ",
+          "en": "Every little detail"
+        }
+      ],
+      "overlays": [],
+      "narration": "ആളുകളുടെ ജീവിതം, സോഷ്യൽ മീഡിയ ട്രെൻഡുകൾ, വൈറൽ വീഡിയോകൾ, വന്യജീവികൾ, വാഹനങ്ങൾ, കാലാവസ്ഥ തുടങ്ങി ചെറിയ ചെറിയ കാര്യങ്ങൾ വരെ ഉൾപ്പെടുത്തി കൂടുതൽ ജീവനുള്ള ഒരു ലോകം സൃഷ്ടിക്കാനാണ് Rockstar ശ്രമിക്കുന്നത്."
+    },
+    {
+      "scene": "intoTheScreen",
+      "durationSec": 4,
+      "props": {
+        "growAt": 2.05
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതായത് നമ്മൾ ഒരു ഗെയിം കളിക്കുകയാണെന്ന് മറന്ന്, മറ്റൊരു ലോകത്ത് ജീവിക്കുന്നതുപോലെയുള്ള അനുഭവം!"
+    },
+    {
+      "scene": "releaseDate",
+      "durationSec": 4,
+      "props": {
+        "dateAt": 0.69
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഈ വർഷം നവംബർ 19-നാണ് റിലീസ് വരുന്നത്."
+    },
+    {
+      "scene": "preload",
+      "durationSec": 4,
+      "props": {
+        "mode": "start",
+        "todayAt": 0.25,
+        "barAt": 2.01,
+        "doneAt": 5.58
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇന്ന് നവംബർ 10 മുതൽ തന്നെ ഗെയിമിന്റെ Pre-load ആരംഭിക്കുകയാണ്. അതായത് മുൻകൂട്ടി ഗെയിം വാങ്ങിയവർക്ക് ഇപ്പോൾ തന്നെ ഡൗൺലോഡ് ചെയ്ത് വെക്കാം."
+    },
+    {
+      "scene": "preload",
+      "durationSec": 4,
+      "props": {
+        "mode": "size",
+        "gbAt": 0.76
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഗെയിം സൈസ്",
+          "en": "Game size"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഏകദേശം 212 GB വരെയാണ് അതിന്റെ സൈസ് വരുന്നത്."
+    },
+    {
+      "scene": "consoles",
+      "durationSec": 4,
+      "props": {
+        "psAt": 1.07,
+        "xsxAt": 1.94,
+        "xssAt": 2.82
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ആദ്യഘട്ടത്തിൽ PlayStation 5, Xbox Series X, Series S എന്നിവയിലാണ് ഗെയിം എത്തുന്നത്."
+    },
+    {
+      "scene": "logoSlam",
+      "durationSec": 4,
+      "props": {
+        "finale": true,
+        "slamAt": 2.2,
+        "passAt": 2.9
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെ 13 വർഷത്തെ കാത്തിരിപ്പിന് ശേഷം ഒടുവിൽ GTA 6 എത്തുകയാണ്!"
+    },
+    {
+      "scene": "questionCard",
+      "durationSec": 4,
+      "props": {
+        "beat": true,
+        "qAt": 0.37,
+        "ml": "ഒരു ചോദ്യം",
+        "en": "One question"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി ഒരു ചോദ്യം..."
+    },
+    {
+      "scene": "firstThing",
+      "durationSec": 4,
+      "props": {
+        "bubbleAt": 1.5
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "GTA 6 പുറത്തിറങ്ങുമ്പോൾ നിങ്ങൾ ആദ്യം ചെയ്യാൻ പോകുന്നത് എന്തായിരിക്കും?"
+    },
+    {
+      "scene": "choiceSplit",
+      "durationSec": 4,
+      "props": {
+        "aAt": 0.25,
+        "bAt": 1.94
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "A or B?"
+        }
+      ],
+      "overlays": [],
+      "narration": "Vice City ഒന്ന് ചുറ്റിക്കാണുകയോ, അതോ നേരെ ഒരു കാറെടുത്ത് പോലീസിന്റെ പിന്നാലെ ഓടിക്കുകയോ?"
+    },
+    {
+      "scene": "gtaComment",
+      "durationSec": 4.0,
+      "props": {
+        "bubblesAt": 0.3
+      },
+      "pills": [
+        {
+          "at": 2.8,
+          "ml": "👇 കമന്റ് ബോക്സിൽ",
+          "en": "Comment box below"
+        }
+      ],
+      "overlays": [],
+      "narration": "കമന്റിൽ പറയൂ!"
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4.5,
+      "props": {},
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1560
+        },
+        {
+          "type": "caption",
+          "at": 1.3,
+          "ml": "അടുത്ത വീഡിയോയിൽ പുതിയ വിഷയം!",
+          "en": "A new topic next time",
+          "y": 190
+        }
+      ],
+      "narration": ""
+    }
+  ]
+}

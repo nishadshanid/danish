@@ -1,0 +1,43 @@
+{
+  "name": "ariyatha-malayalam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "അറിയാത്ത മലയാളം: a code-animated Malayalam fact series (Remotion)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs",
+    "render:all": "node scripts/render.mjs --all",
+    "still": "remotion still src/index.ts",
+    "thumbs": "node scripts/thumbs.mjs",
+    "make-audio": "node scripts/make-audio.mjs",
+    "script": "node scripts/export-script.mjs",
+    "check-audio": "node scripts/check-audio.mjs",
+    "typecheck": "tsc --noEmit",
+    "voice": "node scripts/voice/voice.mjs",
+    "platforms": "node scripts/render-platforms.mjs",
+    "plan": "node scripts/plan-server.mjs",
+    "plan:publish": "node scripts/publish-plan.mjs",
+    "hub": "python3 -m http.server 4720 -d site/doomsday-hub",
+    "bd": "npm --prefix site/doomsday run build && npm --prefix site/doomsday run preview",
+    "bd:deploy": "cd site/doomsday && npm run build && npx wrangler pages deploy dist --project-name doomsdaycountdown --branch main --commit-dirty=true",
+    "hub:deploy": "npx wrangler pages deploy site/doomsday-hub --project-name before-doomsday --branch main --commit-dirty=true"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.540",
+    "@remotion/fonts": "4.0.540",
+    "@remotion/three": "4.0.540",
+    "@remotion/transitions": "4.0.540",
+    "gsap": "3.15.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.540",
+    "three": "0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.187.0",
+    "typescript": "5.8.3"
+  }
+}

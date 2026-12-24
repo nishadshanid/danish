@@ -1,0 +1,555 @@
+{
+ "dir": "public/doomsday/bnd-postcredit",
+ "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+ "srcSize": [
+  3840,
+  1608
+ ],
+ "reels": {
+  "a1-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.12,
+   "segs": [
+    [
+     83.79,
+     2.13,
+     0.5,
+     0.58,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "a2-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.64,
+   "segs": [
+    [
+     98.93,
+     1.04,
+     0.52,
+     0.52,
+     1.0,
+     0.5
+    ],
+    [
+     97.72,
+     0.71,
+     0.6,
+     0.6,
+     1.0,
+     0.5
+    ],
+    [
+     95.09,
+     1.17,
+     0.55,
+     0.55,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "b1-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.46,
+   "segs": [
+    [
+     105.42,
+     2.18,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "b2-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.15,
+   "segs": [
+    [
+     32.72,
+     1.34,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     41.72,
+     0.73,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-aWzlQ2N6qqg-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "b3-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.36,
+   "segs": [
+    [
+     35.22,
+     1.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "b3-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.6,
+   "segs": [
+    [
+     108.6,
+     3.2,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "b3-2": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.58,
+   "segs": [
+    [
+     66.46,
+     3.42,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-aWzlQ2N6qqg-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "c1-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.59,
+   "segs": [
+    [
+     85.92,
+     0.75,
+     0.4,
+     0.4,
+     1.0,
+     0.5
+    ],
+    [
+     83.79,
+     2.13,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "c1-2": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.76,
+   "segs": [
+    [
+     37.22,
+     1.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "d1-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.54,
+   "segs": [
+    [
+     32.72,
+     1.34,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-aWzlQ2N6qqg-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "d1-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.0,
+   "segs": [
+    [
+     89.48,
+     2.42,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "d2-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.51,
+   "segs": [
+    [
+     34.2,
+     1.22,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-aWzlQ2N6qqg-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "d2-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.57,
+   "segs": [
+    [
+     114.05,
+     2.85,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "d2-2": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.57,
+   "segs": [
+    [
+     105.42,
+     2.18,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/incursion/yt-Rt_UqUm38BI-hq.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    138,
+    1920,
+    804
+   ]
+  },
+  "e1-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.24,
+   "segs": [
+    [
+     95.09,
+     1.17,
+     0.55,
+     0.55,
+     1.0,
+     0.5
+    ],
+    [
+     98.93,
+     1.04,
+     0.52,
+     0.52,
+     1.0,
+     0.5
+    ],
+    [
+     97.72,
+     0.71,
+     0.6,
+     0.6,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "f1-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 1.65,
+   "segs": [
+    [
+     83.79,
+     2.13,
+     0.62,
+     0.52,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "f1-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.33,
+   "segs": [
+    [
+     138.22,
+     2.17,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "f3-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 4.65,
+   "segs": [
+    [
+     85.92,
+     0.75,
+     0.4,
+     0.4,
+     1.0,
+     0.5
+    ],
+    [
+     83.79,
+     2.13,
+     0.4,
+     0.6,
+     1.0,
+     0.5
+    ],
+    [
+     98.93,
+     1.04,
+     0.52,
+     0.52,
+     1.0,
+     0.5
+    ],
+    [
+     95.09,
+     1.17,
+     0.55,
+     0.55,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "h0-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.0,
+   "segs": [
+    [
+     83.79,
+     2.13,
+     0.45,
+     0.6,
+     1.0,
+     0.5
+    ],
+    [
+     85.92,
+     0.75,
+     0.4,
+     0.4,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  }
+ }
+}

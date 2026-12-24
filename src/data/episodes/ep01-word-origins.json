@@ -1,0 +1,209 @@
+{
+  "id": "ep01-word-origins",
+  "seriesTitle": "അറിയാത്ത മലയാളം",
+  "episodeNumber": 1,
+  "episodeTitle": "വാക്കുകളുടെ അത്ഭുത ഉറവിടങ്ങൾ",
+  "hook": {
+    "text": [
+      "ദിവസവും പറയുന്ന",
+      "ഈ വാക്കുകൾ",
+      "എവിടെ നിന്ന് വന്നു?"
+    ],
+    "narration": "നമ്മൾ ദിവസവും പറയുന്ന ചില വാക്കുകൾ കടലും കരയും കടന്ന് വന്നവയാണ്. ഏതൊക്കെയെന്ന് നോക്കാം!",
+    "durationSec": 4
+  },
+  "facts": [
+    {
+      "category": "word-origin",
+      "headlineMl": [
+        "'ജില്ല'യുടെ വേര്",
+        "ഒരു വാരിയെല്ല്!"
+      ],
+      "bodyMl": [
+        "അറബിയിലെ 'ദിൽഅ്' — വാരിയെല്ല്, വശം.",
+        "പേർഷ്യൻ, മറാഠി വഴി നമ്മുടെ ജില്ലയായി."
+      ],
+      "visual": {
+        "type": "wordOrigin",
+        "malayalam": "ജില്ല",
+        "original": "ḍilʿ",
+        "originalScript": "ضلع",
+        "meaning": "district",
+        "pathway": [
+          {
+            "langMl": "അറബി",
+            "form": "ضلع"
+          },
+          {
+            "langMl": "പേർഷ്യൻ",
+            "form": "ضلع"
+          },
+          {
+            "langMl": "മറാഠി",
+            "form": "जिल्हा"
+          },
+          {
+            "langMl": "മലയാളം"
+          }
+        ],
+        "certainty": "via"
+      },
+      "narration": "ജില്ല എന്ന വാക്കിന്റെ വേര് അറബിയിലെ 'ദിൽഅ്' ആണ് — വാരിയെല്ല്, അഥവാ വശം. പേർഷ്യനിലൂടെയും മറാഠിയിലൂടെയും അത് നമ്മുടെ ജില്ലയായി.",
+      "sources": [
+        "Wiktionary: ജില്ല — https://en.wiktionary.org/wiki/ജില്ല",
+        "Gundert, A Malayalam and English Dictionary (1872), via DSAL: https://dsal.uchicago.edu/dictionaries/gundert/ (ജില്ല, p.406)",
+        "Hobson-Jobson, 'Zillah': https://dsal.uchicago.edu/dictionaries/hobsonjobson/"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "word-origin",
+      "headlineMl": [
+        "വക്കീൽ ആദ്യം",
+        "ഒരു 'പ്രതിനിധി'"
+      ],
+      "bodyMl": [
+        "അറബിയിലെ 'വകീൽ' = ഏജന്റ്, പ്രതിനിധി.",
+        "1872-ലെ ഗുണ്ടർട്ട് നിഘണ്ടുവിൽ 'ദൂതൻ' എന്ന അർത്ഥവും!"
+      ],
+      "visual": {
+        "type": "compare",
+        "leftTitleMl": "അറബിയിൽ 'وكيل'",
+        "rightTitleMl": "മലയാളത്തിൽ ഇന്ന്",
+        "pairs": [
+          {
+            "left": "പ്രതിനിധി",
+            "right": "വക്കീൽ"
+          },
+          {
+            "left": "ദൂതൻ",
+            "right": "അഭിഭാഷകൻ"
+          }
+        ],
+        "arrow": "right"
+      },
+      "narration": "വക്കീൽ, അറബിയിലെ 'വകീൽ' ആണ് — പ്രതിനിധി എന്നർത്ഥം. പേർഷ്യൻ വഴി എത്തിയ ഈ വാക്കിന് ഗുണ്ടർട്ടിന്റെ നിഘണ്ടുവിൽ 'ദൂതൻ' എന്ന അർത്ഥവുമുണ്ട്.",
+      "sources": [
+        "Wiktionary: وکیل (Persian; Malayalam among descendants) — https://en.wiktionary.org/wiki/وکیل",
+        "Gundert, A Malayalam and English Dictionary (1872), via DSAL: https://dsal.uchicago.edu/dictionaries/gundert/ (വക്കീൽ, p.899)",
+        "Steingass, Persian-English Dictionary, vakīl — https://dsal.uchicago.edu/dictionaries/steingass/"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "word-origin",
+      "headlineMl": [
+        "'ലേലം' വിളിച്ചത്",
+        "പോർച്ചുഗീസുകാർ"
+      ],
+      "bodyMl": [
+        "പോർച്ചുഗീസ് 'ലെയിലാവ്' — അതിന്റെയും വേര്",
+        "അറബിയിലെ 'ഇഅ്‌ലാം', അഥവാ അറിയിപ്പ്."
+      ],
+      "visual": {
+        "type": "wordOrigin",
+        "malayalam": "ലേലം",
+        "original": "leilão",
+        "meaning": "auction",
+        "pathway": [
+          {
+            "langMl": "അറബി",
+            "form": "إعلام"
+          },
+          {
+            "langMl": "പോർച്ചുഗീസ്",
+            "form": "leilão"
+          },
+          {
+            "langMl": "മലയാളം"
+          }
+        ],
+        "certainty": "direct",
+        "journey": {
+          "from": "lisbon",
+          "to": "kochi",
+          "route": "cape-of-good-hope"
+        }
+      },
+      "narration": "ലേലം, പോർച്ചുഗീസിലെ 'ലെയിലാവ്' എന്ന വാക്കിൽ നിന്നാണ്. ആ വാക്കോ, അറബിയിലെ 'ഇഅ്‌ലാം' — അറിയിപ്പ് — എന്നതിൽ നിന്നും.",
+      "sources": [
+        "Gundert, A Malayalam and English Dictionary (1872), via DSAL: https://dsal.uchicago.edu/dictionaries/gundert/ (ലേലം, 'Port. leilaō')",
+        "Dalgado, Portuguese Vocables in Asiatic Languages (1913; Eng. tr. 1936): https://archive.org/details/portuguesevocabl033463mbp (s.v. Leilão: 'Malayal. lelam')",
+        "Wiktionary: leilão — https://en.wiktionary.org/wiki/leilão"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "word-origin",
+      "headlineMl": [
+        "പോലീസിന്റെ 'റോന്ത്'",
+        "പോർച്ചുഗീസ് ആണ്"
+      ],
+      "bodyMl": [
+        "'റോന്ത് ചുറ്റുക' — പോർച്ചുഗീസ് 'റോൺദ',",
+        "അഥവാ രാത്രിയിലെ കാവൽ ചുറ്റൽ."
+      ],
+      "visual": {
+        "type": "illustration",
+        "icons": [
+          "lamp"
+        ],
+        "captionMl": "ronda → റോന്ത്"
+      },
+      "narration": "പോലീസ് 'റോന്ത് ചുറ്റുന്നു' എന്ന് കേട്ടിട്ടില്ലേ? ഈ റോന്ത് പോർച്ചുഗീസിലെ 'റോൺദ' ആണ് — രാത്രിയിലെ കാവൽ ചുറ്റൽ.",
+      "sources": [
+        "Gundert, A Malayalam and English Dictionary (1872), via DSAL: https://dsal.uchicago.edu/dictionaries/gundert/ (റോന്ത, p.890: 'Port. ronda', the round, night patrol)",
+        "Dalgado, Portuguese Vocables in Asiatic Languages (1913; Eng. tr. 1936): https://archive.org/details/portuguesevocabl033463mbp (s.v. Ronda: 'Malayal. ronda')"
+      ],
+      "durationSec": 9
+    },
+    {
+      "category": "word-origin",
+      "headlineMl": [
+        "'ഓഫീസ്' എങ്ങനെ",
+        "'ആപ്പീസ്' ആയി?"
+      ],
+      "bodyMl": [
+        "ഇംഗ്ലീഷിലെ 'f' ശബ്ദം നമ്മുടെ നാവിൽ 'പ' ആയി.",
+        "officer പഴയ മലയാളത്തിൽ 'ആപ്സർ'!"
+      ],
+      "visual": {
+        "type": "glyphs",
+        "equation": [
+          "office",
+          "→",
+          "ആപ്പീസ്"
+        ],
+        "captionMl": "officer → ആപ്സർ"
+      },
+      "narration": "ഇംഗ്ലീഷിലെ ഓഫീസ് നമ്മുടെ നാവിൽ 'ആപ്പീസ്' ആയി. 'ഫ' ശബ്ദം 'പ' ആയി മാറി. ഓഫീസർ പഴയ മലയാളത്തിൽ 'ആപ്സർ' ആയിരുന്നു!",
+      "sources": [
+        "Wiktionary: ആപ്പീസ് — https://en.wiktionary.org/wiki/ആപ്പീസ്",
+        "Gundert, A Malayalam and English Dictionary (1872), via DSAL: https://dsal.uchicago.edu/dictionaries/gundert/ (ആപ്പീസ്സ് '= office', ആപ്സർ 'E. Officer')"
+      ],
+      "durationSec": 9
+    }
+  ],
+  "closing": {
+    "line": [
+      "ഓരോ വാക്കിനും",
+      "ഒരു യാത്രയുണ്ട്."
+    ],
+    "nextTeaserMl": "അടുത്തത്: കേരളത്തിന്റെ ദൈനംദിന കൗതുകങ്ങൾ",
+    "narration": "ഓരോ വാക്കിനും ഒരു യാത്രയുണ്ട്. അടുത്ത എപ്പിസോഡിൽ, നമ്മുടെ ദൈനംദിന ജീവിതത്തിലെ കൗതുകങ്ങൾ!",
+    "durationSec": 5
+  },
+  "audio": {
+    "narration": "audio/narration-ep01.wav",
+    "bgm": "audio/bgm-ep01.wav",
+    "bgmVolume": 0.4,
+    "bgmDuckedVolume": 0.14,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "tick": "audio/sfx/tick.wav",
+      "volume": 0.45
+    }
+  }
+}

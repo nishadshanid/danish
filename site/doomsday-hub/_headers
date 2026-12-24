@@ -1,0 +1,6 @@
+/posters/*
+  Cache-Control: public, max-age=604800
+/og.jpg
+  Cache-Control: public, max-age=86400
+/data.json
+  Cache-Control: public, max-age=60

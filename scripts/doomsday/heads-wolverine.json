@@ -1,0 +1,61 @@
+{
+ "dir": "public/doomsday/wolverine",
+ "heads": [
+  {
+   "name": "james",
+   "src": "media-src/doomsday/wolverine/heads/james.png",
+   "cx": 400,
+   "cy": 205,
+   "size": 300
+  },
+  {
+   "name": "oldlogan",
+   "src": "media-src/doomsday/wolverine/heads/oldlogan.png",
+   "cx": 300,
+   "cy": 250,
+   "size": 330
+  },
+  {
+   "name": "laura",
+   "src": "media-src/doomsday/wolverine/heads/laura.png",
+   "cx": 560,
+   "cy": 235,
+   "size": 270
+  },
+  {
+   "name": "yellow",
+   "src": "media-src/doomsday/wolverine/heads/yellow.png",
+   "cx": 192,
+   "cy": 210,
+   "size": 230
+  },
+  {
+   "name": "deadpool",
+   "src": "media-src/doomsday/wolverine/heads/deadpool.png",
+   "cx": 690,
+   "cy": 205,
+   "size": 220
+  },
+  {
+   "name": "victor",
+   "src": "media-src/doomsday/wolverine/heads/victor.png",
+   "cx": 836,
+   "cy": 58,
+   "size": 110
+  },
+  {
+   "name": "spiderman",
+   "src": "media-src/doomsday/wolverine/heads/spiderman.png",
+   "cx": 617,
+   "cy": 352,
+   "size": 170
+  },
+  {
+   "name": "doom",
+   "src": "media-src/doomsday/wolverine/heads/doom.png",
+   "cx": 440,
+   "cy": 462,
+   "size": 175
+  }
+ ]
+}

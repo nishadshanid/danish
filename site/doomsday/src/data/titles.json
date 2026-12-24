@@ -1,0 +1,2690 @@
+{
+ "titles": [
+  {
+   "id": "iron-man",
+   "title": "Iron Man",
+   "year": 2008,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 103,
+   "quick": false,
+   "minutes": 126,
+   "note": "Where the MCU begins.",
+   "poster": "posters/iron-man.webp",
+   "tmdb": "https://www.themoviedb.org/movie/1726",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/iron-man/1660000038"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Iron Man (2008)"
+   },
+   "gross": 585800000
+  },
+  {
+   "id": "incredible-hulk",
+   "title": "The Incredible Hulk",
+   "year": 2008,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 105,
+   "quick": false,
+   "minutes": 114,
+   "note": "Ross and Banner's first clash.",
+   "poster": "posters/incredible-hulk.webp",
+   "tmdb": "https://www.themoviedb.org/movie/1724",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-incredible-hulk/1000046231"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Incredible Hulk (2008)"
+   },
+   "gross": 265000000
+  },
+  {
+   "id": "iron-man-2",
+   "title": "Iron Man 2",
+   "year": 2010,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 104,
+   "quick": false,
+   "minutes": 124,
+   "note": "",
+   "poster": "posters/iron-man-2.webp",
+   "tmdb": "https://www.themoviedb.org/movie/10138",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/iron-man-2/1660000039"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Iron Man 2 (2010)"
+   },
+   "gross": 623900000
+  },
+  {
+   "id": "thor",
+   "title": "Thor",
+   "year": 2011,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 106,
+   "quick": false,
+   "minutes": 115,
+   "note": "Loki's story starts here.",
+   "poster": "posters/thor.webp",
+   "tmdb": "https://www.themoviedb.org/movie/10195",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/thor/1660000044"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Thor (2011)"
+   },
+   "gross": 449300000
+  },
+  {
+   "id": "captain-america-first-avenger",
+   "title": "Captain America: The First Avenger",
+   "year": 2011,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 101,
+   "quick": false,
+   "minutes": 124,
+   "note": "Steve Rogers, the Tesseract and HYDRA.",
+   "poster": "posters/captain-america-first-avenger.webp",
+   "tmdb": "https://www.themoviedb.org/movie/1771",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/captain-america-the-first-avenger/1660000034"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Captain America: The First Avenger (2011)"
+   },
+   "barcode": "barcodes/captain-america-first-avenger.webp",
+   "film": true,
+   "gross": 370600000
+  },
+  {
+   "id": "avengers",
+   "title": "The Avengers",
+   "year": 2012,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 107,
+   "quick": true,
+   "minutes": 143,
+   "note": "The team assembles for the first time.",
+   "poster": "posters/avengers.webp",
+   "tmdb": "https://www.themoviedb.org/movie/24428",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/marvels-the-avengers/1660000015"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Avengers (2012)"
+   },
+   "barcode": "barcodes/avengers.webp",
+   "film": true,
+   "gross": 1520000000
+  },
+  {
+   "id": "iron-man-3",
+   "title": "Iron Man 3",
+   "year": 2013,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 109,
+   "quick": false,
+   "minutes": 130,
+   "note": "",
+   "poster": "posters/iron-man-3.webp",
+   "tmdb": "https://www.themoviedb.org/movie/68721",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/iron-man-3/1660000042"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Iron Man 3 (2013)"
+   },
+   "gross": 1215000000
+  },
+  {
+   "id": "thor-dark-world",
+   "title": "Thor: The Dark World",
+   "year": 2013,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 108,
+   "quick": false,
+   "minutes": 112,
+   "note": "",
+   "poster": "posters/thor-dark-world.webp",
+   "tmdb": "https://www.themoviedb.org/movie/76338",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/thor-the-dark-world/1260018142"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Thor: The Dark World (2013)"
+   },
+   "gross": 644800000
+  },
+  {
+   "id": "winter-soldier",
+   "title": "Captain America: The Winter Soldier",
+   "year": 2014,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 110,
+   "quick": false,
+   "minutes": 136,
+   "note": "Bucky returns, and SHIELD is not what it seems.",
+   "poster": "posters/winter-soldier.webp",
+   "tmdb": "https://www.themoviedb.org/movie/100402",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/captain-america-the-winter-soldier/1260016410"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Captain America: The Winter Soldier (2014)"
+   },
+   "gross": 714400000
+  },
+  {
+   "id": "guardians",
+   "title": "Guardians of the Galaxy",
+   "year": 2014,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 111,
+   "quick": false,
+   "minutes": 121,
+   "note": "",
+   "poster": "posters/guardians.webp",
+   "tmdb": "https://www.themoviedb.org/movie/118340",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/guardians-of-the-galaxy/1260018294"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Guardians of the Galaxy (2014)"
+   },
+   "gross": 773300000
+  },
+  {
+   "id": "age-of-ultron",
+   "title": "Avengers: Age of Ultron",
+   "year": 2015,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 113,
+   "quick": false,
+   "minutes": 141,
+   "note": "Wanda and Vision arrive.",
+   "poster": "posters/age-of-ultron.webp",
+   "tmdb": "https://www.themoviedb.org/movie/99861",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/marvels-avengers-age-of-ultron/1260018315"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Avengers: Age of Ultron (2015)"
+   },
+   "gross": 1405000000
+  },
+  {
+   "id": "ant-man",
+   "title": "Ant-Man",
+   "year": 2015,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 114,
+   "quick": false,
+   "minutes": 117,
+   "note": "The Quantum Realm.",
+   "poster": "posters/ant-man.webp",
+   "tmdb": "https://www.themoviedb.org/movie/102899",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/ant-man/1260018141"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Ant-Man (2015)"
+   },
+   "gross": 519299999
+  },
+  {
+   "id": "civil-war",
+   "title": "Captain America: Civil War",
+   "year": 2016,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 115,
+   "quick": true,
+   "minutes": 147,
+   "note": "The Avengers take sides.",
+   "poster": "posters/civil-war.webp",
+   "tmdb": "https://www.themoviedb.org/movie/271110",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/captain-america-civil-war/1260016768"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Captain America: Civil War (2016)"
+   },
+   "gross": 1155000000
+  },
+  {
+   "id": "doctor-strange",
+   "title": "Doctor Strange",
+   "year": 2016,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 119,
+   "quick": false,
+   "minutes": 115,
+   "note": "Magic and the multiverse door.",
+   "poster": "posters/doctor-strange.webp",
+   "tmdb": "https://www.themoviedb.org/movie/284052",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/doctor-strange/1260018179"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Doctor Strange (2016)"
+   },
+   "gross": 677800000
+  },
+  {
+   "id": "guardians-2",
+   "title": "Guardians of the Galaxy Vol. 2",
+   "year": 2017,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 112,
+   "quick": false,
+   "minutes": 137,
+   "note": "",
+   "poster": "posters/guardians-2.webp",
+   "tmdb": "https://www.themoviedb.org/movie/283995",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/guardians-of-the-galaxy-vol-2/1260018295"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Guardians of the Galaxy Vol. 2 (2017)"
+   },
+   "gross": 869100000
+  },
+  {
+   "id": "homecoming",
+   "title": "Spider-Man: Homecoming",
+   "year": 2017,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 118,
+   "quick": false,
+   "minutes": 133,
+   "note": "",
+   "poster": "posters/homecoming.webp",
+   "tmdb": "https://www.themoviedb.org/movie/315635",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/spider-man-homecoming/1271667616"
+     },
+     {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/title/80166369"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8ae7ac5-df1a-918c-02be-56fea135a055"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/spider-man-homecoming-1000042078"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8ae7ac5-df1a-918c-02be-56fea135a055",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man-homecoming/0-0-1z5210710",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-homecoming/umc.cmc.2sbgqu6gpbevxnjjhfd4ahuvn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1275267966",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-homecoming/umc.cmc.2sbgqu6gpbevxnjjhfd4ahuvn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1275267966",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man: Homecoming (2017)"
+   },
+   "gross": 880900000
+  },
+  {
+   "id": "ragnarok",
+   "title": "Thor: Ragnarok",
+   "year": 2017,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 120,
+   "quick": false,
+   "minutes": 131,
+   "note": "Leads straight into Infinity War.",
+   "poster": "posters/ragnarok.webp",
+   "tmdb": "https://www.themoviedb.org/movie/284053",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Thor: Ragnarok (2017)"
+   },
+   "gross": 855000000
+  },
+  {
+   "id": "black-panther",
+   "title": "Black Panther",
+   "year": 2018,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 117,
+   "quick": false,
+   "minutes": 135,
+   "note": "Wakanda's story.",
+   "poster": "posters/black-panther.webp",
+   "tmdb": "https://www.themoviedb.org/movie/284054",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/black-panther/1660010672"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Black Panther (2018)"
+   },
+   "gross": 1350000000
+  },
+  {
+   "id": "infinity-war",
+   "title": "Avengers: Infinity War",
+   "year": 2018,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 122,
+   "quick": true,
+   "minutes": 149,
+   "note": "Thanos comes for the six Infinity Stones.",
+   "poster": "posters/infinity-war.webp",
+   "tmdb": "https://www.themoviedb.org/movie/299536",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/avengers-infinity-war/1660010677"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Avengers: Infinity War (2018)"
+   },
+   "barcode": "barcodes/infinity-war.webp",
+   "film": true,
+   "gross": 2052000000
+  },
+  {
+   "id": "ant-man-wasp",
+   "title": "Ant-Man and the Wasp",
+   "year": 2018,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 121,
+   "quick": false,
+   "minutes": 119,
+   "note": "",
+   "poster": "posters/ant-man-wasp.webp",
+   "tmdb": "https://www.themoviedb.org/movie/363088",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/ant-man-and-the-wasp/1660010696"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Ant-Man and the Wasp (2018)"
+   },
+   "gross": 622700000
+  },
+  {
+   "id": "captain-marvel",
+   "title": "Captain Marvel",
+   "year": 2019,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 102,
+   "quick": false,
+   "minutes": 124,
+   "note": "",
+   "poster": "posters/captain-marvel.webp",
+   "tmdb": "https://www.themoviedb.org/movie/299537",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/captain-marvel/1260014878"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Captain Marvel (2019)"
+   },
+   "gross": 1131000000
+  },
+  {
+   "id": "endgame",
+   "title": "Avengers: Endgame",
+   "year": 2019,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 123,
+   "quick": true,
+   "minutes": 181,
+   "note": "The Avengers' one shot at putting things right.",
+   "tip": "No post-credits scene, but stay for the cast sign-off.",
+   "poster": "posters/endgame.webp",
+   "tmdb": "https://www.themoviedb.org/movie/299534",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/avengers-endgame/1260013556"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Avengers: Endgame (2019)"
+   },
+   "barcode": "barcodes/endgame.webp",
+   "film": true,
+   "gross": 2942000000
+  },
+  {
+   "id": "far-from-home",
+   "title": "Spider-Man: Far From Home",
+   "year": 2019,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 130,
+   "quick": false,
+   "minutes": 129,
+   "note": "",
+   "poster": "posters/far-from-home.webp",
+   "tmdb": "https://www.themoviedb.org/movie/429617",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/spider-man-far-from-home/1271663449"
+     },
+     {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/title/81055822"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bab5dba3-e2d0-4ce8-d520-961b4db0be7a"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/spider-man-far-from-home-1000214938"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bab5dba3-e2d0-4ce8-d520-961b4db0be7a",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man-far-from-home/0-0-1z5210758",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-far-from-home/umc.cmc.1xnsjqmhn8a93iy2vgj36w3d1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1478072903",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-far-from-home/umc.cmc.1xnsjqmhn8a93iy2vgj36w3d1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1478072903",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man: Far from Home (2019)"
+   },
+   "gross": 1133000000
+  },
+  {
+   "id": "black-widow",
+   "title": "Black Widow",
+   "year": 2021,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 116,
+   "quick": false,
+   "minutes": 134,
+   "note": "Yelena, Red Guardian: Thunderbolts setup.",
+   "tip": "Save the post-credits scene for after Hawkeye.",
+   "poster": "posters/black-widow.webp",
+   "tmdb": "https://www.themoviedb.org/movie/497698",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/black-widow/1260067485"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Black Widow (2021)"
+   },
+   "gross": 379800000
+  },
+  {
+   "id": "shang-chi",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "year": 2021,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 127,
+   "quick": false,
+   "minutes": 132,
+   "note": "The Ten Rings and the signal.",
+   "poster": "posters/shang-chi.webp",
+   "tmdb": "https://www.themoviedb.org/movie/566525",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/shang-chi-and-the-legend-of-the-ten-rings/1260072682"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Shang-Chi and the Legend of the Ten Rings (2021)"
+   },
+   "barcode": "barcodes/shang-chi.webp",
+   "film": true,
+   "gross": 432200000
+  },
+  {
+   "id": "eternals",
+   "title": "Eternals",
+   "year": 2021,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 129,
+   "quick": false,
+   "minutes": 156,
+   "note": "",
+   "poster": "posters/eternals.webp",
+   "tmdb": "https://www.themoviedb.org/movie/524434",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/eternals/1260077949"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Eternals (2021)"
+   },
+   "gross": 402100000
+  },
+  {
+   "id": "no-way-home",
+   "title": "Spider-Man: No Way Home",
+   "year": 2021,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 131,
+   "quick": true,
+   "minutes": 148,
+   "note": "A spell goes wrong and the multiverse cracks open.",
+   "tip": "Watch the five Sony Spider-Man films first if you can.",
+   "poster": "posters/no-way-home.webp",
+   "tmdb": "https://www.themoviedb.org/movie/634649",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/spider-man-no-way-home/1271661204"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/spider-man-no-way-home-1000224331"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53065791-4335-46ce-bc1b-5c5ebbb21073",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man-no-way-home/0-0-1z5129922",
+      "price": "₹79.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-no-way-home/umc.cmc.2qf7xc5hds0m5jgx4roago580?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1648448746",
+      "price": "₹99.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-no-way-home/umc.cmc.2qf7xc5hds0m5jgx4roago580?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1648448746",
+      "price": "₹299.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man: No Way Home (2021)"
+   },
+   "barcode": "barcodes/no-way-home.webp",
+   "film": true,
+   "gross": 1921000000
+  },
+  {
+   "id": "multiverse-of-madness",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "year": 2022,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 132,
+   "quick": true,
+   "minutes": 126,
+   "note": "Incursions explained.",
+   "poster": "posters/multiverse-of-madness.webp",
+   "tmdb": "https://www.themoviedb.org/movie/453395",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/doctor-strange-in-the-multiverse-of-madness/1260103761"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Doctor Strange in the Multiverse of Madness (2022)"
+   },
+   "barcode": "barcodes/multiverse-of-madness.webp",
+   "film": true,
+   "gross": 955800000
+  },
+  {
+   "id": "love-and-thunder",
+   "title": "Thor: Love and Thunder",
+   "year": 2022,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 139,
+   "quick": false,
+   "minutes": 119,
+   "note": "",
+   "poster": "posters/love-and-thunder.webp",
+   "tmdb": "https://www.themoviedb.org/movie/616037",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/thor-love-and-thunder/1260110008"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Thor: Love and Thunder (2022)"
+   },
+   "gross": 760900000
+  },
+  {
+   "id": "wakanda-forever",
+   "title": "Black Panther: Wakanda Forever",
+   "year": 2022,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 140,
+   "quick": false,
+   "minutes": 162,
+   "note": "Namor and Talokan.",
+   "poster": "posters/wakanda-forever.webp",
+   "tmdb": "https://www.themoviedb.org/movie/505642",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/black-panther-wakanda-forever/1260118821"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Black Panther: Wakanda Forever (2022)"
+   },
+   "barcode": "barcodes/wakanda-forever.webp",
+   "film": true,
+   "gross": 859200000
+  },
+  {
+   "id": "quantumania",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "year": 2023,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 141,
+   "quick": false,
+   "minutes": 125,
+   "note": "Kang and the Quantum Realm.",
+   "poster": "posters/quantumania.webp",
+   "tmdb": "https://www.themoviedb.org/movie/640146",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/ant-man-and-the-wasp-quantumania/1260140795"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Ant-Man and the Wasp: Quantumania (2023)"
+   },
+   "gross": 476100000
+  },
+  {
+   "id": "guardians-3",
+   "title": "Guardians of the Galaxy Vol. 3",
+   "year": 2023,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 142,
+   "quick": false,
+   "minutes": 150,
+   "note": "",
+   "poster": "posters/guardians-3.webp",
+   "tmdb": "https://www.themoviedb.org/movie/447365",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/guardians-of-the-galaxy-vol-3/1260143699"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Guardians of the Galaxy Vol. 3 (2023)"
+   },
+   "gross": 845600000
+  },
+  {
+   "id": "the-marvels",
+   "title": "The Marvels",
+   "year": 2023,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 144,
+   "quick": false,
+   "minutes": 105,
+   "note": "Has a mid-credits scene that matters for Doomsday.",
+   "tip": "Do not skip the mid-credits scene.",
+   "poster": "posters/the-marvels.webp",
+   "tmdb": "https://www.themoviedb.org/movie/609681",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-marvels/1260167860"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Marvels (2023)"
+   },
+   "gross": 206100000
+  },
+  {
+   "id": "deadpool-wolverine",
+   "title": "Deadpool & Wolverine",
+   "year": 2024,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 150,
+   "quick": true,
+   "minutes": 128,
+   "note": "Fox's X-Men world meets the MCU.",
+   "tip": "Easier to enjoy after Logan and the Deadpool films.",
+   "poster": "posters/deadpool-wolverine.webp",
+   "tmdb": "https://www.themoviedb.org/movie/533535",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/deadpool-and-wolverine/1271305185"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Deadpool & Wolverine (2024)"
+   },
+   "barcode": "barcodes/deadpool-wolverine.webp",
+   "film": true,
+   "gross": 1338000000
+  },
+  {
+   "id": "brave-new-world",
+   "title": "Captain America: Brave New World",
+   "year": 2025,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 148,
+   "quick": true,
+   "minutes": 119,
+   "note": "Sam Wilson as Captain America.",
+   "poster": "posters/brave-new-world.webp",
+   "tmdb": "https://www.themoviedb.org/movie/822119",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/captain-america-brave-new-world/1271337438"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Captain America: Brave New World (2025)"
+   },
+   "barcode": "barcodes/brave-new-world.webp",
+   "film": true,
+   "gross": 415000000
+  },
+  {
+   "id": "thunderbolts",
+   "title": "Thunderbolts*",
+   "year": 2025,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 149,
+   "quick": true,
+   "minutes": 127,
+   "note": "A team of misfits nobody asked for.",
+   "tip": "Stay for the post-credits scene.",
+   "poster": "posters/thunderbolts.webp",
+   "tmdb": "https://www.themoviedb.org/movie/986056",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/1271337437"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Thunderbolts* (2025)"
+   },
+   "barcode": "barcodes/thunderbolts.webp",
+   "film": true,
+   "gross": 382400000
+  },
+  {
+   "id": "fantastic-four-first-steps",
+   "title": "The Fantastic Four: First Steps",
+   "year": 2025,
+   "type": "film",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 151,
+   "quick": true,
+   "minutes": 115,
+   "note": "Marvel's First Family, Earth-828.",
+   "tip": "The post-credits scene leads straight into Doomsday.",
+   "poster": "posters/fantastic-four-first-steps.webp",
+   "tmdb": "https://www.themoviedb.org/movie/617126",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-fantastic-four-first-steps/1271406275"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Fantastic 4: First Steps (2025)"
+   },
+   "barcode": "barcodes/fantastic-four-first-steps.webp",
+   "film": true,
+   "gross": 521900000
+  },
+  {
+   "id": "wandavision",
+   "title": "WandaVision",
+   "year": 2021,
+   "type": "series",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 126,
+   "quick": false,
+   "minutes": 350,
+   "note": "Wanda's grief, and where the Scarlet Witch begins.",
+   "poster": "posters/wandavision.webp",
+   "tmdb": "https://www.themoviedb.org/tv/85271",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260051735"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "WandaVision (2021)"
+   }
+  },
+  {
+   "id": "falcon-winter-soldier",
+   "title": "The Falcon and the Winter Soldier",
+   "year": 2021,
+   "type": "series",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 128,
+   "quick": false,
+   "minutes": 300,
+   "note": "Sam, Bucky and the weight of the shield.",
+   "poster": "posters/falcon-winter-soldier.webp",
+   "tmdb": "https://www.themoviedb.org/tv/88396",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260056499"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Falcon and the Winter Soldier (2021)"
+   }
+  },
+  {
+   "id": "loki",
+   "title": "Loki (Season 1)",
+   "year": 2021,
+   "type": "series",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 124,
+   "quick": true,
+   "minutes": 300,
+   "note": "The TVA and the Sacred Timeline.",
+   "tip": "Stop after Season 1. Season 2 comes later, after Quantumania.",
+   "poster": "posters/loki.webp",
+   "tmdb": "https://www.themoviedb.org/tv/84958",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260063525"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Loki (2021)"
+   },
+   "barcode": "barcodes/loki.webp",
+   "film": true
+  },
+  {
+   "id": "loki-2",
+   "title": "Loki (Season 2)",
+   "year": 2023,
+   "type": "series",
+   "universe": "mcu",
+   "level": "essential",
+   "story": 141.5,
+   "quick": false,
+   "minutes": 300,
+   "note": "The TVA is falling apart, and Loki has to fix it.",
+   "poster": "posters/loki-2.webp",
+   "tmdb": "https://www.themoviedb.org/tv/84958",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260063525"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Loki (2021)"
+   },
+   "barcode": "barcodes/loki-2.webp",
+   "film": true
+  },
+  {
+   "id": "what-if",
+   "title": "What If...?",
+   "year": 2021,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 125,
+   "quick": false,
+   "minutes": 270,
+   "note": "",
+   "poster": "posters/what-if.webp",
+   "tmdb": "https://www.themoviedb.org/tv/91363",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260066060"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "What If...? (2021)"
+   }
+  },
+  {
+   "id": "hawkeye",
+   "title": "Hawkeye",
+   "year": 2021,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 133,
+   "quick": false,
+   "minutes": 330,
+   "note": "",
+   "tip": "Watch episodes 1-5, then No Way Home, then the finale.",
+   "poster": "posters/hawkeye.webp",
+   "tmdb": "https://www.themoviedb.org/tv/88329",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260073689"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Hawkeye (2021)"
+   }
+  },
+  {
+   "id": "moon-knight",
+   "title": "Moon Knight",
+   "year": 2022,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 134,
+   "quick": false,
+   "minutes": 300,
+   "note": "",
+   "poster": "posters/moon-knight.webp",
+   "tmdb": "https://www.themoviedb.org/tv/92749",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260089807"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Moon Knight (2022)"
+   }
+  },
+  {
+   "id": "ms-marvel",
+   "title": "Ms. Marvel",
+   "year": 2022,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 138,
+   "quick": false,
+   "minutes": 300,
+   "note": "Meet Kamala Khan.",
+   "poster": "posters/ms-marvel.webp",
+   "tmdb": "https://www.themoviedb.org/tv/92782",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260098460"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Ms. Marvel (2022)"
+   }
+  },
+  {
+   "id": "she-hulk",
+   "title": "She-Hulk: Attorney at Law",
+   "year": 2022,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 137,
+   "quick": false,
+   "minutes": 270,
+   "note": "",
+   "poster": "posters/she-hulk.webp",
+   "tmdb": "https://www.themoviedb.org/tv/92783",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260103791"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "She-Hulk: Attorney at Law (2022)"
+   }
+  },
+  {
+   "id": "secret-invasion",
+   "title": "Secret Invasion",
+   "year": 2023,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 143,
+   "quick": false,
+   "minutes": 300,
+   "note": "",
+   "poster": "posters/secret-invasion.webp",
+   "tmdb": "https://www.themoviedb.org/tv/114472",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260111199"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Secret Invasion (2023)"
+   }
+  },
+  {
+   "id": "echo",
+   "title": "Echo",
+   "year": 2024,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 135,
+   "quick": false,
+   "minutes": 230,
+   "note": "",
+   "poster": "posters/echo.webp",
+   "tmdb": "https://www.themoviedb.org/tv/122226",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260160875"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Echo (2024)"
+   }
+  },
+  {
+   "id": "x-men-97",
+   "title": "X-Men '97",
+   "year": 2024,
+   "type": "series",
+   "universe": "xmen",
+   "level": "recommended",
+   "story": 14,
+   "quick": false,
+   "minutes": 300,
+   "note": "The animated X-Men return.",
+   "poster": "posters/x-men-97.webp",
+   "tmdb": "https://www.themoviedb.org/tv/138502",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271269585"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men '97 (2024)"
+   }
+  },
+  {
+   "id": "agatha",
+   "title": "Agatha All Along",
+   "year": 2024,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 145,
+   "quick": false,
+   "minutes": 330,
+   "note": "",
+   "poster": "posters/agatha.webp",
+   "tmdb": "https://www.themoviedb.org/tv/138501",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271321225"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Agatha All Along (2024)"
+   }
+  },
+  {
+   "id": "daredevil-born-again",
+   "title": "Daredevil: Born Again (Season 1)",
+   "year": 2025,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 146,
+   "quick": false,
+   "minutes": 400,
+   "note": "",
+   "poster": "posters/daredevil-born-again.webp",
+   "tmdb": "https://www.themoviedb.org/tv/202555",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271337450"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Daredevil: Born Again (2025)"
+   }
+  },
+  {
+   "id": "ironheart",
+   "title": "Ironheart",
+   "year": 2025,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 147,
+   "quick": false,
+   "minutes": 270,
+   "note": "",
+   "poster": "posters/ironheart.webp",
+   "tmdb": "https://www.themoviedb.org/tv/114471",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271341040"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Ironheart (2025)"
+   }
+  },
+  {
+   "id": "netflix-shows",
+   "title": "Daredevil & the Netflix shows",
+   "year": 2015,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 135.5,
+   "quick": false,
+   "minutes": 4290,
+   "note": "Matt Murdock, Kingpin and Frank Castle before Born Again.",
+   "parts": [
+    "Daredevil S1",
+    "Jessica Jones S1",
+    "Daredevil S2",
+    "The Punisher S1",
+    "Daredevil S3",
+    "The Punisher S2"
+   ],
+   "poster": "posters/netflix-shows.webp",
+   "tmdb": "https://www.themoviedb.org/tv/61889",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1260098114"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Marvel's Daredevil (2015)"
+   }
+  },
+  {
+   "id": "daredevil-born-again-2",
+   "title": "Daredevil: Born Again (Season 2)",
+   "year": 2026,
+   "type": "series",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 146.5,
+   "quick": false,
+   "minutes": 400,
+   "note": "Matt vs Mayor Fisk, round two.",
+   "poster": "posters/daredevil-born-again-2.webp",
+   "tmdb": "https://www.themoviedb.org/tv/202555",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271337450"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Daredevil: Born Again (2025)"
+   }
+  },
+  {
+   "id": "wonder-man",
+   "title": "Wonder Man",
+   "year": 2026,
+   "type": "series",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 152,
+   "quick": false,
+   "minutes": 240,
+   "note": "",
+   "poster": "posters/wonder-man.webp",
+   "tmdb": "https://www.themoviedb.org/tv/198178",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271460126"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Wonder Man (2026)"
+   }
+  },
+  {
+   "id": "punisher-special",
+   "title": "The Punisher: One Last Kill",
+   "year": 2026,
+   "type": "film",
+   "universe": "mcu",
+   "level": "optional",
+   "story": 152.5,
+   "quick": false,
+   "minutes": 51,
+   "note": "A Frank Castle special.",
+   "poster": "posters/punisher-special.webp",
+   "tmdb": "https://www.themoviedb.org/movie/1439930",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-punisher-one-last-kill/1271614656"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Punisher: One Last Kill (2026)"
+   }
+  },
+  {
+   "id": "brand-new-day",
+   "title": "Spider-Man: Brand New Day",
+   "year": 2026,
+   "type": "film",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 153,
+   "quick": false,
+   "minutes": 145,
+   "note": "Peter's next chapter after No Way Home.",
+   "poster": "posters/brand-new-day.webp",
+   "tmdb": "https://www.themoviedb.org/movie/969681",
+   "videos": [],
+   "watch": {
+    "stream": [],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7bb04e11-fe7f-4528-bd0e-84d1312f15c5",
+      "price": "₹119.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man-brand-new-day/0-0-1z51092295",
+      "price": "₹99.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-brand-new-day/umc.cmc.j7nnkr546ksfwf7f9aaihqsr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6793590242",
+      "price": "₹149.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-brand-new-day/umc.cmc.j7nnkr546ksfwf7f9aaihqsr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6793590242",
+      "price": "₹599.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man: Brand New Day (2026)"
+   },
+   "gross": 2526000000
+  },
+  {
+   "id": "visionquest",
+   "title": "VisionQuest",
+   "year": 2026,
+   "type": "series",
+   "universe": "mcu",
+   "level": "recommended",
+   "story": 154,
+   "quick": false,
+   "minutes": 400,
+   "note": "Vision's return. The last stop before Doomsday.",
+   "poster": "posters/visionquest.webp",
+   "tmdb": "https://www.themoviedb.org/tv/213375",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/1271652473"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "VisionQuest (2026)"
+   }
+  },
+  {
+   "id": "x-men-first-class",
+   "title": "X-Men: First Class",
+   "year": 2011,
+   "type": "film",
+   "universe": "xmen",
+   "level": "recommended",
+   "story": 1,
+   "quick": false,
+   "minutes": 132,
+   "note": "Young Charles and Erik.",
+   "poster": "posters/x-men-first-class.webp",
+   "tmdb": "https://www.themoviedb.org/movie/49538",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-first-class/1770000666"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men: First Class (2011)"
+   },
+   "gross": 353000000
+  },
+  {
+   "id": "x-men-origins-wolverine",
+   "title": "X-Men Origins: Wolverine",
+   "year": 2009,
+   "type": "film",
+   "universe": "xmen",
+   "level": "optional",
+   "story": 2,
+   "quick": false,
+   "minutes": 107,
+   "note": "",
+   "poster": "posters/x-men-origins-wolverine.webp",
+   "tmdb": "https://www.themoviedb.org/movie/2080",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-origins-wolverine/1770000667"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men Origins: Wolverine (2009)"
+   },
+   "gross": 373000000
+  },
+  {
+   "id": "x-men",
+   "title": "X-Men",
+   "year": 2000,
+   "type": "film",
+   "universe": "xmen",
+   "level": "essential",
+   "story": 3,
+   "quick": true,
+   "minutes": 104,
+   "note": "Where the X-Men began on screen.",
+   "poster": "posters/x-men.webp",
+   "tmdb": "https://www.themoviedb.org/movie/36657",
+   "videos": [
+    {
+     "kind": "reel",
+     "platform": "youtube",
+     "label": "Short",
+     "url": ""
+    },
+    {
+     "kind": "reel",
+     "platform": "instagram",
+     "label": "Reel",
+     "url": ""
+    },
+    {
+     "kind": "long",
+     "platform": "youtube",
+     "label": "Full recap",
+     "url": ""
+    }
+   ],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men/1770000943"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men (2000)"
+   },
+   "film": true,
+   "barcode": "barcodes/x-men.webp",
+   "gross": 296300000
+  },
+  {
+   "id": "x2",
+   "title": "X2: X-Men United",
+   "year": 2003,
+   "type": "film",
+   "universe": "xmen",
+   "level": "essential",
+   "story": 4,
+   "quick": false,
+   "minutes": 133,
+   "note": "Stryker and the Weapon X past.",
+   "poster": "posters/x2.webp",
+   "tmdb": "https://www.themoviedb.org/movie/36658",
+   "videos": [
+    {
+     "kind": "reel",
+     "platform": "youtube",
+     "label": "Short",
+     "url": ""
+    },
+    {
+     "kind": "reel",
+     "platform": "instagram",
+     "label": "Reel",
+     "url": ""
+    },
+    {
+     "kind": "long",
+     "platform": "youtube",
+     "label": "Full recap",
+     "url": ""
+    }
+   ],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-united/1770000775"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X2 (2003)"
+   },
+   "barcode": "barcodes/x2.webp",
+   "film": true,
+   "gross": 407700000
+  },
+  {
+   "id": "last-stand",
+   "title": "X-Men: The Last Stand",
+   "year": 2006,
+   "type": "film",
+   "universe": "xmen",
+   "level": "optional",
+   "story": 5,
+   "quick": false,
+   "minutes": 104,
+   "note": "",
+   "poster": "posters/last-stand.webp",
+   "tmdb": "https://www.themoviedb.org/movie/36668",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-the-last-stand/1770000804"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men: The Last Stand (2006)"
+   },
+   "gross": 460000000
+  },
+  {
+   "id": "the-wolverine",
+   "title": "The Wolverine",
+   "year": 2013,
+   "type": "film",
+   "universe": "xmen",
+   "level": "optional",
+   "story": 6,
+   "quick": false,
+   "minutes": 126,
+   "note": "",
+   "poster": "posters/the-wolverine.webp",
+   "tmdb": "https://www.themoviedb.org/movie/76170",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-wolverine/1770000445"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Wolverine (2013)"
+   },
+   "gross": 414800000
+  },
+  {
+   "id": "days-of-future-past",
+   "title": "X-Men: Days of Future Past",
+   "year": 2014,
+   "type": "film",
+   "universe": "xmen",
+   "level": "recommended",
+   "story": 7,
+   "quick": false,
+   "minutes": 132,
+   "note": "Both casts, one timeline fix.",
+   "tip": "First Class right before this makes it land better.",
+   "poster": "posters/days-of-future-past.webp",
+   "tmdb": "https://www.themoviedb.org/movie/127585",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-days-of-future-past/1770000446"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men: Days of Future Past (2014)"
+   },
+   "gross": 747900000
+  },
+  {
+   "id": "apocalypse",
+   "title": "X-Men: Apocalypse",
+   "year": 2016,
+   "type": "film",
+   "universe": "xmen",
+   "level": "optional",
+   "story": 8,
+   "quick": false,
+   "minutes": 144,
+   "note": "",
+   "poster": "posters/apocalypse.webp",
+   "tmdb": "https://www.themoviedb.org/movie/246655",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-apocalypse/1770015391"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "X-Men: Apocalypse (2016)"
+   },
+   "gross": 545000000
+  },
+  {
+   "id": "dark-phoenix",
+   "title": "Dark Phoenix",
+   "year": 2019,
+   "type": "film",
+   "universe": "xmen",
+   "level": "optional",
+   "story": 9,
+   "quick": false,
+   "minutes": 114,
+   "note": "",
+   "poster": "posters/dark-phoenix.webp",
+   "tmdb": "https://www.themoviedb.org/movie/320288",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/x-men-dark-phoenix/1260017860"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Dark Phoenix (2019)"
+   },
+   "gross": 252400000
+  },
+  {
+   "id": "new-mutants",
+   "title": "The New Mutants",
+   "year": 2020,
+   "type": "film",
+   "universe": "xmen",
+   "level": "optional",
+   "story": 10,
+   "quick": false,
+   "minutes": 94,
+   "note": "",
+   "poster": "posters/new-mutants.webp",
+   "tmdb": "https://www.themoviedb.org/movie/340102",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-new-mutants/1260057812"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The New Mutants (2020)"
+   },
+   "gross": 49200000
+  },
+  {
+   "id": "deadpool",
+   "title": "Deadpool",
+   "year": 2016,
+   "type": "film",
+   "universe": "xmen",
+   "level": "recommended",
+   "story": 11,
+   "quick": false,
+   "minutes": 108,
+   "note": "Before Deadpool & Wolverine.",
+   "poster": "posters/deadpool.webp",
+   "tmdb": "https://www.themoviedb.org/movie/293660",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/deadpool/1770003257"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Deadpool (2016)"
+   },
+   "gross": 782600000
+  },
+  {
+   "id": "deadpool-2",
+   "title": "Deadpool 2",
+   "year": 2018,
+   "type": "film",
+   "universe": "xmen",
+   "level": "recommended",
+   "story": 12,
+   "quick": false,
+   "minutes": 120,
+   "note": "",
+   "poster": "posters/deadpool-2.webp",
+   "tmdb": "https://www.themoviedb.org/movie/383498",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/deadpool-2/1770020234"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Deadpool 2 (2018)"
+   },
+   "gross": 786000000
+  },
+  {
+   "id": "logan",
+   "title": "Logan",
+   "year": 2017,
+   "type": "film",
+   "universe": "xmen",
+   "level": "recommended",
+   "story": 13,
+   "quick": true,
+   "minutes": 137,
+   "note": "The darkest, most grown-up Wolverine story.",
+   "poster": "posters/logan.webp",
+   "tmdb": "https://www.themoviedb.org/movie/263115",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/logan/1770016994"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Logan (2017)"
+   },
+   "gross": 619200000
+  },
+  {
+   "id": "spider-man-2002",
+   "title": "Spider-Man",
+   "year": 2002,
+   "type": "film",
+   "universe": "spider",
+   "level": "recommended",
+   "story": 20,
+   "quick": false,
+   "minutes": 121,
+   "note": "Tobey's Peter, Green Goblin.",
+   "poster": "posters/spider-man-2002.webp",
+   "tmdb": "https://www.themoviedb.org/movie/557",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/spider-man-2002/1271668105"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16a9f6fd-c82a-d83d-6bfc-0265e317f307"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/spider-man-1000007752"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16a9f6fd-c82a-d83d-6bfc-0265e317f307",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man/0-0-1z5206574",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man/umc.cmc.5phzpxxmktrfukrvil304pg8e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1100532201",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man/umc.cmc.5phzpxxmktrfukrvil304pg8e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1100532201",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man (2002)"
+   },
+   "gross": 810900000
+  },
+  {
+   "id": "spider-man-2",
+   "title": "Spider-Man 2",
+   "year": 2004,
+   "type": "film",
+   "universe": "spider",
+   "level": "optional",
+   "story": 21,
+   "quick": false,
+   "minutes": 127,
+   "note": "Doc Ock.",
+   "poster": "posters/spider-man-2.webp",
+   "tmdb": "https://www.themoviedb.org/movie/558",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/spider-man-2-2004/1271668594"
+     },
+     {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/title/60036230"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.10a9f70b-efa3-460e-445d-287ec4ce2ecd"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/spider-man-2-1000007755"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.10a9f70b-efa3-460e-445d-287ec4ce2ecd",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man-2/0-0-1z5206589",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-2/umc.cmc.3r7os17fk4uufvf09l35lc9hp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1270074413",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-2/umc.cmc.3r7os17fk4uufvf09l35lc9hp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1270074413",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man 2 (2004)"
+   },
+   "gross": 797000000
+  },
+  {
+   "id": "spider-man-3",
+   "title": "Spider-Man 3",
+   "year": 2007,
+   "type": "film",
+   "universe": "spider",
+   "level": "optional",
+   "story": 22,
+   "quick": false,
+   "minutes": 139,
+   "note": "Sandman.",
+   "poster": "posters/spider-man-3.webp",
+   "tmdb": "https://www.themoviedb.org/movie/559",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/spider-man-3-2007/1271670452"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1aa9f6b4-bc8f-9ae9-fedf-83fb7aa58c40"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/spider-man-3-1000007753"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1aa9f6b4-bc8f-9ae9-fedf-83fb7aa58c40",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/spider-man-3/0-0-1z5206606",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-3/umc.cmc.6b5zczyf59sfnocdpbah8ve7t?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1274317735",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/spider-man-3/umc.cmc.6b5zczyf59sfnocdpbah8ve7t?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1274317735",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Spider-Man 3 (2007)"
+   },
+   "gross": 896300000
+  },
+  {
+   "id": "amazing-spider-man",
+   "title": "The Amazing Spider-Man",
+   "year": 2012,
+   "type": "film",
+   "universe": "spider",
+   "level": "optional",
+   "story": 23,
+   "quick": false,
+   "minutes": 136,
+   "note": "Andrew's Peter, Lizard.",
+   "poster": "posters/amazing-spider-man.webp",
+   "tmdb": "https://www.themoviedb.org/movie/1930",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-amazing-spider-man/1271644420"
+     },
+     {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/title/70208599"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6b8-151d-5fe1-5f3b-c897b6dd14cf"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/the-amazing-spider-man-1000052376"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6b8-151d-5fe1-5f3b-c897b6dd14cf",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/the-amazing-spider-man/0-0-1z5210148",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/the-amazing-spider-man/umc.cmc.1jielpphrkfkqh3zfll0un7iz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1092938178",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/the-amazing-spider-man/umc.cmc.1jielpphrkfkqh3zfll0un7iz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1092938178",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Amazing Spider-Man (2012)"
+   },
+   "gross": 758700000
+  },
+  {
+   "id": "amazing-spider-man-2",
+   "title": "The Amazing Spider-Man 2",
+   "year": 2014,
+   "type": "film",
+   "universe": "spider",
+   "level": "recommended",
+   "story": 24,
+   "quick": false,
+   "minutes": 141,
+   "note": "Electro, and Peter's hardest day.",
+   "poster": "posters/amazing-spider-man-2.webp",
+   "tmdb": "https://www.themoviedb.org/movie/102382",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/the-amazing-spider-man-2/1271644422"
+     },
+     {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/title/70293702"
+     },
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f774-1745-1035-3a21-2564dfd57ba3"
+     },
+     {
+      "name": "Sony LIV",
+      "url": "https://www.sonyliv.com/movies/the-amazing-spider-man-2-1000052312"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f774-1745-1035-3a21-2564dfd57ba3",
+      "price": "₹99.00"
+     },
+     {
+      "name": "ZEE5",
+      "url": "https://www.zee5.com/movies/details/the-amazing-spider-man-2/0-0-1z5210153",
+      "price": "₹49.00"
+     },
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/the-amazing-spider-man-2/umc.cmc.66rooktnzrc8dnl6k671mxn5z?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1269581443",
+      "price": "₹129.00"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/in/movie/the-amazing-spider-man-2/umc.cmc.66rooktnzrc8dnl6k671mxn5z?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1269581443",
+      "price": "₹199.00"
+     }
+    ],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "The Amazing Spider-Man 2 (2014)"
+   },
+   "gross": 717000000
+  },
+  {
+   "id": "fantastic-four-2005",
+   "title": "Fantastic Four",
+   "year": 2005,
+   "type": "film",
+   "universe": "ff",
+   "level": "optional",
+   "story": 30,
+   "quick": false,
+   "minutes": 125,
+   "note": "",
+   "poster": "posters/fantastic-four-2005.webp",
+   "tmdb": "https://www.themoviedb.org/movie/9738",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/fantastic-four-2005/1770002195"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Fantastic Four (2005)"
+   },
+   "gross": 333500000
+  },
+  {
+   "id": "silver-surfer",
+   "title": "Fantastic Four: Rise of the Silver Surfer",
+   "year": 2007,
+   "type": "film",
+   "universe": "ff",
+   "level": "optional",
+   "story": 31,
+   "quick": false,
+   "minutes": 92,
+   "note": "",
+   "poster": "posters/silver-surfer.webp",
+   "tmdb": "https://www.themoviedb.org/movie/1979",
+   "videos": [],
+   "watch": {
+    "stream": [
+     {
+      "name": "JioHotstar",
+      "url": "https://www.hotstar.com/in/movies/fantastic-four-rise-of-the-silver-surfer/1770000756"
+     }
+    ],
+    "rent": [],
+    "buy": [],
+    "free": [],
+    "checked": "2026-11-25",
+    "matched": "Fantastic Four: Rise of the Silver Surfer (2007)"
+   },
+   "gross": 301900000
+  }
+ ],
+ "release": "2026-12-17T00:00:00+05:30",
+ "links": {
+  "instagram": "",
+  "youtube": ""
+ },
+ "extras": [
+  {
+   "group": "Start here",
+   "items": [
+    {
+     "title": "Doomsday Countdown: the intro",
+     "tag": "Intro",
+     "url": "",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "group": "Character Journey",
+   "items": [
+    {
+     "title": "Wolverine",
+     "tag": "Journey",
+     "url": "",
+     "ig": "https://www.instagram.com/reel/Df4-2aeJ8mz/",
+     "long": "https://youtu.be/HVTgs0EgJLA"
+    },
+    {
+     "title": "Jean Grey",
+     "tag": "Journey",
+     "url": "https://youtube.com/shorts/GTPlpxo7Qws",
+     "ig": "https://www.instagram.com/reel/Df9bCrLoCj8/"
+    },
+    {
+     "title": "Mystique, Cyclops & Nightcrawler",
+     "tag": "Journey",
+     "url": "",
+     "ig": ""
+    },
+    {
+     "title": "Professor X & Magneto",
+     "tag": "Journey",
+     "url": "",
+     "ig": "https://www.instagram.com/reel/Df_o7kfpyhc/"
+    },
+    {
+     "title": "Steve Rogers, part 1",
+     "tag": "Journey",
+     "url": "",
+     "ig": "https://www.instagram.com/reel/DgR3g1VJDb9/"
+    },
+    {
+     "title": "Steve Rogers, part 2",
+     "tag": "Journey",
+     "url": "",
+     "ig": "https://www.instagram.com/reel/DgStNYnpH6l/"
+    }
+   ]
+  },
+  {
+   "group": "Trailer & theories",
+   "items": [
+    {
+     "title": "Final trailer: top 5 moments",
+     "tag": "Trailer",
+     "url": "",
+     "ig": ""
+    },
+    {
+     "title": "Incursions explained",
+     "tag": "Explainer",
+     "url": "",
+     "ig": ""
+    },
+    {
+     "title": "Latverian witches",
+     "tag": "Explainer",
+     "url": "",
+     "ig": ""
+    }
+   ]
+  }
+ ]
+}

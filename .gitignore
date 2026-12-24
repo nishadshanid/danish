@@ -1,0 +1,54 @@
+# What is in this repo: the workshop (code, docs, skills, memory notes, mascot art, fonts, SFX).
+# What is not: renders, installed tools, and the media of finished videos. See SETUP.md.
+
+# --- rebuildable ---
+node_modules/
+tools/
+.remotion/
+.wrangler/
+.wrangler-test/
+.shots/
+__pycache__/
+*.pyc
+*.bak
+logs/
+site/*/dist/
+site/*/dist-*/
+
+# --- outputs ---
+out/
+
+# --- media of finished videos (stays on the main machine) ---
+media-src/
+music/
+Doomsday/
+reference/
+
+# --- private ---
+Winners List/
+Doomsday Winner Ticket/
+bug/
+.env
+.env.*
+.dev.vars
+*.pem
+
+# --- public/: ignore everything, then allow what every new video needs ---
+public/*
+!public/fonts/
+!public/brand/
+!public/characters/
+!public/audio/
+public/audio/*
+!public/audio/sfx/
+!public/movies/
+public/movies/*
+!public/movies/platforms/
+
+# --- recordings/: only the two reusable voice pieces for the YouTube version ---
+recordings/*
+!recordings/dd-incursion-subscribe.m4a
+!recordings/chibi-tb-youtube.wav
+
+# run logs with viewers' usernames
+scripts/ig/*.jsonl

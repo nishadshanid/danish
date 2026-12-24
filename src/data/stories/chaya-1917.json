@@ -1,0 +1,330 @@
+{
+  "id": "chaya-1917",
+  "seriesTitle": "എന്റെ കപ്പിലെ സിനിമ ചായ",
+  "title": "1917: ഒറ്റ ഷോട്ടിലെ യുദ്ധം",
+  "transitionSec": 0.25,
+  "transition": "whip",
+  "grade": {
+    "warm": 0.6,
+    "leak": 0.3,
+    "vignette": 0.7
+  },
+  "shots": [
+    {
+      "scene": "chayaHook",
+      "durationSec": 5.4,
+      "narration": "ഇന്ന് എന്റെ കപ്പിലെ സിനിമ ചായ ഒരു War Movie ആണ്. പേര് 1917.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "എന്റെ കപ്പിലെ സിനിമ ചായ",
+          "en": "My cup of cinema tea"
+        }
+      ],
+      "props": {
+        "title": "1917",
+        "genre": "WAR MOVIE",
+        "poster": "cinema/1917/poster.jpg"
+      }
+    },
+    {
+      "scene": "clapperFacts",
+      "durationSec": 7.4,
+      "narration": "ഒന്നാം ലോകമഹായുദ്ധത്തിന്റെ പശ്ചാത്തലത്തിൽ 2019-ൽ പുറത്തിറങ്ങിയ ഈ സിനിമ സംവിധാനം ചെയ്തിരിക്കുന്നത് Sam Mendes ആണ്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "1917: സിനിമയെക്കുറിച്ച്",
+          "en": "About the film"
+        }
+      ]
+    },
+    {
+      "scene": "warLandscape",
+      "durationSec": 5.2,
+      "narration": "ആദ്യം സിനിമയുടെ കഥയിലേക്ക് വരാം. ഒന്നാം ലോകമഹായുദ്ധം നടക്കുന്ന സമയം."
+    },
+    {
+      "scene": "missionBrief",
+      "durationSec": 5.4,
+      "narration": "ബ്രിട്ടീഷ് സൈന്യത്തിലെ രണ്ട് യുവ സൈനികരായ Schofield-നും Blake-നും ഒരു നിർണായക ദൗത്യം ലഭിക്കുന്നു.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഒരു നിർണായക ദൗത്യം",
+          "en": "A crucial mission"
+        }
+      ]
+    },
+    {
+      "scene": "missionMap",
+      "durationSec": 5.6,
+      "narration": "ശത്രുക്കളുടെ പ്രദേശം കടന്ന് മറ്റൊരു സ്ഥലത്തുള്ള തങ്ങളുടെ സൈനികർക്ക് ഒരു സന്ദേശം എത്തിക്കണം.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "സന്ദേശം എത്തിക്കണം",
+          "en": "Deliver the message"
+        }
+      ]
+    },
+    {
+      "scene": "troopsCounter",
+      "durationSec": 6.2,
+      "narration": "കാരണം, അവിടെ 1600-ഓളം സൈനികർ ശത്രുക്കൾക്കെതിരെ ഒരു ആക്രമണത്തിന് തയ്യാറെടുക്കുകയാണ്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ആക്രമണത്തിന് തയ്യാർ",
+          "en": "Ready to attack"
+        }
+      ]
+    },
+    {
+      "scene": "trapReveal",
+      "durationSec": 4.9,
+      "narration": "പക്ഷേ, അത് ശത്രുക്കൾ ഒരുക്കിയിരിക്കുന്ന ഒരു കെണിയാണെന്ന് അവർക്ക് അറിയില്ല.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "പക്ഷേ…",
+          "en": "But…"
+        }
+      ]
+    },
+    {
+      "scene": "ticktock",
+      "durationSec": 6.4,
+      "narration": "ആ ആക്രമണം തടയാൻ കഴിഞ്ഞില്ലെങ്കിൽ ഒരുപാട് ജീവനുകൾ നഷ്ടപ്പെടും. അതുകൊണ്ട് സമയം വളരെ കുറവാണ്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഒരുപാട് ജീവനുകൾ അപകടത്തിൽ",
+          "en": "Many lives at stake"
+        }
+      ]
+    },
+    {
+      "scene": "runQuestion",
+      "durationSec": 4.5,
+      "narration": "ഇനി ഈ രണ്ട് സൈനികർക്ക് കൃത്യസമയത്ത് ആ സന്ദേശം എത്തിക്കാൻ കഴിയുമോ?",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "കൃത്യസമയത്ത് എത്തുമോ?",
+          "en": "Will they make it in time?"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "question",
+          "at": 1.6,
+          "x": 540,
+          "y": 620,
+          "size": 220
+        }
+      ]
+    },
+    {
+      "scene": "posterCard",
+      "durationSec": 2.8,
+      "narration": "അതാണ് 1917-ന്റെ കഥ.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "അതാണ് 1917-ന്റെ കഥ",
+          "en": "That's the story of 1917"
+        }
+      ],
+      "props": {
+        "poster": "cinema/1917/poster.jpg",
+        "title": "1917"
+      }
+    },
+    {
+      "scene": "cameraReveal",
+      "durationSec": 6.8,
+      "narration": "പക്ഷേ, ഈ സിനിമയുടെ ഏറ്റവും വലിയ പ്രത്യേകത കഥ മാത്രമല്ല. ഈ സിനിമ ചിത്രീകരിച്ചിരിക്കുന്ന രീതിയാണ്!",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "കഥ മാത്രമല്ല…",
+          "en": "It's not just the story…"
+        }
+      ]
+    },
+    {
+      "scene": "oneTakeStrip",
+      "durationSec": 4.9,
+      "narration": "സിനിമ മുഴുവൻ ഒറ്റ ഷോട്ടിൽ ചിത്രീകരിച്ചതുപോലെയാണ് നമുക്ക് അനുഭവപ്പെടുന്നത്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഒറ്റ ഷോട്ടിൽ എടുത്തതുപോലെ",
+          "en": "Feels like one single shot"
+        }
+      ]
+    },
+    {
+      "scene": "cutsVsFlow",
+      "durationSec": 7.8,
+      "narration": "അതായത്, സാധാരണ സിനിമകളിൽ കാണുന്നതുപോലെ ഇടയ്ക്കിടെ ക്യാമറ കട്ട് ചെയ്ത് മറ്റൊരു സീനിലേക്ക് പോകുന്ന രീതി ഇവിടെ വളരെ കുറവാണ്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "കട്ടുകൾ വളരെ കുറവ്",
+          "en": "Hardly any cuts"
+        }
+      ]
+    },
+    {
+      "scene": "followCam",
+      "durationSec": 4.2,
+      "narration": "ക്യാമറ കഥാപാത്രങ്ങളുടെ കൂടെ തന്നെ സഞ്ചരിക്കുന്നതുപോലെ തോന്നും.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ക്യാമറ അവരുടെ കൂടെ",
+          "en": "The camera travels with them"
+        }
+      ]
+    },
+    {
+      "scene": "hiddenSeams",
+      "durationSec": 8.8,
+      "narration": "Technically, ഇത് യഥാർത്ഥത്തിൽ ഒറ്റ ഷോട്ട് അല്ല. ഒരുപാട് നീളമുള്ള ഷോട്ടുകൾ അതീവ ശ്രദ്ധയോടെ ഒരുമിച്ച് ചേർത്താണ് ഈ One-Shot Effect സൃഷ്ടിച്ചിരിക്കുന്നത്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ശരിക്കും ഒറ്റ ഷോട്ട് ആണോ?",
+          "en": "Is it really one shot?"
+        }
+      ]
+    },
+    {
+      "scene": "trenchWalk",
+      "durationSec": 7.4,
+      "narration": "ഇതുകൊണ്ടുതന്നെ നമ്മളും ആ രണ്ട് പട്ടാളക്കാരോടൊപ്പം ആ യുദ്ധഭൂമിയിലൂടെ യാത്ര ചെയ്യുന്നതുപോലെയുള്ള ഒരു അനുഭവം ലഭിക്കും.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "യുദ്ധഭൂമിയിലൂടെ ഒരു യാത്ര",
+          "en": "A journey through the battlefield"
+        }
+      ]
+    },
+    {
+      "scene": "awardsStage",
+      "durationSec": 5.6,
+      "narration": "ഇനി Awards-ലേക്ക് വന്നാൽ, 2020-ലെ Oscars-ൽ ഈ സിനിമ മൂന്ന് പുരസ്കാരങ്ങൾ സ്വന്തമാക്കിയിട്ടുണ്ട്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "പുരസ്കാരങ്ങൾ",
+          "en": "Awards"
+        }
+      ],
+      "props": {
+        "phase": 1
+      }
+    },
+    {
+      "scene": "awardsStage",
+      "durationSec": 4.4,
+      "narration": "Best Cinematography, Best Visual Effects, Best Sound Mixing.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "3 ഓസ്കാറുകൾ",
+          "en": "3 Oscars"
+        }
+      ],
+      "props": {
+        "phase": 2
+      }
+    },
+    {
+      "scene": "spotlightPerson",
+      "durationSec": 4.4,
+      "narration": "പ്രത്യേകിച്ച് Roger Deakins-ന്റെ Cinematography എടുത്തുപറയേണ്ടതാണ്.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "എടുത്തുപറയേണ്ട ക്യാമറ",
+          "en": "Cinematography to remember"
+        }
+      ],
+      "props": {
+        "src": "cinema/1917/roger-deakins.jpg"
+      }
+    },
+    {
+      "scene": "verdictCard",
+      "durationSec": 9.4,
+      "narration": "അപ്പോൾ, War Movies ഇഷ്ടമാണെങ്കിലും അല്ലെങ്കിലും, ഒരു വ്യത്യസ്തമായ Cinematic Experience ആഗ്രഹിക്കുന്നുണ്ടെങ്കിൽ തീർച്ചയായും കണ്ടുനോക്കേണ്ട സിനിമയാണ് 1917.",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "എന്റെ വിധി",
+          "en": "My verdict"
+        }
+      ],
+      "props": {
+        "poster": "cinema/1917/poster.jpg",
+        "title": "1917"
+      }
+    },
+    {
+      "scene": "chayaOutro",
+      "durationSec": 5.2,
+      "narration": "ഇത് എന്റെ കപ്പിലെ സിനിമ ചായയാണ്. നിങ്ങൾക്കും ഒന്ന് കുടിച്ചുനോക്കാം!",
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "നിങ്ങൾക്കും കുടിച്ചുനോക്കാം!",
+          "en": "Have a sip yourself!"
+        }
+      ],
+      "props": {
+        "poster": "cinema/1917/poster.jpg",
+        "title": "1917"
+      }
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 5.4,
+      "narration": "",
+      "ctaNarration": {
+        "instagram": "നിങ്ങളുടെ favourite war movie ഏതാണ്? Comment ചെയ്യൂ! Follow ചെയ്തുവെച്ചോളൂ, അടുത്ത കപ്പിൽ വേറൊരു സിനിമ ചായ!",
+        "youtube": "നിങ്ങളുടെ favourite war movie ഏതാണ്? Comment ചെയ്യൂ! Subscribe ചെയ്തുവെച്ചോളൂ, അടുത്ത കപ്പിൽ വേറൊരു സിനിമ ചായ!"
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1560
+        },
+        {
+          "type": "caption",
+          "at": 1.3,
+          "ml": "അടുത്ത കപ്പിൽ വേറൊരു സിനിമ!",
+          "en": "Another film in the next cup",
+          "y": 190
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "bgm": "audio/bgm-chaya-1917.wav",
+    "bgmVolume": 0.5,
+    "bgmDuckedVolume": 0.16,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.4
+    }
+  }
+}

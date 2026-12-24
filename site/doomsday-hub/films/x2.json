@@ -1,0 +1,260 @@
+{
+ "id": "x2",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "A blue, teleporting mutant called Nightcrawler breaks into the White House and almost kills the President.",
+  "Colonel William Stryker uses the attack to raid Xavier's school. Students are taken, but Logan, Rogue, Bobby and John get away.",
+  "Mystique breaks Magneto out of his plastic prison, while Stryker captures Xavier and Cyclops.",
+  "At Alkali Lake, Logan learns that Stryker is the man who put the metal in his bones and wiped his memory.",
+  "Stryker builds a second Cerebro to make Xavier kill every mutant. Magneto turns it around to target every human instead, and the X-Men stop it just in time.",
+  "The dam bursts. Jean stays behind, holds back the water and lifts the jet to safety, and disappears under the lake."
+ ],
+ "matters": "Nightcrawler makes his debut here, and Alan Cumming plays him again in Avengers: Doomsday, alongside Patrick Stewart, Ian McKellen, Rebecca Romijn and James Marsden from this cast.",
+ "quiz": [
+  {
+   "q": "Who attacks the President at the start?",
+   "o": [
+    "Mystique",
+    "Nightcrawler",
+    "Pyro",
+    "Toad"
+   ],
+   "a": 1,
+   "why": "Nightcrawler, under Stryker's control."
+  },
+  {
+   "q": "What does Stryker secretly build at Alkali Lake?",
+   "o": [
+    "A plastic prison",
+    "A second Cerebro",
+    "A mutant cure",
+    "A Sentinel"
+   ],
+   "a": 1,
+   "why": "A copy of Cerebro, to kill mutants through Xavier's mind."
+  },
+  {
+   "q": "How does Mystique help Magneto escape?",
+   "o": [
+    "She steals his helmet",
+    "She puts extra iron in a guard's blood",
+    "She hacks the prison doors",
+    "She becomes Xavier"
+   ],
+   "a": 1,
+   "why": "Magneto pulls the iron out of the guard and makes his own escape."
+  },
+  {
+   "q": "Which student joins Magneto at the end?",
+   "o": [
+    "Iceman",
+    "Rogue",
+    "Pyro",
+    "Kitty Pryde"
+   ],
+   "a": 2,
+   "why": "John Allerdyce, the fire-controlling Pyro."
+  },
+  {
+   "q": "Who saves the X-Men from the flood?",
+   "o": [
+    "Storm",
+    "Jean Grey",
+    "Magneto",
+    "Xavier"
+   ],
+   "a": 1,
+   "why": "Jean holds back the water with her mind and is lost under the lake."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that mutant?",
+   "intro": "A close, blurry look. Name them before the reveal.",
+   "items": [
+    {
+     "img": "films/x2/nightcrawler.webp",
+     "a": "Nightcrawler"
+    },
+    {
+     "img": "films/x2/stryker.webp",
+     "a": "William Stryker"
+    },
+    {
+     "img": "films/x2/magneto.webp",
+     "a": "Magneto"
+    },
+    {
+     "img": "films/x2/logan.webp",
+     "a": "Logan"
+    },
+    {
+     "img": "films/x2/xavier.webp",
+     "a": "Professor X"
+    },
+    {
+     "img": "films/x2/deathstrike.webp",
+     "a": "Lady Deathstrike"
+    }
+   ],
+   "pool": [
+    "Nightcrawler",
+    "William Stryker",
+    "Magneto",
+    "Logan",
+    "Professor X",
+    "Lady Deathstrike",
+    "Pyro",
+    "Iceman",
+    "Cyclops",
+    "Mystique"
+   ],
+   "win": "You know your mutants.",
+   "lose": "Some faces are harder up close."
+  },
+  {
+   "type": "match",
+   "title": "Match the power",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Nightcrawler",
+     "Teleports in a puff of smoke"
+    ],
+    [
+     "Iceman",
+     "Freezes anything"
+    ],
+    [
+     "Pyro",
+     "Controls fire, can't make it"
+    ],
+    [
+     "Lady Deathstrike",
+     "Claws on her fingers"
+    ],
+    [
+     "Mystique",
+     "Shape-shifting"
+    ],
+    [
+     "Jean Grey",
+     "Telekinesis"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the scenes from first to last.",
+   "items": [
+    {
+     "img": "films/x2/o-whitehouse.webp",
+     "label": "White House attack"
+    },
+    {
+     "img": "films/x2/o-escape.webp",
+     "label": "Magneto breaks out"
+    },
+    {
+     "img": "films/x2/o-fight.webp",
+     "label": "Logan vs Deathstrike"
+    },
+    {
+     "img": "films/x2/o-dam.webp",
+     "label": "The dam breaks"
+    },
+    {
+     "img": "films/x2/o-jean.webp",
+     "label": "Jean holds the water"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  [
+   "public/doomsday/x2-2003/heads/nightcrawler.png",
+   "nightcrawler.webp",
+   240
+  ],
+  [
+   "public/doomsday/x2-2003/heads/stryker.png",
+   "stryker.webp",
+   240
+  ],
+  [
+   "public/doomsday/x2-2003/magneto-helm.jpg",
+   "magneto.webp",
+   240,
+   [
+    0.56,
+    0,
+    0.3375,
+    0.6
+   ]
+  ],
+  [
+   "public/doomsday/x2-2003/stryker-grab.jpg",
+   "logan.webp",
+   240,
+   [
+    0.2,
+    0.05,
+    0.39,
+    0.7
+   ]
+  ],
+  [
+   "public/doomsday/x2-2003/cerebro-x.jpg",
+   "xavier.webp",
+   240,
+   [
+    0,
+    0,
+    0.5625,
+    1
+   ]
+  ],
+  [
+   "public/doomsday/x2-2003/deathstrike.jpg",
+   "deathstrike.webp",
+   240,
+   [
+    0.29,
+    0,
+    0.3375,
+    0.6
+   ]
+  ],
+  [
+   "public/doomsday/x2-2003/nc-dagger.jpg",
+   "o-whitehouse.webp",
+   400
+  ],
+  [
+   "public/doomsday/x2-2003/prison-escape.jpg",
+   "o-escape.webp",
+   400
+  ],
+  [
+   "public/doomsday/x2-2003/ds-fight.jpg",
+   "o-fight.webp",
+   400
+  ],
+  [
+   "public/doomsday/x2-2003/dam.jpg",
+   "o-dam.webp",
+   400
+  ],
+  [
+   "public/doomsday/x2-2003/jean-lift.jpg",
+   "o-jean.webp",
+   400
+  ]
+ ]
+}

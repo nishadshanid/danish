@@ -1,0 +1,30 @@
+{
+  "_note": "seconds from the song's 2:06.0 (clip = song 126.0\u2013169.0 s). 152 BPM. NGU shout 138.4; padlock opens on 'I'm game' 140.71 (clip 14.71); English words 140.7\u2013141.8 covered by THE SQUAD title; 'Kali' starts ~142.3\u2013142.45 (Whisper windows) -> first card 16.45, then 4-beat steps on librosa beats.",
+  "org": 0,
+  "tour": 3.35,
+  "date": 6.44,
+  "date2": 7.23,
+  "team": 8.0,
+  "tease": 11.0,
+  "ngu": 12.38,
+  "unlock": 13.4,
+  "squad": [
+    16.45,
+    18.08,
+    19.61,
+    21.16,
+    22.72,
+    24.28,
+    25.81,
+    27.39,
+    28.9,
+    30.45
+  ],
+  "icon": 32.01,
+  "iconHit": 32.77,
+  "captain": 35.1,
+  "captainHit": 35.86,
+  "lineup": 39.76,
+  "end": 43.0,
+  "bridge": 14.71
+}

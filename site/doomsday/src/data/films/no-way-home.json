@@ -1,0 +1,195 @@
+{
+ "id": "no-way-home",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Mysterio's final video names Peter Parker as Spider-Man. His life falls apart, and he, MJ and Ned are rejected by MIT.",
+  "Peter asks Doctor Strange for a spell to make everyone forget, then keeps changing it mid-spell. It goes wrong.",
+  "Villains from other universes start arriving: Doc Ock, Green Goblin, Electro, Sandman and the Lizard.",
+  "Peter tries to cure them instead of sending them back to die. The Green Goblin kills Aunt May.",
+  "Ned and MJ find two more Spider-Men from other universes. Together the three cure the villains at the Statue of Liberty.",
+  "To close the breach, Strange makes everyone forget Peter Parker ever existed. Peter starts over alone."
+ ],
+ "matters": "This is the first time other universes spill into the MCU. It's a small taste of what a universe collision looks like, and Peter is now someone nobody remembers.",
+ "quiz": [
+  {
+   "q": "Whose video reveals Peter's identity?",
+   "o": [
+    "Vulture",
+    "Mysterio",
+    "J. Jonah Jameson",
+    "Electro"
+   ],
+   "a": 1,
+   "why": "Mysterio framed Peter with it before he died."
+  },
+  {
+   "q": "Whose spell goes wrong?",
+   "o": [
+    "Wong",
+    "Doctor Strange",
+    "Wanda",
+    "Ned"
+   ],
+   "a": 1,
+   "why": "Peter keeps interrupting it."
+  },
+  {
+   "q": "Who kills Aunt May?",
+   "o": [
+    "Doc Ock",
+    "Green Goblin",
+    "Electro",
+    "Sandman"
+   ],
+   "a": 1,
+   "why": "Norman Osborn's Goblin side."
+  },
+  {
+   "q": "Where is the final battle of Spider-Man: No Way Home?",
+   "o": [
+    "Times Square",
+    "The Statue of Liberty",
+    "Avengers Tower",
+    "Brooklyn Bridge"
+   ],
+   "a": 1,
+   "why": "Scaffolded for a new shield on top."
+  },
+  {
+   "q": "What does Doctor Strange's final spell do in No Way Home?",
+   "o": [
+    "Sends Peter to another universe",
+    "Makes everyone forget Peter Parker",
+    "Erases Spider-Man's powers",
+    "Closes the multiverse forever"
+   ],
+   "a": 1,
+   "why": "Even MJ and Ned."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/peter-parker.webp",
+     "a": "Peter Parker"
+    },
+    {
+     "img": "films/mcu/faces/mj.webp",
+     "a": "MJ"
+    },
+    {
+     "img": "films/mcu/faces/ned.webp",
+     "a": "Ned"
+    },
+    {
+     "img": "films/mcu/faces/doctor-strange.webp",
+     "a": "Doctor Strange"
+    },
+    {
+     "img": "films/mcu/faces/green-goblin.webp",
+     "a": "Green Goblin"
+    },
+    {
+     "img": "films/mcu/faces/doc-ock.webp",
+     "a": "Doc Ock"
+    },
+    {
+     "img": "films/mcu/faces/electro.webp",
+     "a": "Electro"
+    },
+    {
+     "img": "films/mcu/faces/wong.webp",
+     "a": "Wong"
+    }
+   ],
+   "pool": [
+    "Peter Parker",
+    "MJ",
+    "Ned",
+    "Doctor Strange",
+    "Green Goblin",
+    "Doc Ock",
+    "Electro",
+    "Wong",
+    "Sandman",
+    "The Lizard",
+    "Aunt May"
+   ]
+  },
+  {
+   "type": "said",
+   "title": "Who said it?",
+   "intro": "Read the line. Pick who says it in the film.",
+   "items": [
+    {
+     "q": "With great power, there must also come great responsibility.",
+     "a": "Aunt May"
+    },
+    {
+     "q": "I'm something of a scientist myself.",
+     "a": "Norman Osborn"
+    },
+    {
+     "q": "Hello, Peter.",
+     "a": "Doc Ock"
+    },
+    {
+     "q": "You're amazing.",
+     "a": "Tobey's Peter"
+    }
+   ],
+   "pool": [
+    "Aunt May",
+    "Norman Osborn",
+    "Doc Ock",
+    "Tobey's Peter",
+    "Andrew's Peter",
+    "Tom's Peter",
+    "Doctor Strange",
+    "Electro",
+    "Ned"
+   ],
+   "win": "Perfect. You know your lines.",
+   "lose": "Some of those lines are hard to place."
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Peter's identity is revealed"
+    },
+    {
+     "label": "Strange's spell goes wrong"
+    },
+    {
+     "label": "Villains arrive from other worlds"
+    },
+    {
+     "label": "Aunt May dies"
+    },
+    {
+     "label": "Three Spider-Men team up"
+    },
+    {
+     "label": "Everyone forgets Peter"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "A spell goes wrong and visitors from other universes spill into the MCU.",
+  "The first real taste of what happens when universes touch.",
+  "Peter pays a heavy price, and it sets up his next film."
+ ],
+ "assets": []
+}

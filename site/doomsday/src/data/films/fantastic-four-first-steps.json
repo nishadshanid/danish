@@ -1,0 +1,184 @@
+{
+ "id": "fantastic-four-first-steps",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "On Earth-828, a retro-future 1960s world, Reed, Sue, Johnny and Ben got their powers in space four years ago and became heroes.",
+  "Sue is pregnant. Then the Silver Surfer arrives and announces that Galactus will devour the Earth.",
+  "The team flies to meet Galactus. He offers to spare Earth if they give him their unborn son, Franklin. They refuse, and Franklin is born in space.",
+  "Back home, people turn on them for refusing the deal. Reed comes up with a plan to move the whole planet.",
+  "Galactus comes to New York. Sue pushes him through a portal and nearly dies, and baby Franklin brings her back.",
+  "After the credits, Doctor Doom appears with Franklin."
+ ],
+ "matters": "Doctor Doom, the villain of Avengers: Doomsday, makes his first appearance here. Pedro Pascal, Vanessa Kirby, Joseph Quinn and Ebon Moss-Bachrach are all in the Doomsday cast.",
+ "quiz": [
+  {
+   "q": "Which Earth do the Fantastic Four live on?",
+   "o": [
+    "Earth-616",
+    "Earth-828",
+    "Earth-838",
+    "Earth-199999"
+   ],
+   "a": 1,
+   "why": "A retro-future world with its own history."
+  },
+  {
+   "q": "Who warns Earth about Galactus?",
+   "o": [
+    "Doctor Doom",
+    "The Silver Surfer",
+    "The Watcher",
+    "H.E.R.B.I.E."
+   ],
+   "a": 1,
+   "why": "His herald, Shalla-Bal."
+  },
+  {
+   "q": "What does Galactus want in return for sparing Earth?",
+   "o": [
+    "Reed's mind",
+    "Franklin",
+    "The Silver Surfer",
+    "Earth's sun"
+   ],
+   "a": 1,
+   "why": "Their unborn son."
+  },
+  {
+   "q": "What's the team's robot helper called?",
+   "o": [
+    "Jarvis",
+    "H.E.R.B.I.E.",
+    "Vision",
+    "Ultron"
+   ],
+   "a": 1,
+   "why": "Built by Reed, loves the baby."
+  },
+  {
+   "q": "Who appears after the credits of First Steps?",
+   "o": [
+    "Kang",
+    "Doctor Doom",
+    "Thanos",
+    "Mole Man"
+   ],
+   "a": 1,
+   "why": "With Franklin, setting up Doomsday."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/reed-richards.webp",
+     "a": "Reed Richards"
+    },
+    {
+     "img": "films/mcu/faces/sue-storm.webp",
+     "a": "Sue Storm"
+    },
+    {
+     "img": "films/mcu/faces/johnny-storm.webp",
+     "a": "Johnny Storm"
+    },
+    {
+     "img": "films/mcu/faces/ben-grimm.webp",
+     "a": "Ben Grimm"
+    },
+    {
+     "img": "films/mcu/faces/silver-surfer.webp",
+     "a": "Silver Surfer"
+    },
+    {
+     "img": "films/mcu/faces/galactus.webp",
+     "a": "Galactus"
+    },
+    {
+     "img": "films/mcu/faces/doctor-doom.webp",
+     "a": "Doctor Doom"
+    }
+   ],
+   "pool": [
+    "Reed Richards",
+    "Sue Storm",
+    "Johnny Storm",
+    "Ben Grimm",
+    "Silver Surfer",
+    "Galactus",
+    "Doctor Doom",
+    "H.E.R.B.I.E.",
+    "Mole Man"
+   ]
+  },
+  {
+   "type": "match",
+   "title": "Match the power",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Reed Richards",
+     "Stretches"
+    ],
+    [
+     "Sue Storm",
+     "Turns invisible"
+    ],
+    [
+     "Johnny Storm",
+     "Bursts into flame"
+    ],
+    [
+     "Ben Grimm",
+     "Body of rock"
+    ],
+    [
+     "Silver Surfer",
+     "Rides a cosmic board"
+    ],
+    [
+     "Galactus",
+     "Eats planets"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "The Silver Surfer arrives"
+    },
+    {
+     "label": "The trip to Galactus"
+    },
+    {
+     "label": "Franklin is born in space"
+    },
+    {
+     "label": "Earth turns on them"
+    },
+    {
+     "label": "Galactus reaches New York"
+    },
+    {
+     "label": "Doom appears"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "Marvel's First Family, on their own Earth, Earth-828.",
+  "Reed and Sue's growing family is at the centre of the story, and of what comes next.",
+  "Stay for the mid-credits scene: it leads straight into Doomsday."
+ ],
+ "assets": []
+}

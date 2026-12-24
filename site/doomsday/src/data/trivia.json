@@ -1,0 +1,1542 @@
+[
+ {
+  "q": "In X2, who leads the attack on Xavier's school?",
+  "o": [
+   "Magneto",
+   "William Stryker",
+   "Mystique",
+   "Sabretooth"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Which mutant attacks the US President at the start of X2?",
+  "o": [
+   "Storm",
+   "Nightcrawler",
+   "Rogue",
+   "Iceman"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In X2, what does Stryker want to use to kill all mutants?",
+  "o": [
+   "A cure serum",
+   "Adamantium bullets",
+   "A copy of Cerebro",
+   "The Sentinels"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is Jean Grey's cosmic alter ego called?",
+  "o": [
+   "White Queen",
+   "Black Queen",
+   "Psylocke",
+   "Phoenix"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who played the young Jean Grey in X-Men: Apocalypse?",
+  "o": [
+   "Anna Paquin",
+   "Famke Janssen",
+   "Halle Berry",
+   "Sophie Turner"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who played Mystique in X-Men (2000)?",
+  "o": [
+   "Halle Berry",
+   "Jennifer Lawrence",
+   "Rebecca Romijn",
+   "Famke Janssen"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What controls Cyclops's eye beams?",
+  "o": [
+   "Telepathy",
+   "Ruby-quartz glasses",
+   "Gloves",
+   "A metal helmet"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What is Nightcrawler's power?",
+  "o": [
+   "Invisibility",
+   "Mind reading",
+   "Super speed",
+   "Teleportation"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is Magneto's real name?",
+  "o": [
+   "Erik Lehnsherr",
+   "Logan Howlett",
+   "Charles Xavier",
+   "Scott Summers"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What machine does Professor X use to find mutants?",
+  "o": [
+   "The Danger Room",
+   "Sentinel",
+   "Blackbird",
+   "Cerebro"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who returns as Professor X in Avengers: Doomsday?",
+  "o": [
+   "Ian McKellen",
+   "James McAvoy",
+   "Hugh Jackman",
+   "Patrick Stewart"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Which Fox X-Men actor returns as Cyclops in Doomsday?",
+  "o": [
+   "Shawn Ashmore",
+   "Tye Sheridan",
+   "Ben Foster",
+   "James Marsden"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which MCU film did Patrick Stewart's Professor X first appear?",
+  "o": [
+   "Doctor Strange in the Multiverse of Madness",
+   "Spider-Man: No Way Home",
+   "Avengers: Endgame",
+   "The Marvels"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Kelsey Grammer's Beast showed up in which MCU film's end scene?",
+  "o": [
+   "Deadpool & Wolverine",
+   "Eternals",
+   "The Marvels",
+   "Ant-Man and the Wasp: Quantumania"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In the comics, what gives mutants their powers?",
+  "o": [
+   "The X-Gene",
+   "Terrigen Mist",
+   "Super Soldier Serum",
+   "Gamma radiation"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who created the Super Soldier Serum used on Steve?",
+  "o": [
+   "Dr. Abraham Erskine",
+   "Howard Stark",
+   "Bruce Banner",
+   "Arnim Zola"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who is the Hydra leader in The First Avenger?",
+  "o": [
+   "Crossbones",
+   "Ultron",
+   "Red Skull",
+   "Baron Zemo"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which cosmic object does Red Skull use?",
+  "o": [
+   "The Aether",
+   "The Tesseract",
+   "The Orb",
+   "The Scepter"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What metal is Captain America's shield made of?",
+  "o": [
+   "Uru",
+   "Titanium",
+   "Vibranium",
+   "Adamantium"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Where does Steve crash Red Skull's plane?",
+  "o": [
+   "The Alps",
+   "The Atlantic Ocean",
+   "New York",
+   "The Arctic ice"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Which New York borough are Steve and Bucky from?",
+  "o": [
+   "Manhattan",
+   "Queens",
+   "The Bronx",
+   "Brooklyn"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who does Steve give his shield to at the end of Endgame?",
+  "o": [
+   "Peggy Carter",
+   "John Walker",
+   "Sam Wilson",
+   "Bucky Barnes"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What was Bucky called after Hydra brainwashed him?",
+  "o": [
+   "The White Wolf",
+   "The Red Guardian",
+   "The Winter Soldier",
+   "Crossbones"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which of Bucky's arms is metal?",
+  "o": [
+   "Both",
+   "Right",
+   "Neither",
+   "Left"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who gave Bucky his new vibranium arm?",
+  "o": [
+   "Zemo",
+   "Shuri",
+   "Howard Stark",
+   "Tony Stark"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who directed The Avengers (2012)?",
+  "o": [
+   "Jon Favreau",
+   "The Russo brothers",
+   "Joss Whedon",
+   "James Gunn"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "In which city is the final battle of The Avengers (2012)?",
+  "o": [
+   "Washington D.C.",
+   "London",
+   "Sokovia",
+   "New York"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is the alien army Loki brings in The Avengers (2012) called?",
+  "o": [
+   "The Chitauri",
+   "The Kree",
+   "The Skrulls",
+   "The Outriders"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Which S.H.I.E.L.D. agent does Loki stab in The Avengers (2012)?",
+  "o": [
+   "Phil Coulson",
+   "Maria Hill",
+   "Nick Fury",
+   "Clint Barton"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What does Hulk call Loki after smashing him in The Avengers (2012)?",
+  "o": [
+   "Little brother",
+   "Weak god",
+   "Puny god",
+   "Tiny king"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who is Loki's biological father?",
+  "o": [
+   "Bor",
+   "Surtur",
+   "Laufey",
+   "Odin"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "How many heroes were in the original Avengers team (2012)?",
+  "o": [
+   "4",
+   "5",
+   "7",
+   "6"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who created the Pym Particles?",
+  "o": [
+   "Darren Cross",
+   "Hank Pym",
+   "Tony Stark",
+   "Scott Lang"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What is Scott Lang's daughter's name?",
+  "o": [
+   "Kate",
+   "Janet",
+   "Hope",
+   "Cassie"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is Loki's famous title?",
+  "o": [
+   "God of Death",
+   "God of War",
+   "God of Mischief",
+   "God of Thunder"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who played Bruce Banner in The Incredible Hulk (2008)?",
+  "o": [
+   "Lou Ferrigno",
+   "Eric Bana",
+   "Mark Ruffalo",
+   "Edward Norton"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "How many Infinity Stones does Thanos collect?",
+  "o": [
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "On which planet is the Soul Stone hidden?",
+  "o": [
+   "Titan",
+   "Xandar",
+   "Nidavellir",
+   "Vormir"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who does Thanos sacrifice for the Soul Stone?",
+  "o": [
+   "Nebula",
+   "Mantis",
+   "Gamora",
+   "Natasha"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Where is the final battle of Infinity War?",
+  "o": [
+   "Wakanda",
+   "Asgard",
+   "Titan",
+   "New York"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What is Thor's hammer called?",
+  "o": [
+   "Jarnbjorn",
+   "Gungnir",
+   "Mjolnir",
+   "Stormbreaker"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which new weapon does Thor forge in Infinity War?",
+  "o": [
+   "Stormbreaker",
+   "Hofund",
+   "The Twilight Sword",
+   "Mjolnir"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who lifts Mjolnir in the final battle of Endgame?",
+  "o": [
+   "Hulk",
+   "Vision",
+   "Captain Marvel",
+   "Captain America"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who gives her life for the Soul Stone in Endgame?",
+  "o": [
+   "Natasha Romanoff",
+   "Gamora",
+   "Nebula",
+   "Wanda Maximoff"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What are Tony Stark's last words before the snap?",
+  "o": [
+   "I love you 3000",
+   "I am Iron Man",
+   "Avengers assemble",
+   "We're in the endgame now"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What was the first MCU movie?",
+  "o": [
+   "Captain America: The First Avenger",
+   "The Incredible Hulk",
+   "Iron Man (2008)",
+   "Thor"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which Infinity Stone was inside Loki's scepter?",
+  "o": [
+   "Power Stone",
+   "Space Stone",
+   "Mind Stone",
+   "Soul Stone"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which organisation arrests Loki in Loki Season 1?",
+  "o": [
+   "S.H.I.E.L.D.",
+   "Hydra",
+   "The TVA",
+   "S.W.O.R.D."
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is the name of the female Loki variant?",
+  "o": [
+   "Lady Sif",
+   "Hela",
+   "Sylvie",
+   "Ravonna"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is the TVA's cartoon clock mascot called?",
+  "o": [
+   "Mister Clock",
+   "Time Keeper",
+   "Tick Tock",
+   "Miss Minutes"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Ouroboros (O.B.) in Loki Season 2?",
+  "o": [
+   "Owen Wilson",
+   "Ke Huy Quan",
+   "Richard E. Grant",
+   "Jonathan Majors"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who played He Who Remains in Loki?",
+  "o": [
+   "Tom Hiddleston",
+   "Ke Huy Quan",
+   "Owen Wilson",
+   "Jonathan Majors"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Which TVA machine is breaking down in Loki Season 2?",
+  "o": [
+   "The Time Stone",
+   "The Quantum Tunnel",
+   "The Temporal Loom",
+   "The Reset Charge"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What new power does Loki learn in Loki Season 2?",
+  "o": [
+   "Super strength",
+   "Flight",
+   "Mind control",
+   "Time-slipping"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What shape do the timelines form around Loki at the end of Season 2?",
+  "o": [
+   "A circle",
+   "A tree",
+   "A star",
+   "A spiral"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What title does Loki take at the end of Loki Season 2?",
+  "o": [
+   "God of Stories",
+   "King of Asgard",
+   "God of Mischief",
+   "God of Time"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What does TVA stand for?",
+  "o": [
+   "Time Variance Authority",
+   "Time Value Association",
+   "Time Vault Agency",
+   "Temporal Variant Army"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Mobius in Loki?",
+  "o": [
+   "Owen Wilson",
+   "Tom Hiddleston",
+   "Ke Huy Quan",
+   "Richard E. Grant"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who is the TVA judge in Loki Season 1?",
+  "o": [
+   "Sylvie",
+   "Hunter B-15",
+   "Ravonna Renslayer",
+   "Miss Minutes"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What does the TVA use to wipe out branch timelines?",
+  "o": [
+   "Infinity Stones",
+   "The Darkhold",
+   "Reset charges",
+   "Pym Particles"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which Loki actor is confirmed for Avengers: Doomsday?",
+  "o": [
+   "Tom Hiddleston",
+   "Owen Wilson",
+   "Sophia Di Martino",
+   "Richard E. Grant"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who is Shang-Chi's father?",
+  "o": [
+   "Razor Fist",
+   "Death Dealer",
+   "Wenwu",
+   "Morris"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What weapon gives Wenwu his power?",
+  "o": [
+   "The Darkhold",
+   "The Infinity Gauntlet",
+   "A vibranium staff",
+   "The Ten Rings"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is the hidden village of Shang-Chi's mother called?",
+  "o": [
+   "Talokan",
+   "Kamar-Taj",
+   "Ta Lo",
+   "K'un-Lun"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is the dragon in Shang-Chi called?",
+  "o": [
+   "The Great Protector",
+   "Dweller-in-Darkness",
+   "Fin Fang Foom",
+   "Morris"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What job does Shang-Chi have in San Francisco?",
+  "o": [
+   "Taxi driver",
+   "Chef",
+   "Hotel valet",
+   "Martial arts teacher"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who casts the spell that breaks the multiverse in No Way Home?",
+  "o": [
+   "Wong",
+   "Loki",
+   "Doctor Strange",
+   "Wanda"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which villain is NOT in No Way Home?",
+  "o": [
+   "Vulture",
+   "Green Goblin",
+   "Doc Ock",
+   "Electro"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Which two Spider-Man actors return in No Way Home?",
+  "o": [
+   "Tobey Maguire & Jake Gyllenhaal",
+   "Andrew Garfield & Shameik Moore",
+   "Nicholas Hammond & Tobey Maguire",
+   "Tobey Maguire & Andrew Garfield"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who dies in No Way Home?",
+  "o": [
+   "Aunt May",
+   "Happy Hogan",
+   "MJ",
+   "Ned Leeds"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who is Peter Parker's best friend in the MCU?",
+  "o": [
+   "Ned Leeds",
+   "Miles Morales",
+   "Flash Thompson",
+   "Harry Osborn"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who gives Peter the Iron Spider suit?",
+  "o": [
+   "Doctor Strange",
+   "Happy Hogan",
+   "Tony Stark",
+   "Nick Fury"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Where did Carol Danvers get her powers?",
+  "o": [
+   "Gamma radiation",
+   "The Mind Stone",
+   "Tesseract (Space Stone) energy",
+   "Pym Particles"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is Ms. Marvel's real name?",
+  "o": [
+   "Riri Williams",
+   "Kate Bishop",
+   "Monica Rambeau",
+   "Kamala Khan"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Which film brings Carol, Monica and Kamala together?",
+  "o": [
+   "Avengers: Endgame",
+   "Secret Invasion",
+   "The Marvels",
+   "Captain Marvel"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is Namor's underwater kingdom called?",
+  "o": [
+   "Talokan",
+   "Wakanda",
+   "Ta Lo",
+   "Atlantis"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who becomes the new Black Panther in Wakanda Forever?",
+  "o": [
+   "Okoye",
+   "Shuri",
+   "M'Baku",
+   "Nakia"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Namor?",
+  "o": [
+   "Michael B. Jordan",
+   "Daniel Kaluuya",
+   "Winston Duke",
+   "Tenoch Huerta"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Which young genius builds a vibranium detector in Wakanda Forever?",
+  "o": [
+   "Riri Williams",
+   "Kamala Khan",
+   "Cassie Lang",
+   "Kate Bishop"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Which metal do Wakanda and Talokan both have?",
+  "o": [
+   "Uru",
+   "Gold",
+   "Adamantium",
+   "Vibranium"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays President Thaddeus Ross in Brave New World?",
+  "o": [
+   "Tim Blake Nelson",
+   "Harrison Ford",
+   "William Hurt",
+   "Samuel L. Jackson"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What does Ross turn into in Brave New World?",
+  "o": [
+   "Red Hulk",
+   "Abomination",
+   "The Leader",
+   "She-Hulk"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Which metal is found on Celestial Island in Brave New World?",
+  "o": [
+   "Uru",
+   "Gold",
+   "Vibranium",
+   "Adamantium"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What was Sam Wilson's hero name before Captain America?",
+  "o": [
+   "War Machine",
+   "Patriot",
+   "U.S. Agent",
+   "Falcon"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who becomes the new Falcon in Brave New World?",
+  "o": [
+   "John Walker",
+   "Bucky Barnes",
+   "Isaiah Bradley",
+   "Joaquin Torres"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is Deadpool's real name?",
+  "o": [
+   "Wade Wilson",
+   "Nathan Summers",
+   "Logan Howlett",
+   "Remy LeBeau"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Deadpool?",
+  "o": [
+   "Channing Tatum",
+   "Hugh Jackman",
+   "Ryan Reynolds",
+   "Chris Evans"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who is the main villain of Deadpool & Wolverine?",
+  "o": [
+   "Cassandra Nova",
+   "Sabretooth",
+   "Mr. Paradox",
+   "Ajax"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Where are Deadpool and Wolverine dumped by the TVA?",
+  "o": [
+   "The Void",
+   "Battleworld",
+   "The Quantum Realm",
+   "Limbo"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "What power keeps Deadpool alive?",
+  "o": [
+   "Telepathy",
+   "Teleportation",
+   "Super speed",
+   "A healing factor"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is Gambit's real name?",
+  "o": [
+   "Wade Wilson",
+   "Remy LeBeau",
+   "Bobby Drake",
+   "Kurt Wagner"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Gambit in Deadpool & Wolverine?",
+  "o": [
+   "Chris Evans",
+   "Ryan Reynolds",
+   "Taylor Kitsch",
+   "Channing Tatum"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What does Gambit charge with kinetic energy?",
+  "o": [
+   "Knives",
+   "Playing cards",
+   "Arrows",
+   "Coins"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What is America Chavez's power?",
+  "o": [
+   "Opening portals between universes",
+   "Shape-shifting",
+   "Mind control",
+   "Time travel"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Which dark book corrupts Wanda?",
+  "o": [
+   "The Book of Vishanti",
+   "The Book of Cagliostro",
+   "The Darkhold",
+   "The Necronomicon"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What was Stephen Strange's job before magic?",
+  "o": [
+   "Lawyer",
+   "Neurosurgeon",
+   "Pilot",
+   "Physicist"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Where does Strange learn the mystic arts?",
+  "o": [
+   "Sanctum Sanctorum",
+   "Kamar-Taj",
+   "Wakanda",
+   "Ta Lo"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who is Wanda's twin brother?",
+  "o": [
+   "Billy",
+   "Vision",
+   "Pietro",
+   "Tommy"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is the name of Wanda's sitcom series?",
+  "o": [
+   "Westview",
+   "WandaVision",
+   "Agatha All Along",
+   "Scarlet Witch"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "What town does Wanda take over in WandaVision?",
+  "o": [
+   "Westview",
+   "Riverdale",
+   "Hawkins",
+   "Sokovia"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Where is Wanda last seen in Multiverse of Madness?",
+  "o": [
+   "Kamar-Taj",
+   "Westview",
+   "Sokovia",
+   "Mount Wundagore"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who recruits the Thunderbolts* team?",
+  "o": [
+   "Nick Fury",
+   "Maria Hill",
+   "Valentina Allegra de Fontaine",
+   "Thaddeus Ross"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What does the * in Thunderbolts* turn out to mean?",
+  "o": [
+   "The Dark Avengers",
+   "The Young Avengers",
+   "The New Avengers",
+   "The Secret Avengers"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What dark side does Bob (Sentry) turn into?",
+  "o": [
+   "The Void",
+   "The Abomination",
+   "Knull",
+   "Venom"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who is Yelena Belova's adopted sister?",
+  "o": [
+   "Kate Bishop",
+   "Wanda Maximoff",
+   "Natasha Romanoff",
+   "Melina Vostokoff"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is Red Guardian's real name?",
+  "o": [
+   "Bob Reynolds",
+   "John Walker",
+   "Alexei Shostakov",
+   "Antonia Dreykov"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is U.S. Agent's real name?",
+  "o": [
+   "Lemar Hoskins",
+   "Bucky Barnes",
+   "Joaquin Torres",
+   "John Walker"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "What is Ghost's power?",
+  "o": [
+   "Teleportation",
+   "Phasing through things",
+   "Super strength",
+   "Flying"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Reed Richards in The Fantastic Four: First Steps?",
+  "o": [
+   "John Krasinski",
+   "Pedro Pascal",
+   "Ioan Gruffudd",
+   "Miles Teller"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who is the giant villain in The Fantastic Four: First Steps?",
+  "o": [
+   "Annihilus",
+   "Mole Man",
+   "Galactus",
+   "Doctor Doom"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is Doctor Doom's real name?",
+  "o": [
+   "Valeria von Doom",
+   "Victor von Doom",
+   "Kristoff Vernard",
+   "Viktor Stark"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Which country does Doctor Doom rule?",
+  "o": [
+   "Madripoor",
+   "Latveria",
+   "Sokovia",
+   "Genosha"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who plays Doctor Doom in Avengers: Doomsday?",
+  "o": [
+   "Pedro Pascal",
+   "Toby Kebbell",
+   "Robert Downey Jr.",
+   "Cillian Murphy"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Doom mixes super-science with what?",
+  "o": [
+   "Gamma radiation",
+   "Sorcery",
+   "Cosmic energy",
+   "The Speed Force"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Who is Doom's biggest rival in the comics?",
+  "o": [
+   "Doctor Strange",
+   "Namor",
+   "Tony Stark",
+   "Reed Richards"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which 2015 comic does Doom become God Emperor?",
+  "o": [
+   "House of M",
+   "Infinity",
+   "Civil War",
+   "Secret Wars"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who directs Avengers: Doomsday?",
+  "o": [
+   "Jon Watts",
+   "Sam Raimi",
+   "James Gunn",
+   "The Russo brothers"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Which Avengers film comes after Doomsday?",
+  "o": [
+   "Avengers: The Kang Dynasty",
+   "Avengers: Forever",
+   "Avengers: Secret Wars",
+   "Avengers: Infinity"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays the Thing in the Fantastic Four?",
+  "o": [
+   "Ebon Moss-Bachrach",
+   "Lewis Pullman",
+   "Joseph Quinn",
+   "Pedro Pascal"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Why does Doom wear his mask in the comics?",
+  "o": [
+   "To control robots",
+   "To hide his identity",
+   "To hide his scarred face",
+   "To breathe in space"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What is the patchwork planet in Secret Wars (2015) called?",
+  "o": [
+   "Titan",
+   "Sakaar",
+   "Battleworld",
+   "Counter-Earth"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who gathers the heroes in the original Secret Wars (1984)?",
+  "o": [
+   "The Beyonder",
+   "Galactus",
+   "Kang",
+   "The Watcher"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "In the comics, what happens when two universes collide?",
+  "o": [
+   "A blip",
+   "A nexus event",
+   "An incursion",
+   "A convergence"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Whose power does Doom steal in Secret Wars (2015)?",
+  "o": [
+   "Thanos's",
+   "The Beyonders'",
+   "The Celestials'",
+   "Galactus's"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "In classic comics, what made Doom's face worse?",
+  "o": [
+   "A fight with Reed",
+   "A Hulk punch",
+   "Putting on his mask while it was red-hot",
+   "A curse from his mother"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which phase of the MCU does Avengers: Doomsday belong to?",
+  "o": [
+   "Phase 7",
+   "Phase 4",
+   "Phase 6",
+   "Phase 5"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which hero did Robert Downey Jr. play before Doom?",
+  "o": [
+   "Ant-Man",
+   "Hawkeye",
+   "Doctor Strange",
+   "Iron Man"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "In which year was Avengers: Endgame released?",
+  "o": [
+   "2020",
+   "2018",
+   "2019",
+   "2021"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who plays Sue Storm (Invisible Woman)?",
+  "o": [
+   "Kate Mara",
+   "Florence Pugh",
+   "Jessica Alba",
+   "Vanessa Kirby"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who plays Johnny Storm (Human Torch)?",
+  "o": [
+   "Paul Mescal",
+   "Chris Evans",
+   "Joseph Quinn",
+   "Michael B. Jordan"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Which stone was on Vision's forehead?",
+  "o": [
+   "Mind Stone",
+   "Reality Stone",
+   "Power Stone",
+   "Soul Stone"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who says \"I can do this all day\"?",
+  "o": [
+   "Spider-Man",
+   "Thor",
+   "Hawkeye",
+   "Captain America"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who does the final snap that defeats Thanos in Endgame?",
+  "o": [
+   "Bruce Banner",
+   "Captain Marvel",
+   "Tony Stark",
+   "Thor"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "What are Groot's only three words?",
+  "o": [
+   "We are Groot",
+   "I love Groot",
+   "Groot is here",
+   "I am Groot"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Where is Black Panther's home?",
+  "o": [
+   "Latveria",
+   "Genosha",
+   "Wakanda",
+   "Sokovia"
+  ],
+  "a": 2,
+  "why": ""
+ },
+ {
+  "q": "Who carries the Captain America shield now?",
+  "o": [
+   "Steve Rogers",
+   "Bucky Barnes",
+   "John Walker",
+   "Sam Wilson"
+  ],
+  "a": 3,
+  "why": ""
+ },
+ {
+  "q": "Who now holds the timelines together at the end of time?",
+  "o": [
+   "Doctor Strange",
+   "Loki",
+   "Wanda",
+   "Kang"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "Which Earth do the Fantastic Four come from in First Steps?",
+  "o": [
+   "Earth-828",
+   "Earth-199999",
+   "Earth-838",
+   "Earth-616"
+  ],
+  "a": 0,
+  "why": ""
+ },
+ {
+  "q": "Who plays Wolverine in Deadpool & Wolverine?",
+  "o": [
+   "Tom Hardy",
+   "Hugh Jackman",
+   "Daniel Radcliffe",
+   "Taron Egerton"
+  ],
+  "a": 1,
+  "why": ""
+ },
+ {
+  "q": "When does Avengers: Doomsday release in India?",
+  "o": [
+   "1 May 2026",
+   "17 December 2026",
+   "7 May 2027",
+   "18 December 2025"
+  ],
+  "a": 1,
+  "why": ""
+ }
+]

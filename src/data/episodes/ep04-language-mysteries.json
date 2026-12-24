@@ -1,0 +1,206 @@
+{
+  "id": "ep04-language-mysteries",
+  "seriesTitle": "അറിയാത്ത മലയാളം",
+  "episodeNumber": 4,
+  "episodeTitle": "മലയാളത്തിലെ ഭാഷാ രഹസ്യങ്ങൾ",
+  "hook": {
+    "text": [
+      "MALAYALAM",
+      "തിരിച്ചു വായിച്ചാലും",
+      "അതുതന്നെ!"
+    ],
+    "narration": "MALAYALAM — ഇംഗ്ലീഷിൽ തിരിച്ചു വായിച്ചാലും അതേ വാക്ക്! പക്ഷേ നമ്മുടെ ഭാഷയുടെ രഹസ്യങ്ങൾ ഇതിലും രസകരമാണ്.",
+    "durationSec": 4
+  },
+  "facts": [
+    {
+      "category": "language",
+      "headlineMl": [
+        "'മലയാളം' ആദ്യം",
+        "ഒരു നാടിന്റെ പേര്"
+      ],
+      "bodyMl": [
+        "മല + ആളം (ഇടം) — മലനാട് എന്ന് പൊതു വ്യാഖ്യാനം.",
+        "ഭാഷയ്ക്ക് ആ പേര് വന്നത് പിന്നീട്."
+      ],
+      "visual": {
+        "type": "glyphs",
+        "equation": [
+          "മല",
+          "+",
+          "ആളം",
+          "=",
+          "മലയാളം"
+        ],
+        "captionMl": "ആദ്യം നാട് · പിന്നീട് ഭാഷ"
+      },
+      "narration": "മലയാളം എന്ന പേര് ആദ്യം ഭാഷയുടേതായിരുന്നില്ല, നാടിന്റേതായിരുന്നു. മലയും ആളവും — മലകളുള്ള ഇടം. ഭാഷയ്ക്ക് ആ പേര് കിട്ടിയത് പിന്നീടാണ്.",
+      "sources": [
+        "Wiktionary: മലയാളം (mala + aḷaṁ 'place') — https://en.wiktionary.org/wiki/മലയാളം",
+        "Onmanorama on the Travancore State Manual (alternative etymologies) — https://www.onmanorama.com/lifestyle/keralaspora/2024/10/20/what-the-travancore-state-manual-had-to-say-about-kerala-various-names.html"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "word-origin",
+      "headlineMl": [
+        "ഇംഗ്ലീഷിലേക്ക്",
+        "നമ്മുടെ വാക്കുകൾ"
+      ],
+      "bodyMl": [
+        "മിക്കതും പോർച്ചുഗീസ് വഴിയാണ് പോയത്;",
+        "ചിലതിന് തമിഴിലും സമാന രൂപങ്ങളുണ്ട്."
+      ],
+      "visual": {
+        "type": "compare",
+        "leftTitleMl": "മലയാളം",
+        "rightTitleMl": "ഇംഗ്ലീഷ്",
+        "pairs": [
+          {
+            "left": "തേക്ക്",
+            "right": "teak"
+          },
+          {
+            "left": "കൊപ്ര",
+            "right": "copra"
+          },
+          {
+            "left": "മാങ്ങ",
+            "right": "mango"
+          },
+          {
+            "left": "കയർ",
+            "right": "coir"
+          }
+        ],
+        "arrow": "right"
+      },
+      "narration": "തേക്ക്, കൊപ്ര, മാങ്ങ, കയർ — ഇവ ഇംഗ്ലീഷിൽ ടീക്കും കോപ്രയും മാംഗോയും കോയറുമായി. മിക്കതും പോർച്ചുഗീസ് വഴിയാണ് യാത്ര ചെയ്തത്.",
+      "sources": [
+        "Wiktionary: teak — https://en.wiktionary.org/wiki/teak",
+        "Wiktionary: copra — https://en.wiktionary.org/wiki/copra",
+        "Wiktionary: mango — https://en.wiktionary.org/wiki/mango",
+        "Wiktionary: coir — https://en.wiktionary.org/wiki/coir"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "language",
+      "headlineMl": [
+        "മണിപ്രവാളം =",
+        "മാണിക്യവും പവിഴവും"
+      ],
+      "bodyMl": [
+        "നാട്ടുഭാഷയും സംസ്കൃതവും മാണിക്യവും പവിഴവും",
+        "പോലെ ഇണങ്ങണമെന്ന് 14-ാം നൂറ്റാണ്ടിലെ ലീലാതിലകം."
+      ],
+      "visual": {
+        "type": "illustration",
+        "icons": [
+          "gem",
+          "coral"
+        ],
+        "year": "14-ാം നൂറ്റാണ്ട്",
+        "captionMl": "ലീലാതിലകം"
+      },
+      "narration": "മണിപ്രവാളം എന്നാൽ മാണിക്യവും പവിഴവും. നാട്ടുഭാഷയും സംസ്കൃതവും ഈ രത്നങ്ങൾ പോലെ ഇണങ്ങിച്ചേരണമെന്ന് പതിനാലാം നൂറ്റാണ്ടിലെ ലീലാതിലകം പറയുന്നു.",
+      "sources": [
+        "Wikipedia: Manipravalam — https://en.wikipedia.org/wiki/Manipravalam",
+        "'Līlātilaka: a Sanskrit tract on Malayalam grammar and poetics', BSOAS — https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/lilatilaka-a-sanskrit-tract-on-malayalam-grammar-and-poetics/0731CFE836EFECDDB052B6C85ACC8077"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "language",
+      "headlineMl": [
+        "സ്വരമില്ലാത്ത",
+        "അക്ഷരങ്ങൾ — ചില്ലുകൾ"
+      ],
+      "bodyMl": [
+        "ചില്ലക്ഷരങ്ങൾക്ക് സ്വന്തം ഡിജിറ്റൽ കോഡ്",
+        "കിട്ടിയത് 2008-ൽ, യൂണിക്കോഡ് 5.1-ൽ."
+      ],
+      "visual": {
+        "type": "glyphs",
+        "glyphs": [
+          "ൺ",
+          "ൻ",
+          "ർ",
+          "ൽ",
+          "ൾ",
+          "ൿ"
+        ],
+        "captionMl": "U+0D7A – U+0D7F · യൂണിക്കോഡ് 5.1 (2008)"
+      },
+      "narration": "ൺ, ൻ, ർ, ൽ, ൾ, ൿ — സ്വരമില്ലാത്ത വ്യഞ്ജനങ്ങളാണ് ചില്ലുകൾ. കമ്പ്യൂട്ടറിൽ ഇവയ്ക്ക് സ്വന്തം കോഡ് കിട്ടിയത് 2008-ൽ മാത്രം.",
+      "sources": [
+        "Wikipedia: Malayalam (Unicode block) — https://en.wikipedia.org/wiki/Malayalam_(Unicode_block)",
+        "Unicode proposal L2/07-129 — https://www.unicode.org/L2/L2007/07129-malayalam.pdf"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "history",
+      "headlineMl": [
+        "ആദ്യ മലയാള പുസ്തകം",
+        "അച്ചടിച്ചത് റോമിൽ!"
+      ],
+      "bodyMl": [
+        "1772-ൽ റോമിൽ അച്ചടിച്ച 'സംക്ഷേപവേദാർത്ഥം'",
+        "ആണ് ആദ്യ മലയാള അച്ചടി പുസ്തകമായി കരുതുന്നത്."
+      ],
+      "visual": {
+        "type": "timeline",
+        "events": [
+          {
+            "year": "1678",
+            "labelMl": "ഹോർത്തൂസ് മലബാറിക്കൂസ്, ആംസ്റ്റർഡാം — കൊത്തിയ മലയാള ലിപി"
+          },
+          {
+            "year": "1772",
+            "labelMl": "സംക്ഷേപവേദാർത്ഥം, റോം — ആദ്യ മലയാള അച്ചടി പുസ്തകം",
+            "highlight": true
+          },
+          {
+            "year": "1846",
+            "labelMl": "ബെഞ്ചമിൻ ബെയ്‌ലിയുടെ നിഘണ്ടു, കോട്ടയം"
+          },
+          {
+            "year": "1872",
+            "labelMl": "ഗുണ്ടർട്ട് നിഘണ്ടു, മംഗലാപുരം"
+          }
+        ]
+      },
+      "narration": "ആദ്യ മലയാള അച്ചടി പുസ്തകം കേരളത്തിലല്ല — 1772-ൽ റോമിൽ ആണ് 'സംക്ഷേപവേദാർത്ഥം' അച്ചടിച്ചത്. പിന്നാലെ ബെയ്‌ലിയുടെയും ഗുണ്ടർട്ടിന്റെയും നിഘണ്ടുക്കൾ.",
+      "sources": [
+        "Wikipedia: Samkshepa Vedartham — https://en.wikipedia.org/wiki/Samkshepa_Vedartham",
+        "Granthappura scan, 1772 — https://gpura.org/item/1772-samkshepavedartham",
+        "Granthappura, Bailey 1846 dictionary — https://gpura.org/item/1846-a-dictionary-malayalim-and-english",
+        "CiNii catalogue, Gundert 1872 (Mangalore) — https://ci.nii.ac.jp/ncid/BA54886495"
+      ],
+      "durationSec": 11
+    }
+  ],
+  "closing": {
+    "line": [
+      "നമ്മുടെ ഭാഷയിൽ",
+      "ഇനിയും രഹസ്യങ്ങളുണ്ട്."
+    ],
+    "nextTeaserMl": "അടുത്തത്: മലയാളികൾ അറിയാത്ത കേരളം",
+    "narration": "നമ്മുടെ ഭാഷയിൽ ഇനിയും എത്രയോ രഹസ്യങ്ങളുണ്ട്. അടുത്ത എപ്പിസോഡിൽ, മലയാളികൾ പോലും അറിയാത്ത കേരളം!",
+    "durationSec": 5
+  },
+  "audio": {
+    "narration": "audio/narration-ep04.wav",
+    "bgm": "audio/bgm-ep04.wav",
+    "bgmVolume": 0.4,
+    "bgmDuckedVolume": 0.14,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "tick": "audio/sfx/tick.wav",
+      "volume": 0.45
+    }
+  }
+}

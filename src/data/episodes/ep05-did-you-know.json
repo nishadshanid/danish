@@ -1,0 +1,177 @@
+{
+  "id": "ep05-did-you-know",
+  "seriesTitle": "അറിയാത്ത മലയാളം",
+  "episodeNumber": 5,
+  "episodeTitle": "മലയാളികൾ അറിയാത്ത കേരളം",
+  "hook": {
+    "text": [
+      "ഈ കേരളത്തെ",
+      "നിങ്ങൾക്ക്",
+      "അറിയാമോ?"
+    ],
+    "narration": "കടലിനടിയിലെ പാടങ്ങൾ മുതൽ പൈയുടെ കണക്ക് വരെ — ഈ കേരളത്തെ നിങ്ങൾക്ക് അറിയാമോ?",
+    "durationSec": 4
+  },
+  "facts": [
+    {
+      "category": "geography",
+      "headlineMl": [
+        "കടൽനിരപ്പിനും താഴെ",
+        "നെൽകൃഷി"
+      ],
+      "bodyMl": [
+        "കുട്ടനാട്ടിലെ പാടങ്ങൾ ഏകദേശം 1–2 മീറ്റർ താഴെ;",
+        "2013-ൽ FAO ആഗോള കാർഷിക പൈതൃകമായി അംഗീകരിച്ചു."
+      ],
+      "visual": {
+        "type": "map",
+        "markers": [
+          {
+            "place": "kuttanad",
+            "labelMl": "കുട്ടനാട്",
+            "year": "FAO · 2013"
+          },
+          {
+            "place": "kochi"
+          }
+        ],
+        "zoom": 1,
+        "tagMl": "കടൽനിരപ്പിനും ~1–2 മീ. താഴെ"
+      },
+      "narration": "കുട്ടനാട്ടിൽ നെല്ല് വിളയുന്നത് കടൽനിരപ്പിനും താഴെയാണ് — ഏകദേശം ഒന്നു മുതൽ രണ്ട് മീറ്റർ വരെ. 2013-ൽ FAO ഇതിനെ ആഗോള കാർഷിക പൈതൃകമായി അംഗീകരിച്ചു.",
+      "sources": [
+        "FAO GIAHS: Kuttanad Below Sea Level Farming System — https://www.fao.org/giahs/around-the-world/detail/india-kuttanad/en",
+        "Review of Agrarian Studies (≈1–2 m below MSL) — https://ras.org.in/articles/321/text/article.html"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "nature",
+      "headlineMl": [
+        "12 വർഷത്തിലൊരിക്കൽ",
+        "നീലയാകുന്ന മലകൾ"
+      ],
+      "bodyMl": [
+        "നീലക്കുറിഞ്ഞി കൂട്ടമായി പൂക്കുന്നത് ഏകദേശം",
+        "12 വർഷത്തിലൊരിക്കൽ — അവസാനം 2018-ൽ."
+      ],
+      "visual": {
+        "type": "stat",
+        "value": 12,
+        "suffix": " വർഷം",
+        "labelMl": "2006 → 2018 → ~2030",
+        "icon": "flower"
+      },
+      "narration": "മൂന്നാറിലെ മലകൾ നീലയാകുന്നത് ഏകദേശം പന്ത്രണ്ട് വർഷത്തിലൊരിക്കലാണ്. നീലക്കുറിഞ്ഞിയുടെ അവസാന വലിയ പൂക്കാലം 2018-ൽ; അടുത്തത് 2030-നടുത്ത്.",
+      "sources": [
+        "Kerala Tourism newsletter, 2020 (2018 bloom; next ~2030) — https://www.keralatourism.org/newsletter/news/2020/isolated-blooming-of-rare-neelakurinji-in-munnar-infuses-enthusiasm-in-the-tourism-sector/1942",
+        "The News Minute, 2018 Neelakurinji season — https://www.thenewsminute.com/article/neelakurinji-season-nears-end-tourists-throng-munnar-once-12-year-spectacle-90316"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "science",
+      "headlineMl": [
+        "യൂറോപ്പിനും മുമ്പേ",
+        "കേരളത്തിലെ ഗണിതം"
+      ],
+      "bodyMl": [
+        "സംഗമഗ്രാമ മാധവന്റെ അനന്ത ശ്രേണികൾ;",
+        "സമാന ഫലങ്ങൾ യൂറോപ്പിൽ വന്നത് ~250 വർഷം കഴിഞ്ഞ്."
+      ],
+      "visual": {
+        "type": "stat",
+        "value": 3.14159265359,
+        "decimals": 11,
+        "prefix": "π = ",
+        "labelMl": "11 ദശാംശസ്ഥാനം വരെ — മാധവന്റേതായി കരുതപ്പെടുന്നു"
+      },
+      "narration": "പതിനാലാം നൂറ്റാണ്ടിൽ സംഗമഗ്രാമ മാധവൻ പൈയ്ക്കും സൈനിനും അനന്ത ശ്രേണികൾ കണ്ടെത്തി — യൂറോപ്പിൽ സമാന ഫലങ്ങൾ വരുന്നതിന് ഏകദേശം 250 വർഷം മുമ്പ്.",
+      "sources": [
+        "MacTutor, Madhava of Sangamagrama — https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/",
+        "Britannica, Indian mathematics: the school of Madhava in Kerala — https://www.britannica.com/science/Indian-mathematics/The-school-of-Madhava-in-Kerala"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "society",
+      "headlineMl": [
+        "സാക്ഷരതയിൽ",
+        "ഇന്ത്യയ്ക്ക് വഴികാട്ടി"
+      ],
+      "bodyMl": [
+        "'സമ്പൂർണ സാക്ഷരത' ഒരു പ്രചാരണ ലക്ഷ്യമായിരുന്നു —",
+        "എല്ലാവരും 100% എന്നല്ല അതിന്റെ അർത്ഥം."
+      ],
+      "visual": {
+        "type": "timeline",
+        "events": [
+          {
+            "year": "1989",
+            "labelMl": "കോട്ടയം — ആദ്യ സമ്പൂർണ സാക്ഷര പട്ടണം"
+          },
+          {
+            "year": "1990",
+            "labelMl": "എറണാകുളം — ആദ്യ സമ്പൂർണ സാക്ഷര ജില്ല"
+          },
+          {
+            "year": "1991",
+            "labelMl": "കേരളം — സമ്പൂർണ സാക്ഷര സംസ്ഥാനമായി പ്രഖ്യാപനം",
+            "highlight": true
+          }
+        ]
+      },
+      "narration": "1989-ൽ കോട്ടയം ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ സാക്ഷര പട്ടണമായി. 1991 ഏപ്രിൽ 18-ന് കേരളം സമ്പൂർണ സാക്ഷര സംസ്ഥാനമായി പ്രഖ്യാപിക്കപ്പെട്ടു.",
+      "sources": [
+        "Kottayam Municipality (25 June 1989) — https://kottayammunicipality.lsgkerala.gov.in/node/30",
+        "Christian Science Monitor, 2005 (18 April 1991 declaration) — https://www.csmonitor.com/2005/0517/p12s01-legn.html",
+        "The South First (Ernakulam, 1990) — https://thesouthfirst.com/kerala/100-literacy-saare-how-keralas-ernakulam-rewrote-indias-education-map/"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "history",
+      "headlineMl": [
+        "1957-ലെ",
+        "ചരിത്ര തിരഞ്ഞെടുപ്പ്"
+      ],
+      "bodyMl": [
+        "ഭൂപരിഷ്കരണ ഓർഡിനൻസും വിദ്യാഭ്യാസ ബില്ലും",
+        "കൊണ്ടുവന്ന സർക്കാർ; 1959-ൽ പിരിച്ചുവിട്ടു."
+      ],
+      "visual": {
+        "type": "stat",
+        "value": 1957,
+        "labelMl": "ബാലറ്റിലൂടെ അധികാരത്തിലെത്തിയ ആദ്യകാല കമ്യൂണിസ്റ്റ് സർക്കാരുകളിലൊന്ന്"
+      },
+      "narration": "1957-ൽ ഇ.എം.എസിന്റെ നേതൃത്വത്തിൽ, തിരഞ്ഞെടുപ്പിലൂടെ അധികാരത്തിലെത്തിയ ആദ്യകാല കമ്യൂണിസ്റ്റ് സർക്കാരുകളിലൊന്ന് കേരളത്തിൽ വന്നു. 1959-ൽ കേന്ദ്രം അതിനെ പിരിച്ചുവിട്ടു.",
+      "sources": [
+        "Wikipedia: First Namboodiripad ministry — https://en.wikipedia.org/wiki/First_Namboodiripad_ministry",
+        "Asian Age, 'When the red star rose' (EMS on the 'world's first' claim; San Marino 1945) — https://www.asianage.com/india/all-india/060417/when-red-star-rose.html"
+      ],
+      "durationSec": 10
+    }
+  ],
+  "closing": {
+    "line": [
+      "കേരളം —",
+      "ഓരോ കോണിലും ഒരു അത്ഭുതം."
+    ],
+    "nextTeaserMl": "പുതിയ കഥകളുമായി വീണ്ടും വരാം",
+    "narration": "ഓരോ കോണിലും ഒരു അത്ഭുതം ഒളിപ്പിച്ച നാടാണ് കേരളം. പുതിയ കഥകളുമായി വീണ്ടും വരാം!",
+    "durationSec": 5
+  },
+  "audio": {
+    "narration": "audio/narration-ep05.wav",
+    "bgm": "audio/bgm-ep05.wav",
+    "bgmVolume": 0.4,
+    "bgmDuckedVolume": 0.14,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "tick": "audio/sfx/tick.wav",
+      "volume": 0.45
+    }
+  }
+}

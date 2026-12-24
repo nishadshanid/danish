@@ -1,0 +1,84 @@
+{
+ "dir": "public/doomsday/ultimate-promo",
+ "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+ "srcSize": [
+  3840,
+  1608
+ ],
+ "reels": {
+  "a1-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.24,
+   "segs": [
+    [
+     83.79,
+     2.13,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     98.93,
+     1.04,
+     0.52,
+     0.52,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  },
+  "h1-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 4.637,
+   "segs": [
+    [
+     160.0,
+     1.05,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     95.09,
+     1.17,
+     0.55,
+     0.55,
+     1.0,
+     0.5
+    ],
+    [
+     138.22,
+     2.17,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     98.93,
+     1.04,
+     0.52,
+     0.52,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/trailer-top5/yt-Wb8Tq_HD4E8-4k.mp4",
+   "srcSize": [
+    3840,
+    1608
+   ]
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "ep02-everyday-kerala",
+  "seriesTitle": "അറിയാത്ത മലയാളം",
+  "episodeNumber": 2,
+  "episodeTitle": "ദൈനംദിന കേരളം",
+  "hook": {
+    "text": [
+      "കപ്പയും മുളകും",
+      "ചീനവലയും —",
+      "ഇവയുടെ കഥ അറിയാമോ?"
+    ],
+    "narration": "ദിവസവും കാണുന്ന കപ്പയ്ക്കും മുളകിനും ചീനവലയ്ക്കും പിന്നിൽ, അധികമാരും പറയാത്ത കഥകളുണ്ട്.",
+    "durationSec": 4
+  },
+  "facts": [
+    {
+      "category": "food",
+      "headlineMl": [
+        "നമ്മുടെ കപ്പ",
+        "ബ്രസീലിൽ നിന്ന്!"
+      ],
+      "bodyMl": [
+        "തെക്കേ അമേരിക്കയാണ് ജന്മനാട്; പോർച്ചുഗീസുകാർ",
+        "കൊണ്ടുവന്നു — ഏകദേശം 17-ാം നൂറ്റാണ്ടിൽ."
+      ],
+      "visual": {
+        "type": "map",
+        "markers": [
+          {
+            "place": "brazil",
+            "labelMl": "ബ്രസീൽ"
+          }
+        ],
+        "journeys": [
+          {
+            "from": "brazil",
+            "to": "kochi",
+            "route": "brazil-cape",
+            "labelMl": "കേരളം"
+          }
+        ],
+        "tagMl": "പോർച്ചുഗീസ് കപ്പലുകൾ വഴി"
+      },
+      "narration": "നമ്മുടെ പ്രിയപ്പെട്ട കപ്പയുടെ ജന്മനാട് തെക്കേ അമേരിക്കയാണ്, ബ്രസീൽ ഭാഗം. പോർച്ചുഗീസ് കച്ചവടക്കാരാണ് അത് കേരളത്തിലെത്തിച്ചത്.",
+      "sources": [
+        "ICAR-CTCRI policy brief on cassava (Brazil origin; Portuguese introduction, 17th c.) — https://www.ctcri.org/public/publications/2025-07/02_policy-brief-on-quality-planting-material-production-in-cassava-final-11.7.25.pdf"
+      ],
+      "durationSec": 9
+    },
+    {
+      "category": "food",
+      "certainty": "tradition",
+      "headlineMl": [
+        "കപ്പയെ ജനകീയമാക്കിയ",
+        "ഒരു രാജാവ്"
+      ],
+      "bodyMl": [
+        "ക്ഷാമകാലത്ത് വിശാഖം തിരുനാൾ മഹാരാജാവ്",
+        "കപ്പ കൃഷി പ്രോത്സാഹിപ്പിച്ചു എന്നാണ് പറയപ്പെടുന്നത്."
+      ],
+      "visual": {
+        "type": "timeline",
+        "events": [
+          {
+            "year": "1600-കൾ",
+            "labelMl": "പോർച്ചുഗീസുകാർ വഴി കപ്പ എത്തി"
+          },
+          {
+            "year": "1880-കൾ",
+            "labelMl": "വിശാഖം തിരുനാൾ കപ്പ പ്രോത്സാഹിപ്പിച്ചു",
+            "highlight": true
+          },
+          {
+            "year": "1906",
+            "labelMl": "'പാവപ്പെട്ടവന്റെ ഭക്ഷണം' — തിരുവിതാംകൂർ മാന്വൽ"
+          },
+          {
+            "year": "1940-കൾ",
+            "labelMl": "യുദ്ധകാലത്ത് അരി കുറഞ്ഞപ്പോൾ ആശ്രയം"
+          }
+        ]
+      },
+      "narration": "ക്ഷാമകാലത്ത് കപ്പ കൃഷി പ്രോത്സാഹിപ്പിച്ചത് തിരുവിതാംകൂറിലെ വിശാഖം തിരുനാൾ മഹാരാജാവാണെന്നാണ് പറയപ്പെടുന്നത്. പിന്നീട് യുദ്ധകാലത്ത് അരി കുറഞ്ഞപ്പോൾ കപ്പ നാടിന് തുണയായി.",
+      "sources": [
+        "Wikipedia: Visakham Thirunal (1883 palace planting, citing Malayala Manorama 2017 and The Hindu 2019) — https://en.wikipedia.org/wiki/Visakham_Thirunal",
+        "South First, 'Kappa day' (1906 Travancore State Manual quote; 1940s controls) — https://thesouthfirst.com/kerala/its-kappa-day-all-about-how-tapioca-evolved-from-famine-food-to-everyday-staple/"
+      ],
+      "durationSec": 11
+    },
+    {
+      "category": "expression",
+      "headlineMl": [
+        "'മുളക്' ആദ്യം",
+        "കുരുമുളകായിരുന്നു!"
+      ],
+      "bodyMl": [
+        "അമേരിക്കയിൽ നിന്ന് ചുവന്ന മുളക് എത്തിയപ്പോൾ",
+        "പേര് അതിനായി; പഴയ മുളക് 'കുരുമുളക്' ആയി."
+      ],
+      "visual": {
+        "type": "compare",
+        "leftTitleMl": "പണ്ട് 'മുളക്'",
+        "rightTitleMl": "ഇന്ന് 'മുളക്'",
+        "pairs": [
+          {
+            "left": "കുരുമുളക്",
+            "right": "ചുവന്ന മുളക്"
+          }
+        ],
+        "arrow": "right"
+      },
+      "narration": "പണ്ട് മുളക് എന്നാൽ കുരുമുളക് ആയിരുന്നു. അമേരിക്കയിൽ നിന്ന് ചുവന്ന മുളക് എത്തിയപ്പോൾ ആ പേര് അതിന് കിട്ടി. പഴയ മുളക്, കുരുമുളകായി.",
+      "sources": [
+        "Burrow & Emeneau, Dravidian Etymological Dictionary, entry 4867 (miḷaku: pepper) — https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?qs=milaku&searchhws=yes",
+        "Kraft et al. 2014, PNAS (chilli domesticated in Mexico) — https://ui.adsabs.harvard.edu/abs/2014PNAS..111.6165K",
+        "Krondl, Oxford Symposium on Food (no evidence of chilli cultivation in India before the 17th c.) — https://www.oxfordsymposium.org.uk/wp-content/uploads/2020/06/Krondl.pdf"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "object",
+      "certainty": "debated",
+      "headlineMl": [
+        "ചീനവല ശരിക്കും",
+        "ചൈനയിൽ നിന്നോ?"
+      ],
+      "bodyMl": [
+        "ചൈനീസ് വ്യാപാരികൾ കൊണ്ടുവന്നു എന്ന് ഒരു കഥ;",
+        "മക്കാവു വഴി പോർച്ചുഗീസുകാർ എന്ന് മറ്റൊന്ന്."
+      ],
+      "visual": {
+        "type": "map",
+        "markers": [],
+        "journeys": [
+          {
+            "from": "nanjing",
+            "to": "kochi",
+            "route": "ming-voyage",
+            "labelMl": "കൊച്ചി"
+          },
+          {
+            "from": "macau",
+            "to": "kochi",
+            "route": "south-china-sea",
+            "labelMl": " "
+          }
+        ],
+        "tagMl": "രണ്ട് കഥകൾ — ഉറപ്പായ ഉത്തരമില്ല"
+      },
+      "narration": "കൊച്ചിയിലെ ചീനവല ചൈനീസ് വ്യാപാരികൾ കൊണ്ടുവന്നതാണെന്ന് ഒരു കഥ. മക്കാവുവിൽ നിന്ന് പോർച്ചുഗീസുകാർ കൊണ്ടുവന്നതാണെന്ന് മറ്റൊന്ന്. ഉറപ്പായ ഉത്തരം ഇന്നുമില്ല.",
+      "sources": [
+        "Kerala Tourism, Chinese fishing nets (Chinese attribution) — https://www.keralatourism.org/kochi/chinese-fishing-nets-kochi.php",
+        "Dawn/AFP, 16 Oct 2014 (Portuguese-origin view; Portuguese terms for net parts) — https://www.dawn.com/news/1138182"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "culture",
+      "certainty": "debated",
+      "headlineMl": [
+        "'കേരളം' എന്ന പേരിന്",
+        "2,000-ലേറെ വർഷം"
+      ],
+      "bodyMl": [
+        "അശോകന്റെ ശിലാശാസനത്തിൽ 'കേരളപുത്ര'.",
+        "'കേരം' — തെങ്ങ് — എന്ന വിശദീകരണം തർക്കത്തിൽ."
+      ],
+      "visual": {
+        "type": "glyphs",
+        "equation": [
+          "കേരളപുത്ര",
+          "→",
+          "കേരളം"
+        ],
+        "captionMl": "അശോകന്റെ രണ്ടാം ശിലാശാസനം · ബി.സി. 3-ാം നൂറ്റാണ്ട്"
+      },
+      "narration": "കേരളം എന്ന പേരിന്റെ ഏറ്റവും പഴയ രേഖ, ബി.സി. മൂന്നാം നൂറ്റാണ്ടിലെ അശോകന്റെ ശിലാശാസനത്തിലെ 'കേരളപുത്ര' ആണ്. 'കേരം' — തെങ്ങ് — എന്ന വിശദീകരണം ഇന്നും തർക്കത്തിലാണ്.",
+      "sources": [
+        "Britannica, Kerala: History (Keralaputra in Ashoka's inscriptions) — https://www.britannica.com/place/Kerala/History",
+        "Onmanorama on the Travancore State Manual's account of Kerala's names — https://www.onmanorama.com/lifestyle/keralaspora/2024/10/20/what-the-travancore-state-manual-had-to-say-about-kerala-various-names.html"
+      ],
+      "durationSec": 10
+    }
+  ],
+  "closing": {
+    "line": [
+      "നമ്മുടെ അടുക്കളയിൽ",
+      "ലോകം മുഴുവനുണ്ട്."
+    ],
+    "nextTeaserMl": "അടുത്തത്: കേരളത്തിന്റെ മറഞ്ഞ ചരിത്രം",
+    "narration": "നമ്മുടെ അടുക്കളയിൽ ലോകം മുഴുവനുണ്ട്. അടുത്ത എപ്പിസോഡിൽ, കേരളത്തിന്റെ മറഞ്ഞ ചരിത്രം!",
+    "durationSec": 5
+  },
+  "audio": {
+    "narration": "audio/narration-ep02.wav",
+    "bgm": "audio/bgm-ep02.wav",
+    "bgmVolume": 0.4,
+    "bgmDuckedVolume": 0.14,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "tick": "audio/sfx/tick.wav",
+      "volume": 0.45
+    }
+  }
+}

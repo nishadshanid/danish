@@ -1,0 +1,425 @@
+{
+ "id": "dd-bnd-postcredit",
+ "source": "recordings/dd-bnd-postcredit-raw.mp3",
+ "duration": 70.77,
+ "threshold_db": -87.5,
+ "script": [
+  "Doomsday-ude puthiya oru scene ippo Spider-Man: Brand New Day-ude re-release-il vannittundu.",
+  "Spoiler alert aanu, nammukku aa scene onnu nokkaam.",
+  "Scene thudangunnathu thanne Sanctum Sanctorum-il aanu.",
+  "Wong avide ottakku nilkkukayaanu.",
+  "Pettannu maru dimension-il ninnu Doctor Strange odi varunnu.",
+  "Aal aake pedichittundu.",
+  "Multiverse thakarnnukondirikkukayaanu ennum,",
+  "Incursion thudangiyaal thanne athu thadayaan kazhiyunna ellaavareyum kondupovukayaanu ennaanu Doctor Strange parayunnathu.",
+  "Banner, Captain Marvel, aduthathu njaan aanu.",
+  "Appo Wong chodhikkukayaanu, pinne nee entha nerathe Sanctum Sanctorum-il varathirunnathu?",
+  "Appo Strange parayunnu, varaan povunnathine thadayaan ee Sanctum Sanctorum-inte shakthi pora ennu.",
+  "Appozhekku avide oru pacha velicham varunnu.",
+  "Doom Sanctum Sanctorum thakarthu akathu kayarunnu. Cut.",
+  "Ithu kondu nammukku oru kaaryam urappaayi.",
+  "Doom-inte list valudhaayi kondirikkukayaanu.",
+  "Hulk, Scarlet Witch, Captain Marvel, ippo itha Doctor Strange-um Wong-um.",
+  "Thadayaan kazhiyunna ellaavareyum Doomsday-kku munne thanne Doom maattukayaanu.",
+  "Ningalkku entha thonunne? Doom-inte adutha target aaraayirikkum?",
+  "More Doomsday content-inu vendittu channel follow cheyyaan marakkanda.",
+  "More Doomsday content-inu channel subscribe cheyyaan marakkaruthu.",
+  "Also nammude Instagram-inte bio-yil ningalkku oru link kaanaam.",
+  "Athu click cheythittu Doomsday-umaayi bandhappetta games-ukalum athuvazhi ningalkku Doomsday-ude ticket-um sondamaakkaan pattum.",
+  "So channel follow cheyyaanum YouTube channel subscribe cheyyaanum marakkaruthu.",
+  "Thank you."
+ ],
+ "line_coverage": [
+  1.0,
+  1.0,
+  0.0,
+  0.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  0.9,
+  1.0,
+  0.84,
+  0.53,
+  0.28,
+  0.0,
+  0.0,
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "line_duplicate": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "events": [
+  {
+   "at": 49.120000000000005,
+   "frm": 329,
+   "dropped": [
+    42.17,
+    46.45
+   ],
+   "reach": 388,
+   "complete": false
+  }
+ ],
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0.18,
+   "end": 6.0,
+   "text": "ഡൂൻസ്രയുടെ പുതിയിരസീനി ഇപ്പസ് പഹ്രവാൻ ബ്രായിനയുടെ റേരിലീസിൽ വന്നിട്ടുണ്ട് സ്പോയലറിട്ടാണ് അംഗസീനിന്നോക്കാം",
+   "key": "tnsrytptyrsnpsprvnpryntrlslvntntspylrtnmksnkm",
+   "line": 1,
+   "span": [
+    0,
+    53
+   ],
+   "score": 0.29,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 1,
+   "start": 6.08,
+   "end": 9.52,
+   "text": "സീൻ തൊടുങ്ങള്സ് തന്നെ സണ്ണ് തുവഞ്ചരത്തിലാണ് വോങ്ങളുടെ ഒറ്റയ്ക്കു നിക്കുകാണെ",
+   "key": "sntnlstnsntvnsrtlnvnltryknkn",
+   "line": null,
+   "span": [
+    136,
+    158
+   ],
+   "score": 0.46,
+   "label": "unknown",
+   "why": "matches no script line (score 0.46)"
+  },
+  {
+   "i": 2,
+   "start": 9.84,
+   "end": 12.35,
+   "text": "പെഷ്ട് നിമറു ഡയമിൻഷ്യുൽ നിന്ന് റോക്രസ്റ്റിയിഞ്ച് ഓടിവരുന്ന്",
+   "key": "pstnmrtymnsylnrkrsrynstvrn",
+   "line": 5,
+   "span": [
+    83,
+    107
+   ],
+   "score": 0.31,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 3,
+   "start": 12.48,
+   "end": 13.66,
+   "text": "അളാകെ പെടിച്ചിട്ടുണ്ട്",
+   "key": "lkptstnt",
+   "line": 6,
+   "span": [
+    107,
+    115
+   ],
+   "score": 0.0,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 4,
+   "start": 13.84,
+   "end": 20.15,
+   "text": "മള്ളിവസ് തകർന്നുകൊണ്ടിരിക്കാണെന്നും ഇംഗഷൻ തൊടുങ്ങിയയും തന്നെന്ന് അത് തടിയം കഴിയുന്ന് എല്ലവരെങ്ക് കൊള്ളുപോകിയാണെന്നാണെ ഡോക്രിസ്റ്റിഞ്ച് പറയിന്നത്",
+   "key": "mlvstkrnkntrknmksntnymtntymklynlvrnklpkyntkrsrnsprynt",
+   "line": 7,
+   "span": [
+    115,
+    177
+   ],
+   "score": 0.28,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 5,
+   "start": 20.64,
+   "end": 21.22,
+   "text": "ബാനിർ",
+   "key": "pnr",
+   "line": 9,
+   "span": [
+    177,
+    180
+   ],
+   "score": 0.0,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 6,
+   "start": 21.35,
+   "end": 23.2,
+   "text": "കാപ്റ്റൻ വാർവയിലെ അടുത്തത് ഞാനാണ്",
+   "key": "kprnvrvyltn",
+   "line": 9,
+   "span": [
+    180,
+    190
+   ],
+   "score": 0.27,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 7,
+   "start": 23.94,
+   "end": 27.3,
+   "text": "അപ്പോവും ചോദുക്കികാണ് പിന് നീയന്ത് നേറത്ത് സന്നചെന്റിട്ടിൽ വരാതിരുന്നത്",
+   "key": "pvmstknpntnrtsnsnrtlvrtrnt",
+   "line": 10,
+   "span": [
+    190,
+    222
+   ],
+   "score": 0.31,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 8,
+   "start": 27.47,
+   "end": 29.13,
+   "text": "അപ്പസ്റ്റേഞ്ച് പറയുന്നോ",
+   "key": "psrnspryn",
+   "line": 11,
+   "span": [
+    222,
+    231
+   ],
+   "score": 0.22,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 9,
+   "start": 29.22,
+   "end": 34.57,
+   "text": "വെറം പോന്നീന് തടിയാൻ ഈ സണ്ണ ചഞ്ചരത്തിന്റെ ശക്തി പോരാന്ന് അപ്പൊഴുകവുടൊരു പച്ചവുളിച്ചം വരുന്നു",
+   "key": "vrmpntynsnsnsrtnrsktprnplkvtrpsvlsmvrn",
+   "line": 11,
+   "span": [
+    235,
+    276
+   ],
+   "score": 0.26,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 10,
+   "start": 35.07,
+   "end": 37.7,
+   "text": "ഒന്ന് സണ്ണ് സാഞ്ചിയരം തകരത്തെ അകത്തുകയായിരുന്നു",
+   "key": "nsnsnsyrmtkrtktkyrn",
+   "line": 13,
+   "span": [
+    280,
+    299
+   ],
+   "score": 0.26,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 11,
+   "start": 37.87,
+   "end": 38.27,
+   "text": "കട്ട്",
+   "key": "kt",
+   "line": 13,
+   "span": [
+    299,
+    301
+   ],
+   "score": 0.0,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 12,
+   "start": 38.61,
+   "end": 39.99,
+   "text": "ഇതോഴെ നമ്കുരുകാരെ ഒറിപ്പായി",
+   "key": "tlnmkrkrpy",
+   "line": 14,
+   "span": [
+    304,
+    312
+   ],
+   "score": 0.2,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 13,
+   "start": 40.11,
+   "end": 41.99,
+   "text": "ഡൂമിന് ലിസ്റ്റ് വെൽന്ന് കുല്ലിരിക്കാണ്",
+   "key": "tmnlsrvlnklrkn",
+   "line": null,
+   "span": [
+    316,
+    329
+   ],
+   "score": 0.43,
+   "label": "unknown",
+   "why": "matches no script line (score 0.43)"
+  },
+  {
+   "i": 14,
+   "start": 42.17,
+   "end": 46.05,
+   "text": "ഹൾക്ക് സ്കാരൽ വിച്ച് കാപ്റ്റിഡ് മാറേലേ പ്പീത ടോക്രിഷ്രയഞ്ചും വോങ്ങും",
+   "key": "hlkskrlvskprtmrlptkrsrynsmvnm",
+   "line": 16,
+   "span": [
+    334,
+    366
+   ],
+   "score": 0.31,
+   "label": "retake",
+   "why": "redone at 49.12s"
+  },
+  {
+   "i": 15,
+   "start": 46.45,
+   "end": 48.79,
+   "text": "അടയം കഴിന്ന് എല്ലാവരെയും ഡുംസ്റേക്കും മുന്നെ തന്നെ",
+   "key": "tymklnlvrymtmsrkmntn",
+   "line": 17,
+   "span": [
+    366,
+    388
+   ],
+   "score": 0.2,
+   "label": "retake",
+   "why": "redone at 49.12s"
+  },
+  {
+   "i": 16,
+   "start": 49.12,
+   "end": 50.05,
+   "text": "ഡൂ മാറ്റുകയാണ്",
+   "key": "tmrkyn",
+   "line": 15,
+   "span": [
+    329,
+    334
+   ],
+   "score": 0.17,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 17,
+   "start": 50.65,
+   "end": 53.27,
+   "text": "നിങ്ങൾക്കു നാന്തോന്നേ ബൂമ്ബിന്റെ അർത്തി ടാർഗിറ്റായിരിക്കും",
+   "key": "nlkntnpmpnrtrkryrkm",
+   "line": 18,
+   "span": [
+    394,
+    412
+   ],
+   "score": 0.21,
+   "label": "keep",
+   "why": ""
+  },
+  {
+   "i": 18,
+   "start": 53.87,
+   "end": 66.02,
+   "text": "ഓര്ഡൂംസ്റ്റികണ്ടിനു വെണ്ടിരി ച്ചാല്ഫോളി ചെയമർക്കണാരും ഓര്മാർഡൂംസ്രി ചയനു സബ്സ്കിരി ചെയമർക്കിരത്ത്, ഒരുസ്വുന്നമ്റെ ഇൻസിഗ്രമിന് ബയോയിൽ നിങ്ങ്ക് കേണമ്ങ് അത് കെലിക്കിച്ച് ഇതെട്ട്ട്ട് ഡൂമ്പെട്ട് ബെട്മിക്",
+   "key": "rtmsrkntnvntrslplsymrknrmrmrtmsrsynspskrsymrkrtrsvnmrnskrmnpylnknmntklkstmptptmk",
+   "line": null,
+   "span": [
+    413,
+    509
+   ],
+   "score": 0.46,
+   "label": "unknown",
+   "why": "matches no script line (score 0.46)"
+  },
+  {
+   "i": 19,
+   "start": 66.17,
+   "end": 66.26,
+   "text": "",
+   "key": "",
+   "line": null,
+   "span": null,
+   "score": null,
+   "label": "keep",
+   "why": "< 0.25 s"
+  },
+  {
+   "i": 20,
+   "start": 66.72,
+   "end": 69.55,
+   "text": "സോച്ചാനൽ ഫോളജിയനും ഇരുചാൽ സബ്സ്രിച്ചേനുമാർക്കരുടേ",
+   "key": "snlpljynmrslspsrsnmrkrt",
+   "line": null,
+   "span": [
+    455,
+    472
+   ],
+   "score": 0.48,
+   "label": "unknown",
+   "why": "matches no script line (score 0.48)"
+  },
+  {
+   "i": 21,
+   "start": 69.79,
+   "end": 70.2,
+   "text": "ക്യൂ",
+   "key": "ky",
+   "line": null,
+   "span": [
+    391,
+    393
+   ],
+   "score": 0.0,
+   "label": "filler",
+   "why": "filler / no match"
+  }
+ ]
+}

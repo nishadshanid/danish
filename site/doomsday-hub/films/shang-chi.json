@@ -1,0 +1,132 @@
+{
+ "id": "shang-chi",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Wenwu has used the Ten Rings for a thousand years. He gives them up when he falls in love with Ying Li from the hidden village of Ta Lo.",
+  "After she is killed, he picks up the rings again and trains his son Shang-Chi as an assassin. Shang-Chi runs away to San Francisco.",
+  "Years later the Ten Rings attack him on a bus. He and his friend Katy head to Macau to find his sister Xialing.",
+  "Wenwu believes his wife is alive, trapped behind a gate in Ta Lo, and wants to break it open.",
+  "The voice he hears is really the Dweller-in-Darkness. As it escapes, Wenwu gives his son the rings before he dies, and Shang-Chi and the Great Protector dragon defeat it.",
+  "After the credits, Wong, Bruce Banner and Captain Marvel find the rings are sending out a signal."
+ ],
+ "matters": "The rings' mystery signal hasn't been explained yet, and Simu Liu's Shang-Chi is in the Avengers: Doomsday cast.",
+ "quiz": [
+  {
+   "q": "What's Shang-Chi's job at the start?",
+   "o": [
+    "Chef",
+    "Valet driver",
+    "Taxi driver",
+    "Martial arts teacher"
+   ],
+   "a": 1,
+   "why": "He parks cars in San Francisco with Katy."
+  },
+  {
+   "q": "What's his father's name?",
+   "o": [
+    "Wenwu",
+    "Xu Wen",
+    "Mandarin Li",
+    "Razor Fist"
+   ],
+   "a": 0,
+   "why": "Also known by many other names over a thousand years."
+  },
+  {
+   "q": "What's the hidden village called?",
+   "o": [
+    "K'un-Lun",
+    "Ta Lo",
+    "Kamar-Taj",
+    "Talokan"
+   ],
+   "a": 1,
+   "why": "Home of mythical creatures and his mother's people."
+  },
+  {
+   "q": "What's really behind the gate?",
+   "o": [
+    "Shang-Chi's mother",
+    "The Dweller-in-Darkness",
+    "A dragon",
+    "The Mandarin"
+   ],
+   "a": 1,
+   "why": "A soul-eating creature that tricked Wenwu."
+  },
+  {
+   "q": "Who studies the rings after the credits?",
+   "o": [
+    "Wong, Bruce and Carol",
+    "Fury and Hill",
+    "Strange and Wong",
+    "Shuri and Okoye"
+   ],
+   "a": 0,
+   "why": "The rings send out a signal to somewhere."
+  }
+ ],
+ "games": [
+  {
+   "type": "match",
+   "title": "Who's who?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Katy",
+     "Shang-Chi's best friend"
+    ],
+    [
+     "Xialing",
+     "Runs a fight club in Macau"
+    ],
+    [
+     "Wong",
+     "Fights Abomination in a cage"
+    ],
+    [
+     "Trevor Slattery",
+     "The fake Mandarin"
+    ],
+    [
+     "Morris",
+     "A faceless winged creature"
+    ],
+    [
+     "Razor Fist",
+     "Has a blade for an arm"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "The bus fight in San Francisco"
+    },
+    {
+     "label": "The Macau fight club"
+    },
+    {
+     "label": "Wenwu's compound"
+    },
+    {
+     "label": "Arriving in Ta Lo"
+    },
+    {
+     "label": "The Dweller escapes"
+    },
+    {
+     "label": "Shang-Chi gets the rings"
+    }
+   ]
+  }
+ ]
+}

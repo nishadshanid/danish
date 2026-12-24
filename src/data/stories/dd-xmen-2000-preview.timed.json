@@ -1,0 +1,1561 @@
+{
+ "id": "dd-xmen-2000-preview",
+ "seriesTitle": "DOOMSDAY COUNTDOWN",
+ "title": "X-Men (2000) — Full Movie Recap",
+ "theme": "doomsday",
+ "series": {
+  "name": "doomsday",
+  "day": 30,
+  "tag": "EP 01 · X-MEN (2000) · PHASE 1"
+ },
+ "transitionSec": 0.4,
+ "shots": [
+  {
+   "scene": "rcHook",
+   "durationSec": 5.0,
+   "props": {
+    "media": "intro/poster-avengers.jpg",
+    "label": "THE AVENGERS",
+    "sub": "2012",
+    "en": "Superheroes = Avengers?",
+    "hl": [
+     "Avengers"
+    ],
+    "askAt": 2.6
+   },
+   "narration": "സൂപ്പർഹീറോകൾ എന്ന് കേൾക്കുമ്പോൾ ആദ്യം മനസ്സിലേക്ക് വരുന്നത് Avengers ആയിരിക്കും."
+  },
+  {
+   "scene": "rcRewind",
+   "durationSec": 8.0,
+   "props": {
+    "from": 2008,
+    "to": 2000,
+    "posters": [
+     "intro/poster-ironman.jpg",
+     "intro/poster-avengers.jpg",
+     "intro/poster-endgame.jpg"
+    ],
+    "en": "Years before the MCU",
+    "hl": [
+     "before"
+    ],
+    "startAt": 1.6,
+    "endAt": 4.6
+   },
+   "narration": "പക്ഷേ MCU വരുന്നതിനും ഒരുപാട് വർഷങ്ങൾക്ക് മുൻപേ, സൂപ്പർഹീറോകളുടെ ഒരു വേറിട്ട ലോകം സിനിമയിൽ അവതരിപ്പിച്ച ഒരു ടീം ഉണ്ടായിരുന്നു.",
+   "transition": "smoke"
+  },
+  {
+   "scene": "rcFilmTitle",
+   "durationSec": 2.8,
+   "props": {
+    "title": "X-MEN",
+    "media": "intro/list-01.jpg",
+    "tag": "2000",
+    "slamAt": 0.6
+   },
+   "narration": "അതാണ് X-MEN!",
+   "transition": "flash"
+  },
+  {
+   "scene": "rcEpisode",
+   "durationSec": 3.6,
+   "props": {
+    "n": 1,
+    "kind": "FULL MOVIE RECAP",
+    "en": "How it begins",
+    "ml": "കഥ തുടങ്ങുന്നത് ഇങ്ങനെ",
+    "hl": [
+     "begins"
+    ]
+   },
+   "narration": "അപ്പോൾ എങ്ങനെയാണ് ഈ കഥ തുടങ്ങുന്നത്?",
+   "transition": "shutter"
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 6.0,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/camp",
+      "label": "THE OPENING",
+      "en": "Poland · 1944",
+      "hl": [
+       "1944"
+      ]
+     }
+    ],
+    "year": {
+     "from": 2000,
+     "to": 1944,
+     "at": 0.7,
+     "len": 1.8
+    },
+    "capAt": 2.7,
+    "seed": 31
+   },
+   "narration": "2000-ൽ പുറത്തിറങ്ങിയ X-Men സിനിമ തുടങ്ങുന്നത് രണ്ടാം ലോകമഹായുദ്ധകാലത്താണ്.",
+   "transition": "smoke"
+  },
+  {
+   "scene": "rcCharacter",
+   "durationSec": 7.0,
+   "props": {
+    "cards": [
+     {
+      "media": "xmen-2000/erik",
+      "name": "ERIK LEHNSHERR",
+      "alias": "POLAND · 1944",
+      "at": 0.2,
+      "power": "TORN FROM HIS PARENTS"
+     }
+    ],
+    "seed": 32
+   },
+   "narration": "ജർമ്മനിയിലെ ഒരു കോൺസൻട്രേഷൻ ക്യാമ്പിൽ, തന്റെ മാതാപിതാക്കളിൽ നിന്ന് വേർപെടുന്ന ഒരു കൊച്ചുകുട്ടി. അവന്റെ പേര് Erik Lehnsherr."
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 7.0,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/gate",
+      "label": "THE GATES BEND",
+      "en": "He controls metal",
+      "hl": [
+       "metal"
+      ],
+      "sfx": "glitch"
+     }
+    ],
+    "tag": "HIS POWER WAKES",
+    "capAt": 3.2,
+    "seed": 33,
+    "stick": {
+     "actors": [
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.4,
+         "x": 22,
+         "face": 1,
+         "pose": "reach"
+        },
+        {
+         "at": 1.0,
+         "x": 8,
+         "pose": "walk",
+         "dur": 2.0
+        },
+        {
+         "at": 3.0,
+         "pose": "reach"
+        },
+        {
+         "at": 3.6,
+         "pose": "hit"
+        },
+        {
+         "at": 4.6,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.5,
+         "x": 38,
+         "face": 1,
+         "pose": "reach"
+        },
+        {
+         "at": 1.0,
+         "x": 24,
+         "pose": "walk",
+         "dur": 2.0
+        },
+        {
+         "at": 3.0,
+         "pose": "reach"
+        },
+        {
+         "at": 3.8,
+         "pose": "hit"
+        },
+        {
+         "at": 4.8,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/erik",
+       "name": "ERIK",
+       "scale": 0.8,
+       "keys": [
+        {
+         "at": 0.3,
+         "x": 56,
+         "face": 1,
+         "pose": "reach2"
+        },
+        {
+         "at": 1.0,
+         "x": 42,
+         "pose": "reach2",
+         "dur": 2.0
+        },
+        {
+         "at": 5.6,
+         "pose": "kneel"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "bars",
+       "x": 72,
+       "n": 6,
+       "at": 3.0,
+       "dir": -1
+      },
+      {
+       "type": "wave",
+       "at": 3.0,
+       "x": 50,
+       "y": 0.6,
+       "r": 30,
+       "dur": 1.0
+      }
+     ],
+     "sfx": [
+      {
+       "at": 3.0,
+       "src": "swell",
+       "vol": 0.4
+      }
+     ]
+    }
+   },
+   "narration": "ദേഷ്യം കൊണ്ട് അവന്റെ ഉള്ളിലുള്ള ഒരു പ്രത്യേക ശക്തി പുറത്തുവരുന്നു. ലോഹങ്ങളെ നിയന്ത്രിക്കാനുള്ള കഴിവ്!"
+  },
+  {
+   "scene": "rcCharacter",
+   "durationSec": 6.5,
+   "props": {
+    "cards": [
+     {
+      "media": "xmen-2000/logan",
+      "name": "LOGAN",
+      "alias": "WOLVERINE",
+      "at": 1.5,
+      "pos": "24% 30%"
+     },
+     {
+      "media": "xmen-2000/rogue",
+      "name": "ROGUE",
+      "alias": "A RUNAWAY",
+      "at": 3.9
+     }
+    ],
+    "tag": "YEARS LATER",
+    "seed": 34
+   },
+   "narration": "വർഷങ്ങൾക്കുശേഷം, നമ്മൾ Wolverine എന്ന് വിളിക്കുന്ന Logan-നെയും Rogue എന്ന പെൺകുട്ടിയെയും പരിചയപ്പെടുന്നു.",
+   "transition": "shutter"
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 9.5,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/rogue-touch",
+      "label": "ONE TOUCH",
+      "en": "Absorbs memories & powers",
+      "hl": [
+       "Absorbs"
+      ]
+     },
+     {
+      "media": "xmen-2000/rogue-alone",
+      "at": 6.0,
+      "en": "So she lives alone",
+      "ml": "എല്ലാവരിൽ നിന്നും അകലെ",
+      "hl": [
+       "alone"
+      ]
+     }
+    ],
+    "seed": 35,
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/rogue",
+       "name": "ROGUE",
+       "keys": [
+        {
+         "at": 0.4,
+         "x": 34,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 1.0,
+         "pose": "reach"
+        },
+        {
+         "at": 3.1,
+         "pose": "hit"
+        },
+        {
+         "at": 4.3,
+         "pose": "stand"
+        },
+        {
+         "at": 6.0,
+         "x": 50,
+         "pose": "walk",
+         "dur": 0.9
+        },
+        {
+         "at": 7.0,
+         "pose": "sad"
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.6,
+         "x": 58,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 1.5,
+         "pose": "hit",
+         "tone": "alert"
+        },
+        {
+         "at": 2.8,
+         "pose": "fall",
+         "dur": 0.45
+        },
+        {
+         "at": 5.2,
+         "o": 0,
+         "dur": 0.5
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 6.0,
+         "x": 24,
+         "face": 1,
+         "pose": "stand",
+         "o": 0.75
+        },
+        {
+         "at": 6.9,
+         "x": 5,
+         "face": -1,
+         "pose": "walk",
+         "dur": 1.7
+        },
+        {
+         "at": 8.6,
+         "o": 0.35
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 6.1,
+         "x": 76,
+         "face": -1,
+         "pose": "stand",
+         "o": 0.75
+        },
+        {
+         "at": 7.0,
+         "x": 95,
+         "face": 1,
+         "pose": "walk",
+         "dur": 1.7
+        },
+        {
+         "at": 8.7,
+         "o": 0.35
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "drain",
+       "at": 1.3,
+       "dur": 1.7,
+       "from": [
+        55,
+        0.62
+       ],
+       "to": [
+        44,
+        0.62
+       ],
+       "tone": "alert"
+      }
+     ],
+     "sfx": [
+      {
+       "at": 1.3,
+       "src": "glitch",
+       "vol": 0.3
+      },
+      {
+       "at": 2.8,
+       "src": "drop",
+       "vol": 0.35
+      }
+     ]
+    }
+   },
+   "narration": "മറ്റുള്ളവരുടെ ഓർമ്മകളും കഴിവുകളും സ്പർശനത്തിലൂടെ ആഗിരണം ചെയ്യാൻ കഴിയുന്ന Rogue, സ്വന്തം ശക്തി കാരണം എല്ലാവരിൽ നിന്നും അകന്നാണ് ജീവിക്കുന്നത്."
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 4.2,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/logan-rogue",
+      "label": "LOGAN MEETS ROGUE",
+      "en": "Two outsiders",
+      "hl": [
+       "outsiders"
+      ]
+     }
+    ],
+    "seed": 36,
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/rogue",
+       "name": "ROGUE",
+       "keys": [
+        {
+         "at": 0.3,
+         "x": 66,
+         "face": -1,
+         "pose": "kneel"
+        },
+        {
+         "at": 2.5,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/logan",
+       "name": "LOGAN",
+       "keys": [
+        {
+         "at": 0.4,
+         "x": 8,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 0.6,
+         "x": 40,
+         "pose": "walk",
+         "dur": 1.4
+        },
+        {
+         "at": 2.1,
+         "pose": "reach"
+        }
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "at": 2.1,
+       "src": "click",
+       "vol": 0.3
+      }
+     ]
+    }
+   },
+   "narration": "അങ്ങനെയിരിക്കെയാണ് Wolverine അവളുടെ ജീവിതത്തിലേക്ക് വരുന്നത്.",
+   "transition": "smoke"
+  },
+  {
+   "scene": "rcCharacter",
+   "durationSec": 4.8,
+   "props": {
+    "cards": [
+     {
+      "media": "xmen-2000/xavier",
+      "name": "CHARLES XAVIER",
+      "alias": "PROFESSOR X",
+      "pos": "72% 30%",
+      "at": 0.2
+     }
+    ],
+    "seed": 37
+   },
+   "narration": "പക്ഷേ ഇവരുടെ ജീവിതം മാറ്റിമറിക്കുന്നത് Professor Charles Xavier ആണ്.",
+   "transition": "flash"
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 6.8,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/school",
+      "label": "XAVIER'S SCHOOL",
+      "en": "A school for mutants",
+      "hl": [
+       "mutants"
+      ]
+     }
+    ],
+    "capAt": 4.7,
+    "seed": 38,
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/xavier",
+       "name": "XAVIER",
+       "gear": "chair",
+       "keys": [
+        {
+         "at": 0.3,
+         "x": 13,
+         "face": 1,
+         "pose": "sit"
+        },
+        {
+         "at": 1.2,
+         "pose": "sitWave"
+        },
+        {
+         "at": 3.2,
+         "pose": "sitReach"
+        },
+        {
+         "at": 5.4,
+         "pose": "sit"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/logan",
+       "name": "LOGAN",
+       "keys": [
+        {
+         "at": 0.5,
+         "x": 38,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 3.2,
+         "x": 88,
+         "face": 1,
+         "pose": "walk",
+         "dur": 1.6
+        },
+        {
+         "at": 4.6,
+         "o": 0,
+         "dur": 0.3
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/rogue",
+       "name": "ROGUE",
+       "keys": [
+        {
+         "at": 0.6,
+         "x": 61,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 3.0,
+         "x": 88,
+         "face": 1,
+         "pose": "walk",
+         "dur": 1.2
+        },
+        {
+         "at": 4.0,
+         "o": 0,
+         "dur": 0.3
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "door",
+       "x": 88,
+       "w": 16,
+       "top": 1.4
+      },
+      {
+       "type": "wave",
+       "at": 4.5,
+       "x": 88,
+       "y": 0.7,
+       "r": 22,
+       "dur": 0.8
+      }
+     ],
+     "sfx": [
+      {
+       "at": 4.4,
+       "src": "swell",
+       "vol": 0.3
+      }
+     ]
+    }
+   },
+   "narration": "മ്യൂട്ടന്റുകൾക്ക് വേണ്ടി ഒരു സ്കൂൾ നടത്തുന്ന Xavier, Wolverine-നെയും Rogue-നെയും തന്റെ ലോകത്തേക്ക് കൊണ്ടുവരുന്നു."
+  },
+  {
+   "scene": "rcRoster",
+   "durationSec": 6.5,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/cyclops",
+      "name": "CYCLOPS",
+      "power": "OPTIC BLASTS"
+     },
+     {
+      "media": "xmen-2000/jean",
+      "name": "JEAN GREY",
+      "power": "TELEKINESIS"
+     },
+     {
+      "media": "xmen-2000/storm",
+      "name": "STORM",
+      "power": "CONTROLS WEATHER"
+     }
+    ],
+    "beatTimes": [
+     1.6,
+     2.9,
+     4.1
+    ],
+    "tag": "THE X-MEN"
+   },
+   "narration": "ഇവിടെവെച്ചാണ് നമ്മൾ Cyclops, Jean Grey, Storm തുടങ്ങിയ X-Men അംഗങ്ങളെയും പരിചയപ്പെടുന്നത്.",
+   "transition": "shutter"
+  },
+  {
+   "scene": "rcVersus",
+   "durationSec": 3.6,
+   "props": {
+    "phase": 0,
+    "left": {
+     "media": "xmen-2000/xavier",
+     "name": "PROFESSOR X",
+     "belief": "Humans & mutants together",
+     "hl": [
+      "together"
+     ],
+     "pos": "72% 30%"
+    },
+    "right": {
+     "media": "xmen-2000/magneto",
+     "name": "MAGNETO",
+     "belief": "Never in peace",
+     "hl": [
+      "Never"
+     ],
+     "pos": "40% 30%"
+    },
+    "en": "Two beliefs",
+    "hl": [
+     "beliefs"
+    ],
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/xavier",
+       "name": "XAVIER",
+       "gear": "chair",
+       "keys": [
+        {
+         "at": 0.35,
+         "x": 27,
+         "face": 1,
+         "pose": "sit"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/magneto",
+       "name": "MAGNETO",
+       "gear": "cape",
+       "tone": "alert",
+       "keys": [
+        {
+         "at": 0.6,
+         "x": 73,
+         "face": -1,
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "crack",
+       "x": 50,
+       "at": 1.0
+      }
+     ]
+    }
+   },
+   "narration": "എന്നാൽ എല്ലാവരും മ്യൂട്ടന്റുകളെ ഒരുപോലെ കാണുന്നില്ല.",
+   "transition": "smoke"
+  },
+  {
+   "scene": "rcVersus",
+   "durationSec": 5.2,
+   "props": {
+    "phase": 1,
+    "left": {
+     "media": "xmen-2000/xavier",
+     "name": "PROFESSOR X",
+     "belief": "Humans & mutants together",
+     "hl": [
+      "together"
+     ],
+     "pos": "72% 30%"
+    },
+    "right": {
+     "media": "xmen-2000/magneto",
+     "name": "MAGNETO",
+     "belief": "Never in peace",
+     "hl": [
+      "Never"
+     ],
+     "pos": "40% 30%"
+    },
+    "stick": {
+     "at": 0,
+     "actors": [
+      {
+       "head": "xmen-2000/heads/xavier",
+       "name": "XAVIER",
+       "gear": "chair",
+       "keys": [
+        {
+         "at": 0,
+         "x": 27,
+         "face": 1,
+         "pose": "sit"
+        },
+        {
+         "at": 0.6,
+         "pose": "sitReach"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/magneto",
+       "name": "MAGNETO",
+       "gear": "cape",
+       "tone": "alert",
+       "keys": [
+        {
+         "at": 0,
+         "x": 73,
+         "face": -1,
+         "pose": "stand",
+         "o": 0.45
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "crack",
+       "x": 50,
+       "at": -1
+      },
+      {
+       "type": "wave",
+       "at": 0.9,
+       "x": 38,
+       "y": 0.6,
+       "r": 30,
+       "dur": 1.2
+      },
+      {
+       "type": "wave",
+       "at": 2.6,
+       "x": 38,
+       "y": 0.6,
+       "r": 30,
+       "dur": 1.2
+      }
+     ]
+    }
+   },
+   "narration": "Professor X മനുഷ്യരും മ്യൂട്ടന്റുകളും ഒരുമിച്ച് ജീവിക്കണമെന്നാണ് ആഗ്രഹിക്കുന്നത്."
+  },
+  {
+   "scene": "rcVersus",
+   "durationSec": 8.0,
+   "props": {
+    "phase": 2,
+    "left": {
+     "media": "xmen-2000/xavier",
+     "name": "PROFESSOR X",
+     "belief": "Humans & mutants together",
+     "hl": [
+      "together"
+     ],
+     "pos": "72% 30%"
+    },
+    "right": {
+     "media": "xmen-2000/magneto",
+     "name": "MAGNETO",
+     "belief": "Never in peace",
+     "hl": [
+      "Never"
+     ],
+     "pos": "40% 30%"
+    },
+    "link": "OLD FRIENDS",
+    "breakAt": 3.2,
+    "stick": {
+     "at": 0,
+     "actors": [
+      {
+       "head": "xmen-2000/heads/xavier",
+       "name": "XAVIER",
+       "gear": "chair",
+       "keys": [
+        {
+         "at": 0,
+         "x": 27,
+         "face": 1,
+         "pose": "sitReach",
+         "o": 0.6
+        },
+        {
+         "at": 4.4,
+         "pose": "sit"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/magneto",
+       "name": "MAGNETO",
+       "gear": "cape",
+       "tone": "alert",
+       "keys": [
+        {
+         "at": 0,
+         "x": 73,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 0.8,
+         "pose": "guard"
+        },
+        {
+         "at": 3.2,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 3.7,
+         "x": 92,
+         "pose": "walk",
+         "dur": 2.2
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "crack",
+       "x": 50,
+       "at": -1
+      },
+      {
+       "type": "impact",
+       "at": 3.2,
+       "x": 50,
+       "y": 0.6,
+       "tone": "alert"
+      }
+     ]
+    }
+   },
+   "narration": "പക്ഷേ അദ്ദേഹത്തിന്റെ പഴയ സുഹൃത്തായ Magneto, മനുഷ്യരും മ്യൂട്ടന്റുകളും ഒരിക്കലും സമാധാനത്തോടെ ജീവിക്കില്ലെന്നാണ് വിശ്വസിക്കുന്നത്."
+  },
+  {
+   "scene": "rcPlan",
+   "durationSec": 10.5,
+   "props": {
+    "steps": [
+     {
+      "media": "xmen-2000/summit",
+      "label": "WORLD LEADERS"
+     },
+     {
+      "media": "xmen-2000/machine",
+      "label": "THE MACHINE"
+     }
+    ],
+    "after": "TURNED INTO MUTANTS",
+    "tag": "MAGNETO'S PLAN",
+    "en": "Turn humans into mutants",
+    "hl": [
+     "mutants"
+    ],
+    "at2": 3.2,
+    "at3": 6.4,
+    "stick": {
+     "h": 175,
+     "at": 0.5,
+     "actors": [
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.6,
+         "x": 14,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 6.78,
+         "pose": "hit",
+         "tone": "alert"
+        },
+        {
+         "at": 7.78,
+         "pose": "armsUp"
+        },
+        {
+         "at": 8.6,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.72,
+         "x": 32,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 6.64,
+         "pose": "hit",
+         "tone": "alert"
+        },
+        {
+         "at": 7.64,
+         "pose": "armsUp"
+        },
+        {
+         "at": 8.6,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.84,
+         "x": 50,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 6.5,
+         "pose": "hit",
+         "tone": "alert"
+        },
+        {
+         "at": 7.5,
+         "pose": "armsUp"
+        },
+        {
+         "at": 8.6,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 0.96,
+         "x": 68,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 6.64,
+         "pose": "hit",
+         "tone": "alert"
+        },
+        {
+         "at": 7.64,
+         "pose": "armsUp"
+        },
+        {
+         "at": 8.6,
+         "pose": "stand"
+        }
+       ]
+      },
+      {
+       "tone": "steel",
+       "keys": [
+        {
+         "at": 1.08,
+         "x": 86,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 6.78,
+         "pose": "hit",
+         "tone": "alert"
+        },
+        {
+         "at": 7.78,
+         "pose": "armsUp"
+        },
+        {
+         "at": 8.6,
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "wave",
+       "at": 6.4,
+       "x": 50,
+       "y": 1.6,
+       "r": 62,
+       "dur": 1.2,
+       "tone": "alert"
+      }
+     ]
+    }
+   },
+   "narration": "അതുകൊണ്ട് മനുഷ്യരെ മ്യൂട്ടന്റുകളാക്കി മാറ്റാൻ കഴിയുന്ന ഒരു മെഷീൻ ഉപയോഗിച്ച് ലോകത്തിന്റെ അധികാരം മ്യൂട്ടന്റുകളുടെ കൈകളിലേക്ക് കൊണ്ടുവരാനാണ് Magneto-യുടെ പദ്ധതി.",
+   "transition": "shutter"
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 5.2,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/rogue-machine",
+      "tone": "alert",
+      "label": "THE POWER SOURCE",
+      "en": "Rogue is the key",
+      "hl": [
+       "Rogue"
+      ],
+      "pos": "78% 40%"
+     }
+    ],
+    "reticle": true,
+    "seed": 39,
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/rogue",
+       "name": "ROGUE",
+       "keys": [
+        {
+         "at": 0.4,
+         "x": 64,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 1.0,
+         "pose": "armsOut",
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/magneto",
+       "name": "MAGNETO",
+       "gear": "cape",
+       "tone": "alert",
+       "keys": [
+        {
+         "at": 0.5,
+         "x": 15,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 1.3,
+         "pose": "reach"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "machine",
+       "at": 0.8,
+       "x": 64,
+       "y": 0.66,
+       "r": 0.76,
+       "tone": "alert"
+      },
+      {
+       "type": "drain",
+       "at": 1.6,
+       "dur": 3.2,
+       "from": [
+        25,
+        0.62
+       ],
+       "to": [
+        54,
+        0.62
+       ],
+       "tone": "alert"
+      }
+     ],
+     "sfx": [
+      {
+       "at": 1.0,
+       "src": "shutter",
+       "vol": 0.35
+      }
+     ]
+    }
+   },
+   "narration": "പക്ഷേ ആ മെഷീന്റെ പരീക്ഷണത്തിൽ Rogue-നെ ഉപയോഗിക്കാനാണ് Magneto തീരുമാനിക്കുന്നത്.",
+   "transition": "smoke"
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 4.6,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/team",
+      "en": "The X-Men unite",
+      "hl": [
+       "unite"
+      ]
+     }
+    ],
+    "seed": 40,
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/logan",
+       "name": "LOGAN",
+       "gear": "claws",
+       "keys": [
+        {
+         "at": 0.5,
+         "x": -8,
+         "face": 1,
+         "pose": "run"
+        },
+        {
+         "at": 0.5,
+         "x": 13,
+         "pose": "run",
+         "dur": 0.7
+        },
+        {
+         "at": 1.9,
+         "pose": "guard"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/cyclops",
+       "name": "CYCLOPS",
+       "keys": [
+        {
+         "at": 0.8,
+         "x": -8,
+         "face": 1,
+         "pose": "run"
+        },
+        {
+         "at": 0.8,
+         "x": 38,
+         "pose": "run",
+         "dur": 0.8
+        },
+        {
+         "at": 2.0,
+         "pose": "hero"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/jean",
+       "name": "JEAN",
+       "keys": [
+        {
+         "at": 0.7,
+         "x": 108,
+         "face": -1,
+         "pose": "run"
+        },
+        {
+         "at": 0.7,
+         "x": 62,
+         "pose": "run",
+         "dur": 0.8
+        },
+        {
+         "at": 2.1,
+         "pose": "reach"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/storm",
+       "name": "STORM",
+       "keys": [
+        {
+         "at": 0.4,
+         "x": 108,
+         "face": -1,
+         "pose": "run"
+        },
+        {
+         "at": 0.4,
+         "x": 87,
+         "pose": "run",
+         "dur": 0.7
+        },
+        {
+         "at": 2.2,
+         "pose": "armsUp"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "wave",
+       "at": 2.0,
+       "x": 50,
+       "y": 0.5,
+       "r": 55,
+       "dur": 1.0
+      },
+      {
+       "type": "lightning",
+       "at": 2.3,
+       "x": 87,
+       "y": 1.4,
+       "top": 1.95
+      },
+      {
+       "type": "lightning",
+       "at": 3.1,
+       "x": 87,
+       "y": 1.4,
+       "top": 1.95
+      }
+     ],
+     "sfx": [
+      {
+       "at": 2.3,
+       "src": "glitch",
+       "vol": 0.3
+      }
+     ]
+    }
+   },
+   "narration": "അവളെ രക്ഷിക്കാനായി Wolverine-ഉം ബാക്കിയുള്ള X-Men-ഉം ഒന്നിക്കുന്നു.",
+   "transition": "flash"
+  },
+  {
+   "scene": "rcStage",
+   "durationSec": 6.2,
+   "props": {
+    "beats": [
+     {
+      "media": "xmen-2000/liberty",
+      "label": "STATUE OF LIBERTY",
+      "en": "The final fight",
+      "hl": [
+       "final"
+      ]
+     },
+     {
+      "media": "xmen-2000/statue",
+      "at": 2.5,
+      "en": "Magneto's plan",
+      "hl": [
+       "plan"
+      ],
+      "stamp": "FAILED",
+      "stampAt": 1.7
+     }
+    ],
+    "seed": 41,
+    "stick": {
+     "actors": [
+      {
+       "head": "xmen-2000/heads/cyclops",
+       "name": "CYCLOPS",
+       "keys": [
+        {
+         "at": 2.2,
+         "x": 8,
+         "face": 1,
+         "pose": "stand"
+        },
+        {
+         "at": 2.6,
+         "pose": "reach"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/logan",
+       "name": "LOGAN",
+       "gear": "claws",
+       "keys": [
+        {
+         "at": 0.3,
+         "x": 24,
+         "face": 1,
+         "pose": "guard"
+        },
+        {
+         "at": 0.6,
+         "x": 44,
+         "pose": "run",
+         "dur": 0.5
+        },
+        {
+         "at": 1.22,
+         "pose": "punch"
+        },
+        {
+         "at": 1.5,
+         "x": 31,
+         "pose": "hit",
+         "dur": 0.45
+        },
+        {
+         "at": 2.0,
+         "pose": "kneel"
+        },
+        {
+         "at": 3.3,
+         "x": 44,
+         "pose": "run",
+         "dur": 0.5
+        },
+        {
+         "at": 3.95,
+         "pose": "punch"
+        },
+        {
+         "at": 4.9,
+         "pose": "hero"
+        }
+       ]
+      },
+      {
+       "head": "xmen-2000/heads/magneto",
+       "name": "MAGNETO",
+       "gear": "cape",
+       "tone": "alert",
+       "keys": [
+        {
+         "at": 0.3,
+         "x": 67,
+         "face": -1,
+         "pose": "stand"
+        },
+        {
+         "at": 1.2,
+         "pose": "reach"
+        },
+        {
+         "at": 1.9,
+         "pose": "stand"
+        },
+        {
+         "at": 3.0,
+         "pose": "hit",
+         "x": 70,
+         "dur": 0.3
+        },
+        {
+         "at": 3.6,
+         "pose": "guard"
+        },
+        {
+         "at": 4.15,
+         "pose": "fall",
+         "x": 60,
+         "dur": 0.4
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "wave",
+       "at": 1.3,
+       "x": 56,
+       "y": 0.62,
+       "r": 24,
+       "dur": 0.6,
+       "tone": "alert"
+      },
+      {
+       "type": "impact",
+       "at": 1.45,
+       "x": 48,
+       "y": 0.7,
+       "tone": "alert"
+      },
+      {
+       "type": "beam",
+       "at": 2.85,
+       "dur": 0.45,
+       "from": [
+        15,
+        0.97
+       ],
+       "to": [
+        62,
+        0.95
+       ]
+      },
+      {
+       "type": "impact",
+       "at": 2.95,
+       "x": 65,
+       "y": 0.95,
+       "tone": "alert"
+      },
+      {
+       "type": "impact",
+       "at": 4.12,
+       "x": 58,
+       "y": 0.7
+      }
+     ],
+     "sfx": [
+      {
+       "at": 1.3,
+       "src": "whooshA",
+       "vol": 0.3
+      },
+      {
+       "at": 2.85,
+       "src": "glitch",
+       "vol": 0.4
+      },
+      {
+       "at": 4.1,
+       "src": "boom",
+       "vol": 0.4
+      }
+     ]
+    }
+   },
+   "narration": "അവസാനം Statue of Liberty-യിൽ നടക്കുന്ന പോരാട്ടത്തിൽ Magneto-യുടെ പദ്ധതി പരാജയപ്പെടുന്നു.",
+   "transition": "shutter"
+  },
+  {
+   "scene": "rcProgress",
+   "durationSec": 6.0,
+   "props": {
+    "done": 1,
+    "en": "14 more to go",
+    "ml": "ഇത് വെറുമൊരു തുടക്കം മാത്രം",
+    "hl": [
+     "14"
+    ],
+    "tickAt": 1.2
+   },
+   "narration": "പക്ഷേ ഇത് വെറുമൊരു തുടക്കം മാത്രമാണ്. മ്യൂട്ടന്റുകളുടെ ലോകത്ത് ഇനിയും ഒരുപാട് കഥകൾ പറയാനുണ്ട്.",
+   "transition": "smoke"
+  },
+  {
+   "scene": "ddSeriesCard",
+   "durationSec": 3.6,
+   "props": {
+    "chrome": false
+   },
+   "narration": "അതാണ് നമ്മുടെ Road to Doomsday!",
+   "transition": "flash"
+  },
+  {
+   "scene": "rcNext",
+   "durationSec": 8.5,
+   "props": {
+    "media": "xmen-2000/claws",
+    "title": "WOLVERINE",
+    "kind": "COMPLETE CHARACTER JOURNEY",
+    "tag": "NEXT EPISODE",
+    "titleAt": 3.4
+   },
+   "narration": "അടുത്തതായി വരുന്നത് X-Men-ന്റെ കഥയിലെ ഏറ്റവും പ്രധാനപ്പെട്ട കഥാപാത്രങ്ങളിൽ ഒരാളായ Wolverine-ന്റെ complete character journey!",
+   "transition": "shutter"
+  }
+ ],
+ "audio": {
+  "bgm": "audio/bgm-dd-xmen-2000.wav",
+  "bgmVolume": 0.42,
+  "sfx": {
+   "volume": 0.45
+  }
+ }
+}

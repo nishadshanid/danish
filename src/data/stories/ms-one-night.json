@@ -1,0 +1,808 @@
+{
+ "id": "ms-one-night",
+ "seriesTitle": "Movies & Series Suggestions",
+ "title": "One-night movies: AK vs AK + Maanagaram",
+ "transitionSec": 0.3,
+ "transition": "fade",
+ "platform": "youtube",
+ "theme": "movies",
+ "season": "plain",
+ "shots": [
+  {
+   "scene": "msClip",
+   "durationSec": 6.0,
+   "narration": "Oratte rathri kondu katha parayunna cinemakal ishtamano? Oru rathriyil complete story nadakkunna type of cinemakal.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/m-aerial.mp4",
+      "at": 0,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-street.mp4",
+      "at": 2.9,
+      "rate": 0.522,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-road.mp4",
+      "at": 4.58,
+      "rate": 0.522,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-windshield.mp4",
+      "at": 5.87,
+      "rate": 0.522,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.6,
+      "until": 2.85,
+      "text": "One night."
+     },
+     {
+      "at": 2.95,
+      "text": "One night. One complete story."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 2.9,
+   "narration": "Anganathe randu cinemakal aanu nammal innu nokkan ponathu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/ak-uniform2.mp4",
+      "at": 0,
+      "rate": 0.644,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-pray.mp4",
+      "at": 0.98,
+      "rate": 0.644,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.3,
+      "text": "2 movies. 1 night each."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 5.8,
+   "narration": "First one aanu AK vs AK. Anil Kapoor-um Anurag Kashyap-um swantham peril abhinayicha cinema aanu ithu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/ak-argue.mp4",
+      "at": 0,
+      "rate": 0.819,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-stage.mp4",
+      "at": 2.19,
+      "rate": 0.819,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "poster": {
+     "src": "movies/one-night/ak-vs-ak.jpg",
+     "at": 0.8,
+     "title": "AK vs AK",
+     "sub": "2020 · Hindi",
+     "sub2": "Anil Kapoor & Anurag Kashyap play themselves",
+     "sub2At": 1.95,
+     "tag": "MOVIE 1"
+    }
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 8.1,
+   "narration": "Ithil Anil Kapoor ettavum famous aayittulla oru superstar aanu, Bollywood superstar aanu. Anurag Kashyap ettavum famous aayittulla oru Bollywood samvidhayakanum aanu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/ak-anil-smile.mp4",
+      "at": 0,
+      "rate": 0.533,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-phone.mp4",
+      "at": 1.88,
+      "rate": 0.533,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-uniform2.mp4",
+      "at": 3.22,
+      "rate": 0.533,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-anurag-chair.mp4",
+      "at": 4.4,
+      "rate": 0.724,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.3,
+      "until": 4.3,
+      "kicker": "ANIL KAPOOR",
+      "text": "The Bollywood superstar"
+     },
+     {
+      "at": 4.45,
+      "kicker": "ANURAG KASHYAP",
+      "text": "The famous director"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 8.6,
+   "narration": "Ivar randuperum oru interview-il nadakkunna prashnavum athinappurathekku ee prashnam valare valuthayittu Anil Kapoor-nu ethire Anurag Kashyap nadathunna oru revenge-um,",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/ak-argue.mp4",
+      "at": 0,
+      "rate": 0.775,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-stage.mp4",
+      "at": 2.32,
+      "rate": 0.775,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-phone-show.mp4",
+      "at": 6.3,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-police3.mp4",
+      "at": 7.25,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.5,
+      "until": 6.2,
+      "text": "It starts with a fight at an interview"
+     },
+     {
+      "at": 6.35,
+      "text": "Then comes the revenge"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 13.3,
+   "narration": "athethanne makale thattikondu povunnathum, ee makale kandethan vendittu Anil Kapoor-nu limited time kodukkunnathum, athu vechu engane Anil Kapoor ee Anurag Kashyap-ine kalli ennathu thanne makale kandethum ennullathum, national-wide aayittu ee issue engane maarunnu ennullathum ellam kanikkunna oru kidilan cinema aanu ithu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/ak-daughter.mp4",
+      "at": 0,
+      "rate": 0.794,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-plead.mp4",
+      "at": 0.32,
+      "rate": 0.794,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-box.mp4",
+      "at": 1.32,
+      "rate": 0.794,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-phone.mp4",
+      "at": 1.8,
+      "rate": 0.794,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-street.mp4",
+      "at": 2.69,
+      "rate": 0.794,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-bookstore.mp4",
+      "at": 3.8,
+      "rate": 0.911,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-police.mp4",
+      "at": 4.12,
+      "rate": 0.911,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-anurag-yell.mp4",
+      "at": 6.23,
+      "rate": 0.911,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-police2.mp4",
+      "at": 7.84,
+      "rate": 0.911,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-crowd.mp4",
+      "at": 8.8,
+      "rate": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-crowd2.mp4",
+      "at": 10.97,
+      "rate": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-crowd3.mp4",
+      "at": 11.32,
+      "rate": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-filming.mp4",
+      "at": 11.76,
+      "rate": 0.5,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.3,
+      "until": 3.7,
+      "text": "His daughter is kidnapped"
+     },
+     {
+      "at": 3.85,
+      "until": 8.7,
+      "text": "Limited time to find her"
+     },
+     {
+      "at": 8.85,
+      "text": "And the whole country is watching"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 10.5,
+   "narration": "Ithu completely fictional story aanu, pakshe namukku kanumpol ithu real aayittu nadanna oru story aanennu vare namukku thonni povum. Athrakku oru interesting cinematic experience aanu ee cinema. Kanathavar undenkil theerchayayum kandu nokkuka.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/ak-anurag-chair2.mp4",
+      "at": 0,
+      "rate": 0.655,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-anil-smile.mp4",
+      "at": 1.28,
+      "rate": 0.655,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-anurag-chair.mp4",
+      "at": 2.81,
+      "rate": 0.655,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-uniform2.mp4",
+      "at": 7.14,
+      "rate": 0.655,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-stage.mp4",
+      "at": 8.1,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.4,
+      "until": 2.6,
+      "text": "100% fiction."
+     },
+     {
+      "at": 2.7,
+      "until": 8.0,
+      "text": "100% fiction. But it feels real."
+     }
+    ],
+    "poster": {
+     "src": "movies/one-night/ak-vs-ak.jpg",
+     "at": 8.15,
+     "title": "AK vs AK",
+     "sub": "Must watch",
+     "tag": "MOVIE 1"
+    }
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 8.6,
+   "narration": "Aduthathanu Maanagaram. Ithu almost ellavarum kanda movie aayirikkum. Kanathavar undenkil theerchayayum kandu nokkuka. Lokesh Kanagaraj-inte first directorial debut aanu ithu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/m-smoke.mp4",
+      "at": 0,
+      "rate": 0.597,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-aerial2.mp4",
+      "at": 2.59,
+      "rate": 0.597,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-office.mp4",
+      "at": 3.22,
+      "rate": 0.597,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-sri-sit.mp4",
+      "at": 5.04,
+      "rate": 0.597,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-pray.mp4",
+      "at": 6.86,
+      "rate": 0.597,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "poster": {
+     "src": "movies/one-night/maanagaram.jpg",
+     "at": 0.55,
+     "title": "Maanagaram",
+     "sub": "2017 · Tamil",
+     "sub2": "Lokesh Kanagaraj's debut film",
+     "sub2At": 5.3,
+     "tag": "MOVIE 2"
+    }
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 11.6,
+   "narration": "Chennai city-il nadakkunna kure characters-inte story aanu ee cinema parayunnathu. Athayathu oru joli anweshichittu city-il ethunna oral, athupole local aayittulla oru gangster, pinne oru cab driver, pinne kure normal aayittulla manushyamar,",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/m-aerial.mp4",
+      "at": 0,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-road.mp4",
+      "at": 3.28,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-office.mp4",
+      "at": 3.95,
+      "rate": 0.82,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-sri-sit.mp4",
+      "at": 5.28,
+      "rate": 0.82,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-gangclose.mp4",
+      "at": 6.6,
+      "rate": 0.659,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-boss.mp4",
+      "at": 7.17,
+      "rate": 0.659,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-gangphone.mp4",
+      "at": 7.69,
+      "rate": 0.659,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-taxi-driver.mp4",
+      "at": 8.45,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-cab.mp4",
+      "at": 8.8,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-pray.mp4",
+      "at": 9.75,
+      "rate": 0.616,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 0.3,
+      "until": 3.85,
+      "kicker": "CHENNAI",
+      "text": "One city. Many lives."
+     },
+     {
+      "at": 4.0,
+      "until": 6.5,
+      "text": "A man looking for a job"
+     },
+     {
+      "at": 6.65,
+      "until": 8.35,
+      "text": "A local gangster"
+     },
+     {
+      "at": 8.5,
+      "until": 9.65,
+      "text": "A cab driver"
+     },
+     {
+      "at": 9.8,
+      "text": "And ordinary people"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 8.0,
+   "narration": "ivarude ellam jeevithangal thammil oru bandhavum illatha reethiyil avatharippichittu avasanam thammil enthenkilum okke oru bandhangal, connections konduvarunna oru movie aanu ithu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/m-cab.mp4",
+      "at": 0,
+      "rate": 0.704,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-sundeep2.mp4",
+      "at": 2.25,
+      "rate": 0.704,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-taxi-driver.mp4",
+      "at": 3.27,
+      "rate": 0.704,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-van.mp4",
+      "at": 4.1,
+      "rate": 0.666,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-road.mp4",
+      "at": 7.42,
+      "rate": 0.666,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 1.0,
+      "until": 4.0,
+      "text": "Strangers at first"
+     },
+     {
+      "at": 4.15,
+      "text": "All connected by the end"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 9.7,
+   "narration": "Ithil orupadu events nadakkunnundu, kidnapping aayittum, unexpected aayittulla encounters aayittum, angane oro sambhavavum adutha sambhavathilekku nayichu aa katha oru valiya oru chaos aayittu maarukayanu cheyyuka.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/m-shopphone.mp4",
+      "at": 0,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-knife.mp4",
+      "at": 0.7,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-beating.mp4",
+      "at": 0.87,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-sri-held.mp4",
+      "at": 1.85,
+      "rate": 0.72,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-smoke.mp4",
+      "at": 4.4,
+      "rate": 0.837,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-gangclose.mp4",
+      "at": 6.25,
+      "rate": 0.837,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-gangphone.mp4",
+      "at": 6.7,
+      "rate": 0.837,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-windshield.mp4",
+      "at": 7.3,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-aerial.mp4",
+      "at": 7.54,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "labels": [
+     {
+      "at": 1.9,
+      "until": 4.3,
+      "text": "A kidnapping"
+     },
+     {
+      "at": 4.45,
+      "until": 7.2,
+      "text": "One event leads to the next"
+     },
+     {
+      "at": 7.35,
+      "text": "Until it is all chaos"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msClip",
+   "durationSec": 10.0,
+   "narration": "Appo ee movie kanathavar undenkil theerchayayum kandu nokkuka. Ee randu cinemakalum different aayittulla storytelling style ulla cinema aanu. Pakshe randilum oro second-ilum aduthu enthanu sambhavikkan ponathu ennulla oru curiosity ulla cinemakal aanu.",
+   "props": {
+    "cuts": [
+     {
+      "clip": "movies/one-night/m-road.mp4",
+      "at": 0,
+      "rate": 0.651,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-walk.mp4",
+      "at": 1.03,
+      "rate": 0.651,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-aerial.mp4",
+      "at": 2.25,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/ak-stage.mp4",
+      "at": 5.42,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     },
+     {
+      "clip": "movies/one-night/m-van.mp4",
+      "at": 8.4,
+      "rate": 1.0,
+      "z0": 1.0,
+      "z1": 1.05
+     }
+    ],
+    "poster": {
+     "src": "movies/one-night/maanagaram.jpg",
+     "at": 0.25,
+     "until": 2.3,
+     "mode": "corner"
+    },
+    "labels": [
+     {
+      "at": 0.3,
+      "until": 2.2,
+      "kicker": "MAANAGARAM",
+      "text": "Must watch"
+     }
+    ],
+    "duo": {
+     "at": 2.3,
+     "posters": [
+      "movies/one-night/ak-vs-ak.jpg",
+      "movies/one-night/maanagaram.jpg"
+     ],
+     "lines": [
+      {
+       "at": 2.5,
+       "until": 5.3,
+       "text": "Two different styles"
+      },
+      {
+       "at": 5.4,
+       "text": "Same question: what happens next?"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene": "msFollow",
+   "durationSec": 8,
+   "narration": "So, ee randu movies-um kanathavar undenkil theerchayayum kandu nokkuka. Adutha video-yil namukku veendum kanam. Athuvare follow cheythu vecholu, Danish of All Trades. Thank you.",
+   "props": {
+    "duo": {
+     "at": 0.1,
+     "until": 4.15,
+     "posters": [
+      "movies/one-night/ak-vs-ak.jpg",
+      "movies/one-night/maanagaram.jpg"
+     ],
+     "lines": [
+      {
+       "at": 0.4,
+       "text": "Watch both"
+      }
+     ]
+    },
+    "cardAt": 4.15,
+    "buttonAt": 0.35,
+    "nameAt": 1.3
+   }
+  }
+ ],
+ "audio": {
+  "bgm": "audio/bgm-ms-one-night.wav",
+  "bgmVolume": 0.9,
+  "duckDb": -10,
+  "sfx": {
+   "volume": 0.3
+  }
+ }
+}

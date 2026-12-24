@@ -1,0 +1,233 @@
+{
+ "id": "avengers",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Loki arrives on Earth through the Tesseract, steals it and takes over Hawkeye's and Selvig's minds with his sceptre.",
+  "Nick Fury brings together Iron Man, Captain America, Black Widow, Bruce Banner and Thor.",
+  "Loki lets himself get caught. On the Helicarrier the team bickers, his men attack, the Hulk breaks loose and Agent Coulson is killed.",
+  "Coulson's death finally pulls the team together.",
+  "Loki opens a portal over New York and the Chitauri army pours through. The six Avengers fight as one for the first time.",
+  "A nuclear missile is fired at the city. Tony flies it through the portal into space, Natasha closes the portal, and the Hulk deals with Loki. After the credits: Thanos."
+ ],
+ "matters": "The Avengers assemble for the first time, and Thanos shows his face. In Endgame the team comes back to this exact battle to steal the stones, and Loki escapes with the Tesseract, which kicks off the Loki series.",
+ "quiz": [
+  {
+   "q": "Whose mind does Loki take over at the start?",
+   "o": [
+    "Nick Fury's",
+    "Hawkeye's",
+    "Black Widow's",
+    "Coulson's"
+   ],
+   "a": 1,
+   "why": "Clint Barton and Dr. Selvig both fall under the sceptre."
+  },
+  {
+   "q": "Which alien army invades New York?",
+   "o": [
+    "The Skrulls",
+    "The Kree",
+    "The Chitauri",
+    "The Dark Elves"
+   ],
+   "a": 2,
+   "why": "Loki borrows them from Thanos."
+  },
+  {
+   "q": "Whose death unites the team in The Avengers (2012)?",
+   "o": [
+    "Maria Hill",
+    "Phil Coulson",
+    "Nick Fury",
+    "Selvig"
+   ],
+   "a": 1,
+   "why": "Agent Coulson, killed by Loki on the Helicarrier."
+  },
+  {
+   "q": "How does Tony stop the nuke?",
+   "o": [
+    "Shoots it down",
+    "Flies it through the portal",
+    "Hulk catches it",
+    "Thor hits it with lightning"
+   ],
+   "a": 1,
+   "why": "He carries it into space and nearly doesn't come back."
+  },
+  {
+   "q": "Who appears in the mid-credits scene?",
+   "o": [
+    "Ultron",
+    "Thanos",
+    "Red Skull",
+    "Malekith"
+   ],
+   "a": 1,
+   "why": "Thanos smiles. The rest is history."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that Avenger?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/tony-stark.webp",
+     "a": "Tony Stark"
+    },
+    {
+     "img": "films/mcu/faces/steve-rogers.webp",
+     "a": "Steve Rogers"
+    },
+    {
+     "img": "films/mcu/faces/thor.webp",
+     "a": "Thor"
+    },
+    {
+     "img": "films/mcu/faces/bruce-banner.webp",
+     "a": "Bruce Banner"
+    },
+    {
+     "img": "films/mcu/faces/natasha-romanoff.webp",
+     "a": "Natasha Romanoff"
+    },
+    {
+     "img": "films/mcu/faces/clint-barton.webp",
+     "a": "Clint Barton"
+    },
+    {
+     "img": "films/mcu/faces/loki.webp",
+     "a": "Loki"
+    },
+    {
+     "img": "films/mcu/faces/nick-fury.webp",
+     "a": "Nick Fury"
+    },
+    {
+     "img": "films/mcu/faces/phil-coulson.webp",
+     "a": "Phil Coulson"
+    }
+   ],
+   "pool": [
+    "Tony Stark",
+    "Steve Rogers",
+    "Thor",
+    "Bruce Banner",
+    "Natasha Romanoff",
+    "Clint Barton",
+    "Loki",
+    "Nick Fury",
+    "Phil Coulson",
+    "Maria Hill"
+   ]
+  },
+  {
+   "type": "said",
+   "title": "Who said it?",
+   "intro": "Read the line. Pick who says it in the film.",
+   "items": [
+    {
+     "q": "I'm always angry.",
+     "a": "Bruce Banner"
+    },
+    {
+     "q": "We have a Hulk.",
+     "a": "Tony Stark"
+    },
+    {
+     "q": "There's only one God, ma'am, and I'm pretty sure he doesn't dress like that.",
+     "a": "Steve Rogers"
+    },
+    {
+     "q": "I am burdened with glorious purpose.",
+     "a": "Loki"
+    },
+    {
+     "q": "He's adopted.",
+     "a": "Thor"
+    }
+   ],
+   "pool": [
+    "Bruce Banner",
+    "Tony Stark",
+    "Steve Rogers",
+    "Loki",
+    "Thor",
+    "Natasha Romanoff",
+    "Nick Fury",
+    "Clint Barton",
+    "Phil Coulson"
+   ],
+   "win": "Perfect. You know your lines.",
+   "lose": "Some of those lines are hard to place."
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Loki steals the Tesseract"
+    },
+    {
+     "label": "Fury gathers the team"
+    },
+    {
+     "label": "Loki is caught in Germany"
+    },
+    {
+     "label": "The Helicarrier is attacked"
+    },
+    {
+     "label": "The Chitauri invade New York"
+    },
+    {
+     "label": "Tony flies the nuke into the portal"
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "title": "Match the hero to the gear",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Thor",
+     "Mjolnir"
+    ],
+    [
+     "Captain America",
+     "The shield"
+    ],
+    [
+     "Hawkeye",
+     "Trick arrows"
+    ],
+    [
+     "Loki",
+     "The sceptre"
+    ],
+    [
+     "Nick Fury",
+     "The Helicarrier"
+    ],
+    [
+     "Iron Man",
+     "The arc reactor"
+    ]
+   ]
+  }
+ ],
+ "points": [
+  "The team assembles for the first time.",
+  "Loki and the Tesseract. Later films come back to this exact battle.",
+  "The first hint of who is really pulling the strings."
+ ],
+ "assets": []
+}

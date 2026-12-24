@@ -1,0 +1,492 @@
+{
+ "dir": "public/doomsday/cap1-long",
+ "src": "media-src/doomsday",
+ "h": 720,
+ "clips": {
+  "cap-hero": {
+   "segs": [
+    [
+     "captain-america-2011/yt-THJ1kTC6UFs.mp4",
+     120,
+     6
+    ]
+   ]
+  },
+  "brooklyn": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     0.2,
+     3.6
+    ],
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     4.0,
+     3.5
+    ]
+   ]
+  },
+  "alley": {
+   "segs": [
+    [
+     "cap-journey-1/yt-IZnVoPw-fHw.mp4",
+     61.2,
+     4.15
+    ]
+   ]
+  },
+  "recruit": {
+   "segs": [
+    [
+     "captain-america-2011/yt-JerVrbLldXw.mp4",
+     11,
+     4.2
+    ]
+   ]
+  },
+  "exam": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     16.1,
+     5.9
+    ]
+   ]
+  },
+  "rejected": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     39.0,
+     2.6
+    ],
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     52.1,
+     1.8
+    ],
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     54.0,
+     1.1
+    ]
+   ]
+  },
+  "steve-hope": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ecGB5Q_24oA.mp4",
+     26.5,
+     4.5
+    ]
+   ]
+  },
+  "erskine": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     108.6,
+     5.9
+    ]
+   ],
+   "min": 6.5
+  },
+  "lab": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     48.95,
+     5.15
+    ]
+   ]
+  },
+  "serum": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     98.5,
+     2.1
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     122.3,
+     6.7
+    ]
+   ]
+  },
+  "super-steve": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     276.0,
+     7.5
+    ]
+   ]
+  },
+  "erskine-end": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     279.6,
+     4.0
+    ]
+   ]
+  },
+  "vials": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     77.1,
+     6.9
+    ]
+   ]
+  },
+  "uso-bg": {
+   "segs": [
+    [
+     "captain-america-2011/yt-rtSrWn7eYbU.mp4",
+     15,
+     5.5
+    ]
+   ]
+  },
+  "uso": {
+   "segs": [
+    [
+     "captain-america-2011/yt-rtSrWn7eYbU.mp4",
+     26,
+     7
+    ]
+   ]
+  },
+  "uso-cap": {
+   "segs": [
+    [
+     "captain-america-2011/yt-rtSrWn7eYbU.mp4",
+     70,
+     3.5
+    ]
+   ]
+  },
+  "bucky": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ajNwoS3Nsas.mp4",
+     87.0,
+     5.3
+    ]
+   ]
+  },
+  "decides": {
+   "segs": [
+    [
+     "captain-america-2011/yt-rtSrWn7eYbU.mp4",
+     0.5,
+     4.1
+    ]
+   ]
+  },
+  "cap-shield": {
+   "segs": [
+    [
+     "captain-america-2011/yt-THJ1kTC6UFs.mp4",
+     126,
+     2.6
+    ],
+    [
+     "captain-america-2011/yt-THJ1kTC6UFs.mp4",
+     128.8,
+     2.0
+    ]
+   ]
+  },
+  "march": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ajNwoS3Nsas.mp4",
+     66.5,
+     5.5
+    ]
+   ]
+  },
+  "found-bucky": {
+   "segs": [
+    [
+     "captain-america-2011/yt-ajNwoS3Nsas.mp4",
+     95.2,
+     4.4
+    ]
+   ]
+  },
+  "hydra": {
+   "segs": [
+    [
+     "captain-america-2011/yt-W4DlMggBPvc.mp4",
+     89.45,
+     5.4
+    ]
+   ]
+  },
+  "hydra-base": {
+   "segs": [
+    [
+     "captain-america-2011/yt-W4DlMggBPvc.mp4",
+     80.6,
+     2.8
+    ]
+   ],
+   "min": 3.9
+  },
+  "redskull": {
+   "segs": [
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     83.3,
+     3.2
+    ],
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     89.6,
+     1.5
+    ]
+   ],
+   "crop": "3840:1600:0:280"
+  },
+  "tesseract": {
+   "segs": [
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     118.6,
+     6.0
+    ]
+   ],
+   "crop": "3840:1600:0:280"
+  },
+  "peggy": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     199.7,
+     1.8
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     208.5,
+     0.9
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     223.5,
+     1.8
+    ]
+   ],
+   "min": 6.4
+  },
+  "phillips": {
+   "segs": [
+    [
+     "captain-america-2011/yt-kGAWgItUboE.mp4",
+     54.2,
+     4.7
+    ]
+   ],
+   "min": 6.4
+  },
+  "stark": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     193.0,
+     2.95
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     217.6,
+     2.4
+    ],
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     186.0,
+     0.75
+    ]
+   ],
+   "min": 6.4
+  },
+  "commandos": {
+   "segs": [
+    [
+     "captain-america-2011/yt-JerVrbLldXw.mp4",
+     122.4,
+     2.8
+    ],
+    [
+     "captain-america-2011/yt-JerVrbLldXw.mp4",
+     127.05,
+     1.05
+    ]
+   ]
+  },
+  "wreck": {
+   "segs": [
+    [
+     "captain-america-2011/yt-JerVrbLldXw.mp4",
+     143.1,
+     2.8
+    ],
+    [
+     "captain-america-2011/yt-W4DlMggBPvc.mp4",
+     107.7,
+     2.9
+    ]
+   ]
+  },
+  "train": {
+   "segs": [
+    [
+     "captain-america-2011/yt-THJ1kTC6UFs.mp4",
+     130.8,
+     5.1
+    ]
+   ]
+  },
+  "steve-grief": {
+   "segs": [
+    [
+     "captain-america-2011/yt-THJ1kTC6UFs.mp4",
+     157.75,
+     5.75
+    ]
+   ]
+  },
+  "board-plane": {
+   "segs": [
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     63.8,
+     2.1
+    ],
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     72.7,
+     1.9
+    ]
+   ],
+   "crop": "3840:1600:0:280"
+  },
+  "skull-tess": {
+   "segs": [
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     139.95,
+     6.25
+    ]
+   ],
+   "crop": "3840:1600:0:280"
+  },
+  "skull-gone": {
+   "segs": [
+    [
+     "captain-america-2011/yt-1iDIXDgXyXY.mp4",
+     146.2,
+     7.3
+    ]
+   ],
+   "crop": "3840:1600:0:280"
+  },
+  "plane-arctic": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     37.2,
+     7.4
+    ]
+   ]
+  },
+  "steve-pilot": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     29.0,
+     4.0
+    ]
+   ]
+  },
+  "peggy-radio": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     18.7,
+     7.7
+    ]
+   ]
+  },
+  "crash": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     154.3,
+     8.2
+    ]
+   ]
+  },
+  "peggy-cry": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     128.4,
+     8.0
+    ]
+   ]
+  },
+  "ice-found": {
+   "segs": [
+    [
+     "captain-america-2011/yt-21WaGYBlb9M.mp4",
+     60.5,
+     5.5
+    ]
+   ]
+  },
+  "wakes": {
+   "segs": [
+    [
+     "captain-america-2011/yt-gZa82Xz1nys.mp4",
+     0.3,
+     7.7
+    ]
+   ]
+  },
+  "fury": {
+   "segs": [
+    [
+     "captain-america-2011/yt-gZa82Xz1nys.mp4",
+     162.4,
+     3.3
+    ],
+    [
+     "captain-america-2011/yt-gZa82Xz1nys.mp4",
+     165.9,
+     4.3
+    ]
+   ]
+  },
+  "avengers": {
+   "segs": [
+    [
+     "captain-america-2011/yt-eOrNdBpGMv8.mp4",
+     71.6,
+     7.9
+    ]
+   ]
+  },
+  "stamp": {
+   "segs": [
+    [
+     "captain-america-2011/yt-JerVrbLldXw.mp4",
+     13.0,
+     2.2
+    ]
+   ]
+  }
+ }
+}

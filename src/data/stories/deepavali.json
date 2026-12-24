@@ -1,0 +1,362 @@
+{
+  "id": "deepavali",
+  "seriesTitle": "Festivals Explained",
+  "title": "എന്തുകൊണ്ടാണ് നമ്മൾ ദീപാവലി ആഘോഷിക്കുന്നത്?",
+  "transitionSec": 0.25,
+  "transition": "whip",
+  "grade": {
+    "warm": 0.6,
+    "leak": 0.35,
+    "vignette": 0.6
+  },
+  "audio": {
+    "narration": "audio/narration-deepavali.wav",
+    "bgm": "audio/bgm-deepavali.wav",
+    "bgmVolume": 0.65,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.4
+    }
+  },
+  "shots": [
+    {
+      "scene": "diyaHook",
+      "durationSec": 4,
+      "props": {
+        "lightAt": 0.45,
+        "qAt": 1.3
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "എന്തുകൊണ്ടാണ് ദീപാവലി?",
+          "en": "Why Diwali?"
+        }
+      ],
+      "narration": "എന്തുകൊണ്ടാണ് നമ്മൾ ദീപാവലി ആഘോഷിക്കുന്നത്?"
+    },
+    {
+      "scene": "jackSure",
+      "durationSec": 4,
+      "props": {
+        "posterAt": 1.94,
+        "tickAt": 3.77
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "എല്ലാവരുടെയും ഉത്തരം",
+          "en": "Everyone's answer"
+        }
+      ],
+      "narration": "എല്ലാവർക്കും അറിയാവുന്ന ഉത്തരം ശ്രീരാമൻ അയോധ്യയിലേക്ക് തിരിച്ചുവന്ന ദിവസമാണ് ദീപാവലി എന്നായിരിക്കും."
+    },
+    {
+      "scene": "onlyStory",
+      "durationSec": 4,
+      "props": {
+        "qAt": 0.67,
+        "awayAt": 1.89,
+        "nokkamAt": 3.91
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "അതുമാത്രമാണോ കഥ?",
+          "en": "Is that the only story?"
+        },
+        {
+          "at": 3.81,
+          "ml": "വാ, നോക്കാം!",
+          "en": "Let's find out"
+        }
+      ],
+      "narration": "പക്ഷേ, അതുമാത്രമാണോ ദീപാവലിക്ക് പിന്നിലുള്ള കഥ?"
+    },
+    {
+      "scene": "diwaliTitle",
+      "durationSec": 4,
+      "props": {
+        "titleAt": 1.14
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ആദ്യം, എന്താണ് ദീപാവലി?",
+          "en": "First, what is Deepavali?"
+        }
+      ],
+      "narration": "ആദ്യം, എന്താണ് ദീപാവലി?"
+    },
+    {
+      "scene": "diyaRow",
+      "durationSec": 4,
+      "props": {
+        "splitAt": 0.68,
+        "niraAt": 1.1,
+        "rowAt": 1.6,
+        "sumAt": 2.89
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "വാക്കിന്റെ അർത്ഥം",
+          "en": "Meaning of the word"
+        }
+      ],
+      "narration": "ദീപങ്ങളുടെ നിര എന്നാണ് ദീപാവലി എന്ന വാക്കിന്റെ അർത്ഥം."
+    },
+    {
+      "scene": "storyBook",
+      "durationSec": 4,
+      "props": {
+        "openAt": 0.46,
+        "cardsAt": 1.59
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "പല കഥകൾ, വിശ്വാസങ്ങൾ",
+          "en": "Many stories & beliefs"
+        }
+      ],
+      "narration": "ദീപാവലിയെക്കുറിച്ച് പല കഥകളും വിശ്വാസങ്ങളുമുണ്ട്."
+    },
+    {
+      "scene": "ramayanaReveal",
+      "durationSec": 4,
+      "props": {
+        "titleAt": 1.56
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഏറ്റവും പ്രശസ്തം: രാമായണം",
+          "en": "Most famous: the Ramayana"
+        }
+      ],
+      "narration": "അതിൽ ഏറ്റവും പ്രശസ്തമായത് രാമായണവുമായി ബന്ധപ്പെട്ടതാണ്."
+    },
+    {
+      "scene": "exileBattle",
+      "durationSec": 4,
+      "props": {
+        "yearsAt": 0.36,
+        "vsAt": 2.15,
+        "arrowAt": 2.75,
+        "trioAt": 3.45,
+        "sitaAt": 4.05,
+        "lakAt": 4.9,
+        "ayoAt": 6.2
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "14 വർഷത്തെ വനവാസം",
+          "en": "14 years of exile"
+        }
+      ],
+      "narration": "14 വർഷത്തെ വനവാസം കഴിഞ്ഞ് രാവണനെ തോൽപ്പിച്ച് ശ്രീരാമൻ സീതയോടും ലക്ഷ്മണനോടുമൊപ്പം അയോധ്യയിൽ തിരിച്ചെത്തിയപ്പോൾ,"
+    },
+    {
+      "scene": "ayodhyaLights",
+      "durationSec": 4,
+      "props": {
+        "crowdAt": 1.24,
+        "homesAt": 1.81,
+        "streetsAt": 2.44,
+        "allAt": 3.08
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "അയോധ്യ ദീപങ്ങൾ തെളിയിച്ചു",
+          "en": "Ayodhya lit up with lamps"
+        }
+      ],
+      "narration": "അവരെ സ്വീകരിക്കാൻ ജനങ്ങൾ വീടുകളിലും വഴികളിലും ദീപങ്ങൾ തെളിയിച്ചു."
+    },
+    {
+      "scene": "beliefCard",
+      "durationSec": 4,
+      "props": {
+        "stampAt": 2.92
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഒരു വിശ്വാസം",
+          "en": "One belief"
+        }
+      ],
+      "narration": "അങ്ങനെയാണ് ദീപാവലി ആഘോഷം തുടങ്ങിയതെന്നാണ് ഒരു വിശ്വാസം."
+    },
+    {
+      "scene": "southMap",
+      "durationSec": 4,
+      "props": {
+        "southAt": 0.54,
+        "pinsAt": 1.56,
+        "storyAt": 3.62
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ദക്ഷിണേന്ത്യയിൽ മറ്റൊരു കഥ",
+          "en": "South India: another story"
+        }
+      ],
+      "narration": "എന്നാൽ ദക്ഷിണേന്ത്യയിലെ പല സ്ഥലങ്ങളിലും ദീപാവലി ആഘോഷിക്കുന്നത് മറ്റൊരു കഥയുമായി ബന്ധപ്പെട്ടാണ്."
+    },
+    {
+      "scene": "krishnaStory",
+      "durationSec": 4,
+      "props": {
+        "chakraAt": 0.52,
+        "lightAt": 1.77,
+        "stampAt": 2.43,
+        "chaturAt": 3.12
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "നരകാസുര വധം",
+          "en": "Krishna defeats Narakasura"
+        }
+      ],
+      "narration": "ശ്രീകൃഷ്ണൻ നരകാസുരനെ വധിച്ചതിന്റെ ഓർമ്മയ്ക്കായിട്ടാണ് അവിടെ ദീപാവലി ആഘോഷിക്കുന്നത്."
+    },
+    {
+      "scene": "lakshmiCoins",
+      "durationSec": 4,
+      "props": {
+        "wealthAt": 1.02,
+        "prosAt": 2.1,
+        "nameAt": 3.57,
+        "feetAt": 4.35
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ലക്ഷ്മി പൂജ",
+          "en": "Lakshmi: wealth & prosperity"
+        }
+      ],
+      "narration": "ഇതുകൂടാതെ, സമ്പത്തിന്റെയും ഐശ്വര്യത്തിന്റെയും ദേവതയായ ലക്ഷ്മിയെ ആരാധിക്കുന്ന ആഘോഷം കൂടിയാണ് ദീപാവലി."
+    },
+    {
+      "scene": "threeFaiths",
+      "durationSec": 4,
+      "props": {
+        "hinduAt": 0.42,
+        "jainAt": 1.43,
+        "sikhAt": 2.55,
+        "glowAt": 4.01
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഹിന്ദു · ജൈന · സിഖ്",
+          "en": "Hindu · Jain · Sikh"
+        }
+      ],
+      "narration": "ഹിന്ദു മതത്തിൽ മാത്രമല്ല, ജൈന മതത്തിലും സിഖ് മതത്തിലും ദീപാവലിക്ക് പ്രത്യേക പ്രാധാന്യമുണ്ട്."
+    },
+    {
+      "scene": "notJustParty",
+      "durationSec": 4,
+      "props": {
+        "tagAt": 1.02,
+        "crossAt": 2.43
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ചുരുക്കിപ്പറഞ്ഞാൽ",
+          "en": "In short"
+        }
+      ],
+      "narration": "ചുരുക്കിപ്പറഞ്ഞാൽ, ദീപാവലി എന്നത് വെറുമൊരു ആഘോഷമല്ല."
+    },
+    {
+      "scene": "darkToLight",
+      "durationSec": 4,
+      "props": {
+        "lightAt": 0.36,
+        "scaleAt": 3.09,
+        "tipAt": 3.7
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഇരുട്ടിൽ നിന്ന് വെളിച്ചത്തിലേക്ക്",
+          "en": "From darkness to light"
+        }
+      ],
+      "narration": "ഇരുട്ടിനെ മാറ്റി വെളിച്ചത്തിലേക്ക് വരുന്നതിന്റെയും, തിന്മയ്ക്ക് മേൽ നന്മ ജയിക്കുന്നതിന്റെയും പ്രതീകമാണ്."
+    },
+    {
+      "scene": "festivalOfLights",
+      "durationSec": 4,
+      "props": {
+        "festivalAt": 1.41,
+        "ofAt": 1.99,
+        "lightsAt": 2.35
+      },
+      "pills": [],
+      "narration": "അതുകൊണ്ടാണ് ദീപാവലിയെ Festival of Lights എന്ന് വിളിക്കുന്നത്."
+    },
+    {
+      "scene": "festivalWheel",
+      "durationSec": 4,
+      "props": {
+        "bookAt": 1.57,
+        "fastAt": 1.95,
+        "funAt": 4.16
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഓരോ ആഘോഷത്തിനും ഒരു കഥ",
+          "en": "Every festival has a story"
+        }
+      ],
+      "narration": "ഓരോ ആഘോഷത്തിനും പിന്നിൽ ഓരോ കഥകളുണ്ട്. അതറിയുമ്പോഴല്ലേ ആഘോഷങ്ങൾ കൂടുതൽ രസകരമാകുന്നത്?"
+    },
+    {
+      "scene": "commentBubbles",
+      "durationSec": 4.5,
+      "props": {
+        "pendingLine": "അപ്പോ എല്ലാവർക്കും happy deepavali, ഇനി ഏത് ആഘോഷത്തിന്റെ story ആണ് നിങ്ങൾക്ക് അറിയേണ്ടത്, comment ചെയ്യൂ"
+      },
+      "pills": [],
+      "narration": ""
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "narration": "ഇതുപോലെയുള്ള കാര്യങ്ങൾ അറിയാൻ ഫോളോ ചെയ്യൂ Danish of All Trades!",
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1560
+        },
+        {
+          "type": "caption",
+          "at": 1.3,
+          "ml": "Happy Deepavali!",
+          "en": "Danish of All Trades",
+          "y": 190
+        }
+      ]
+    }
+  ]
+}

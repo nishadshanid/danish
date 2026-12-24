@@ -1,0 +1,236 @@
+{
+ "id": "x-men",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Poland, 1944: a boy named Erik bends an iron gate with his mind when he is pulled away from his parents.",
+  "Years later, teenage Rogue runs away after her touch puts a boy in a coma. She hitches a ride with Logan, a cage fighter with metal claws.",
+  "Sabretooth attacks them. Storm and Cyclops step in and take both to Professor Xavier's school for mutants.",
+  "Senator Kelly wants every mutant registered. Magneto kidnaps him and tests a machine that forces a mutation on him, and Kelly's body falls apart.",
+  "Magneto takes Rogue: running the machine would kill him, so he plans to use her to power it instead.",
+  "On the Statue of Liberty the X-Men stop the machine. Logan passes his healing to Rogue to save her, and Magneto ends up in a plastic prison."
+ ],
+ "matters": "This is where the X-Men began on screen. Xavier, Magneto, Cyclops and Mystique from this film are all back in Avengers: Doomsday, played by the same actors.",
+ "quiz": [
+  {
+   "q": "Where does the film open?",
+   "o": [
+    "Poland, 1944",
+    "New York, 1962",
+    "Alberta, Canada",
+    "Ellis Island"
+   ],
+   "a": 0,
+   "why": "Young Erik's powers first show at a camp in Poland in 1944."
+  },
+  {
+   "q": "Who gives Rogue a ride when she runs away?",
+   "o": [
+    "Cyclops",
+    "Logan",
+    "Sabretooth",
+    "Storm"
+   ],
+   "a": 1,
+   "why": "She hides in Logan's trailer, and he lets her come along."
+  },
+  {
+   "q": "What does Magneto's machine do?",
+   "o": [
+    "Removes mutant powers",
+    "Copies Cerebro",
+    "Turns humans into mutants",
+    "Controls all metal on Earth"
+   ],
+   "a": 2,
+   "why": "He wants to mutate the world leaders at a summit off Ellis Island."
+  },
+  {
+   "q": "Why does Magneto kidnap Rogue?",
+   "o": [
+    "To make her join the Brotherhood",
+    "So she can power his machine",
+    "To get to Logan",
+    "To trade her for Senator Kelly"
+   ],
+   "a": 1,
+   "why": "Running the machine drains whoever powers it. Rogue can absorb his power and take that hit instead."
+  },
+  {
+   "q": "Which senator pushes the Mutant Registration Act?",
+   "o": [
+    "Senator Stryker",
+    "Senator Ross",
+    "Senator Trask",
+    "Senator Kelly"
+   ],
+   "a": 3,
+   "why": "Robert Kelly. Mystique later takes his place."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that mutant?",
+   "intro": "A close, blurry look. Name them before the reveal.",
+   "items": [
+    {
+     "img": "films/x-men/logan.webp",
+     "a": "Logan"
+    },
+    {
+     "img": "films/x-men/storm.webp",
+     "a": "Storm"
+    },
+    {
+     "img": "films/x-men/magneto.webp",
+     "a": "Magneto"
+    },
+    {
+     "img": "films/x-men/mystique.webp",
+     "a": "Mystique"
+    },
+    {
+     "img": "films/x-men/rogue.webp",
+     "a": "Rogue"
+    },
+    {
+     "img": "films/x-men/sabretooth.webp",
+     "a": "Sabretooth"
+    }
+   ],
+   "pool": [
+    "Logan",
+    "Storm",
+    "Magneto",
+    "Mystique",
+    "Rogue",
+    "Sabretooth",
+    "Jean Grey",
+    "Professor X",
+    "Cyclops",
+    "Toad"
+   ],
+   "win": "You know your mutants.",
+   "lose": "Some faces are harder up close."
+  },
+  {
+   "type": "match",
+   "title": "Match the power",
+   "intro": "Tap a mutant, then their power.",
+   "pairs": [
+    [
+     "Storm",
+     "Controls the weather"
+    ],
+    [
+     "Rogue",
+     "Absorbs powers by touch"
+    ],
+    [
+     "Magneto",
+     "Controls metal"
+    ],
+    [
+     "Jean Grey",
+     "Telekinesis"
+    ],
+    [
+     "Mystique",
+     "Shape-shifting"
+    ],
+    [
+     "Toad",
+     "A very long tongue"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the scenes from first to last.",
+   "items": [
+    {
+     "img": "films/x-men/camp.webp",
+     "label": "The camp"
+    },
+    {
+     "img": "films/x-men/logan-rogue.webp",
+     "label": "Rogue meets Logan"
+    },
+    {
+     "img": "films/x-men/school.webp",
+     "label": "Xavier's school"
+    },
+    {
+     "img": "films/x-men/cerebro.webp",
+     "label": "Cerebro"
+    },
+    {
+     "img": "films/x-men/liberty.webp",
+     "label": "Liberty Island"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  [
+   "public/doomsday/xmen-2000/heads/logan.png",
+   "logan.webp",
+   240
+  ],
+  [
+   "public/doomsday/xmen-2000/heads/storm.png",
+   "storm.webp",
+   240
+  ],
+  [
+   "public/doomsday/xmen-2000/heads/magneto.png",
+   "magneto.webp",
+   240
+  ],
+  [
+   "public/doomsday/xmen-2000/heads/mystique.png",
+   "mystique.webp",
+   240
+  ],
+  [
+   "public/doomsday/xmen-2000/heads/rogue.png",
+   "rogue.webp",
+   240
+  ],
+  [
+   "public/doomsday/xmen-2000/heads/sabretooth.png",
+   "sabretooth.webp",
+   240
+  ],
+  [
+   "public/doomsday/xmen-2000/camp.jpg",
+   "camp.webp",
+   480
+  ],
+  [
+   "public/doomsday/xmen-2000/logan-rogue.jpg",
+   "logan-rogue.webp",
+   480
+  ],
+  [
+   "public/doomsday/xmen-2000/school.jpg",
+   "school.webp",
+   480
+  ],
+  [
+   "public/doomsday/xmen-2000/cerebro.jpg",
+   "cerebro.webp",
+   480
+  ],
+  [
+   "public/doomsday/xmen-2000/liberty.jpg",
+   "liberty.webp",
+   480
+  ]
+ ]
+}

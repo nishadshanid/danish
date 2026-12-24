@@ -1,0 +1,176 @@
+{
+ "id": "multiverse-of-madness",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "America Chavez, a girl who can jump between universes, is chased by a monster in New York. Strange and Wong save her.",
+  "Wanda, now the Scarlet Witch and corrupted by the Darkhold, wants America's power to reach a world where her sons are real.",
+  "Wanda attacks Kamar-Taj. Strange and America escape to Earth-838.",
+  "There a council called the Illuminati judges Strange. Wanda arrives and kills them one by one.",
+  "Strange learns about incursions: when two universes collide, one can be destroyed. He sees a universe that already died that way.",
+  "America sends Wanda to her sons, who are scared of her. Wanda finally sees what she's become and destroys the Darkhold."
+ ],
+ "matters": "Incursions, universes crashing into each other, are explained here, and they're the core of the Doomsday story. Patrick Stewart's Professor X also appears in the MCU for the first time.",
+ "quiz": [
+  {
+   "q": "What's America Chavez's power?",
+   "o": [
+    "Time travel",
+    "Jumping between universes",
+    "Mind control",
+    "Super speed"
+   ],
+   "a": 1,
+   "why": "She punches open star-shaped portals."
+  },
+  {
+   "q": "Which book corrupts Wanda?",
+   "o": [
+    "The Book of Vishanti",
+    "The Darkhold",
+    "The Book of Cagliostro",
+    "The Necronomicon"
+   ],
+   "a": 1,
+   "why": "The book of the damned."
+  },
+  {
+   "q": "What's the council on Earth-838 called?",
+   "o": [
+    "The Illuminati",
+    "The Masters of the Mystic Arts",
+    "The TVA",
+    "The Cabal"
+   ],
+   "a": 0,
+   "why": "Mostly killed by Wanda in minutes."
+  },
+  {
+   "q": "Which X-Man is part of that council?",
+   "o": [
+    "Cyclops",
+    "Professor X",
+    "Beast",
+    "Magneto"
+   ],
+   "a": 1,
+   "why": "Patrick Stewart, in the yellow hover chair."
+  },
+  {
+   "q": "What's an incursion?",
+   "o": [
+    "A spell that splits time",
+    "Two universes colliding",
+    "A portal to the Dark Dimension",
+    "A Kree invasion"
+   ],
+   "a": 1,
+   "why": "And it can wipe a whole universe out."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/doctor-strange.webp",
+     "a": "Doctor Strange"
+    },
+    {
+     "img": "films/mcu/faces/wanda-maximoff.webp",
+     "a": "Wanda Maximoff"
+    },
+    {
+     "img": "films/mcu/faces/america-chavez.webp",
+     "a": "America Chavez"
+    },
+    {
+     "img": "films/mcu/faces/wong.webp",
+     "a": "Wong"
+    },
+    {
+     "img": "films/x-men/faces/professor-x.webp",
+     "a": "Professor X"
+    }
+   ],
+   "pool": [
+    "Doctor Strange",
+    "Wanda Maximoff",
+    "America Chavez",
+    "Wong",
+    "Professor X",
+    "Christine Palmer",
+    "Baron Mordo",
+    "Captain Carter",
+    "Black Bolt"
+   ]
+  },
+  {
+   "type": "match",
+   "title": "Meet the Illuminati",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Professor X",
+     "A telepath in a yellow chair"
+    ],
+    [
+     "Reed Richards",
+     "Stretches"
+    ],
+    [
+     "Black Bolt",
+     "One word can kill"
+    ],
+    [
+     "Captain Carter",
+     "Peggy with the shield"
+    ],
+    [
+     "Captain Marvel",
+     "Maria Rambeau on 838"
+    ],
+    [
+     "Mordo",
+     "Sorcerer Supreme of 838"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "America is saved in New York"
+    },
+    {
+     "label": "Wanda attacks Kamar-Taj"
+    },
+    {
+     "label": "Escape to Earth-838"
+    },
+    {
+     "label": "The Illuminati fall"
+    },
+    {
+     "label": "Strange dreamwalks"
+    },
+    {
+     "label": "Wanda destroys the Darkhold"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "Incursions, two universes crashing into each other, are explained here. They are the core of Doomsday.",
+  "Patrick Stewart's Professor X appears in the MCU for the first time.",
+  "Stay for the mid-credits scene: it sets up the trouble ahead."
+ ],
+ "assets": []
+}

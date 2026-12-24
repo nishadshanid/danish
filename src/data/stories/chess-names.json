@@ -1,0 +1,331 @@
+{
+  "id": "chess-names",
+  "seriesTitle": "Cinema × History",
+  "title": "മൂർത്തി എടുത്തത് ആനയാണോ?",
+  "transitionSec": 0.2667,
+  "transition": "whip",
+  "platform": "youtube",
+  "grade": {
+    "warm": 0.15,
+    "leak": 0.1,
+    "vignette": 0.5
+  },
+  "audio": {
+    "narration": "audio/narration-chess-names.wav",
+    "bgm": "audio/bgm-chess-names.wav",
+    "bgmVolume": 0.5,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.35
+    }
+  },
+  "shots": [
+    {
+      "scene": "chClipHook",
+      "durationSec": 4,
+      "props": {
+        "clipAt": 2.9,
+        "clipLen": 9.6,
+        "holdSec": 9.21
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ജയിലറിലെ ഈ സീൻ കണ്ടിട്ടുണ്ടോ?"
+    },
+    {
+      "scene": "chClaim",
+      "durationSec": 4,
+      "props": {
+        "at": 2.14
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതിൽ പറയുന്നത് മൂർത്തി എടുത്തത് ആന അല്ലെന്നല്ലേ."
+    },
+    {
+      "scene": "chLookClose",
+      "durationSec": 4,
+      "props": {
+        "at": 0.52,
+        "at2": 2.02
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ ഒന്ന് സൂക്ഷിച്ചുനോക്കൂ... ശരിക്കും മൂർത്തി എടുത്തത് ആനയെ തന്നെയല്ലേ?"
+    },
+    {
+      "scene": "chConfused",
+      "durationSec": 4,
+      "props": {
+        "at": 0.44
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഈ കൺഫ്യൂഷൻ നിങ്ങൾക്കുണ്ടായിട്ടുണ്ടോ?"
+    },
+    {
+      "scene": "chMistakeOrStory",
+      "durationSec": 4,
+      "props": {
+        "at": 1.07,
+        "at2": 2.37
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതൊരു സിനിമയിലെ മിസ്റ്റേക്ക് മാത്രമാണോ? അതോ ഇതിന് പിന്നിൽ വേറെ എന്തെങ്കിലും കഥയുണ്ടോ?"
+    },
+    {
+      "scene": "chBoardIntro",
+      "durationSec": 4,
+      "props": {
+        "at": 0.36,
+        "at2": 1.31
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമുക്ക് നോക്കാം! ആദ്യം മലയാളത്തിലെ ചെസ്സ് പദങ്ങൾ നോക്കാം."
+    },
+    {
+      "scene": "chNames",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.7,
+          2.4,
+          3.94,
+          5.74
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമ്മൾ Queen-നെ മന്ത്രി എന്നും Bishop-നെ ആന എന്നും Knight-നെ കുതിര എന്നും Rook-നെ തേര് എന്നുമാണ് വിളിക്കുന്നത്."
+    },
+    {
+      "scene": "chTamil",
+      "durationSec": 4,
+      "props": {
+        "at": 0.7,
+        "at2": 3.45
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ തമിഴിലെ ചില പരമ്പരാഗത ചെസ്സ് പദാവലികളിൽ ഇതിന് വ്യത്യസ്തമായ പേരുകളാണ് ഉപയോഗിക്കുന്നത്."
+    },
+    {
+      "scene": "chTagSwap",
+      "durationSec": 4,
+      "props": {
+        "v": "tamil",
+        "ats": [
+          1.03,
+          3.08
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അവിടെ Rook-നെ യാനൈക്കായ് എന്നും Bishop-നെ രഥക്കായ് എന്നുമാണ് വിളിക്കുന്നത്."
+    },
+    {
+      "scene": "chTagSwap",
+      "durationSec": 4,
+      "props": {
+        "v": "other",
+        "ats": [
+          2.17,
+          3.77
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "എന്നാൽ മറ്റു ചില ഇടത്ത് Rook-നെ യാന എന്നും Bishop-നെ മന്ത്രി എന്നും വിളിക്കുന്നതായി കാണുന്നുണ്ട്."
+    },
+    {
+      "scene": "chManyNames",
+      "durationSec": 4,
+      "props": {
+        "at": 0.77
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അപ്പോൾ ഒരേ കരുവിന് തന്നെ വ്യത്യസ്ത ഭാഷകളിൽ വ്യത്യസ്ത പേരുകൾ!"
+    },
+    {
+      "scene": "chRewind",
+      "durationSec": 4,
+      "props": {
+        "at": 2.02
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതിന്റെ പിന്നിലുള്ള ചരിത്രം അറിയണമെങ്കിൽ നമുക്ക് കുറച്ചുകൂടി പുറകിലേക്ക് പോകണം."
+    },
+    {
+      "scene": "chChaturanga",
+      "durationSec": 4,
+      "props": {
+        "at": 0.41,
+        "at2": 2.36
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇന്ത്യയിൽ ചെസ്സിന്റെ ആദ്യകാല രൂപങ്ങളിലൊന്നായിരുന്നു ചതുരംഗം."
+    },
+    {
+      "scene": "chWordSplit",
+      "durationSec": 4,
+      "props": {
+        "at": 1.25,
+        "at2": 2.1
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ചതുരംഗം എന്ന വാക്കിന്റെ അർത്ഥം തന്നെ സൈന്യത്തിന്റെ നാല് വിഭാഗങ്ങൾ എന്നാണ്."
+    },
+    {
+      "scene": "chArmy",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.36,
+          1.12,
+          1.84,
+          2.62
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ആനപ്പട, കുതിരപ്പട, രഥങ്ങൾ, കാലാൾപ്പട."
+    },
+    {
+      "scene": "chArmyToPieces",
+      "durationSec": 4,
+      "props": {
+        "at": 1.15
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇവയെ പ്രതിനിധീകരിക്കുന്ന കരുക്കളായിരുന്നു അന്നത്തെ കളിയിലുണ്ടായിരുന്നത്."
+    },
+    {
+      "scene": "chSpread",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.47,
+          1.67,
+          3.07,
+          3.92
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "കാലക്രമേണ ഈ കളി പേർഷ്യയിലേക്കും പിന്നീട് ലോകത്തിന്റെ വിവിധ ഭാഗങ്ങളിലേക്കും വ്യാപിച്ചു."
+    },
+    {
+      "scene": "chChanges",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          1.47,
+          2.77,
+          3.47
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതോടൊപ്പം കളിയുടെ നിയമങ്ങളിലും കരുക്കളുടെ രൂപത്തിലും പേരുകളിലും മാറ്റങ്ങൾ വന്നു."
+    },
+    {
+      "scene": "chAncestor",
+      "durationSec": 4,
+      "props": {
+        "v": "bishop",
+        "at": 0.72,
+        "at2": 2.57
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇന്നത്തെ Bishop-ന്റെ ചരിത്രപരമായ മുൻഗാമിയായിരുന്നു ആന."
+    },
+    {
+      "scene": "chAncestor",
+      "durationSec": 4,
+      "props": {
+        "v": "rook",
+        "at": 0.82,
+        "at2": 1.72
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതുപോലെ Rook-ന്റെ മുൻഗാമി രഥവും."
+    },
+    {
+      "scene": "chShuffle",
+      "durationSec": 4,
+      "props": {
+        "at": 1.06
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ വിവിധ ഭാഷകളിലും പ്രാദേശിക ചെസ്സ് പാരമ്പര്യങ്ങളിലും ഈ പേരുകൾ വ്യത്യസ്തമായി ഉപയോഗിക്കപ്പെട്ടു."
+    },
+    {
+      "scene": "chVerdict",
+      "durationSec": 4,
+      "props": {
+        "at": 1.79,
+        "at2": 2.69
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അപ്പോൾ ജയിലറിലെ ആ സീൻ ഒരു മിസ്റ്റേക്ക് ആണെന്ന് പെട്ടെന്ന് പറയാൻ പറ്റില്ല!"
+    },
+    {
+      "scene": "chTwoTags",
+      "durationSec": 4,
+      "props": {
+        "at": 0.88,
+        "at2": 2.28
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ചിലപ്പോൾ നമുക്ക് പരിചയമുള്ള പേരുകളേക്കാൾ വ്യത്യസ്തമായ പേരുകളായിരിക്കാം അവിടെ ഉപയോഗിക്കുന്നത്."
+    },
+    {
+      "scene": "chComment",
+      "durationSec": 4,
+      "props": {
+        "at": 0.36,
+        "at2": 1.26
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി പറയൂ... നിങ്ങൾ ചെസ്സ് കളിക്കുമ്പോൾ ഞാൻ പറഞ്ഞ പോലെ തന്നെ ആണോ pieces-നെ വിളിക്കുന്നത്?"
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1380
+        },
+        {
+          "type": "caption",
+          "at": 0.4,
+          "ml": "പുതിയ വിഷയവുമായി അടുത്ത തവണ കാണാം!",
+          "en": "New topic next time",
+          "y": 300
+        }
+      ],
+      "narration": "ഇതുപോലുള്ള രസകരമായ കാര്യങ്ങൾ അറിയാൻ Danish of All Trades ഫോളോ ചെയ്യൂ!"
+    }
+  ]
+}

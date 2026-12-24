@@ -1,0 +1,41 @@
+{
+ "dir": "public/doomsday/x2-2003",
+ "heads": [
+  {
+   "name": "stryker",
+   "src": "media-src/doomsday/x2-2003/heads/stryker.png",
+   "cx": 640,
+   "cy": 290,
+   "size": 330
+  },
+  {
+   "name": "pyro",
+   "src": "media-src/doomsday/x2-2003/heads/pyro.png",
+   "cx": 410,
+   "cy": 300,
+   "size": 540
+  },
+  {
+   "name": "nightcrawler",
+   "src": "media-src/doomsday/x2-2003/heads/nightcrawler.png",
+   "cx": 712,
+   "cy": 178,
+   "size": 290,
+   "gamma": 1.5
+  },
+  {
+   "name": "iceman",
+   "src": "media-src/doomsday/x2-2003/heads/iceman.png",
+   "cx": 446,
+   "cy": 152,
+   "size": 130
+  },
+  {
+   "name": "deathstrike",
+   "src": "media-src/doomsday/x2-2003/heads/deathstrike.png",
+   "cx": 230,
+   "cy": 530,
+   "size": 460
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+- [User profile](user-profile.md) — Malayalam creator of "Danish of all Trades"; records own voice, reviews by watching
+- [New chat per video](workflow-new-chat-per-video.md) — script + audio in, plan first, build, iterate to final
+- [Revision scope](revision-scope-discipline.md) — change only what they name; prove the rest unchanged (--keep-timing)
+- [Style decisions](style-decisions.md) — 2D/2.5D only, no Blender, natural voice, Danish presents every video, Jack only if needed
+- [Voice alignment lessons](voice-alignment-lessons.md) — fast list reading breaks alignment; how to cut without stutters
+- [Three audio files](three-audio-input.md) — main content + Instagram follow line + YouTube subscribe line per video
+- [Football Club Series](football-club-series.md) — real photos in public/football/<ep>/, scenes in football.tsx, E02 = Premier League
+- [Creative visual gags](creative-visual-gags.md) — plan a visual metaphor/gag per shot (mood-swap photos etc.), not plain cards
+- [Ronaldo retirement](ronaldo-retirement.md) — 2:01 tribute, no CTA voice, Scott Buckley CC-BY score, pauses capped (no stretch), manual cuts
+- [Fast pacing](feedback-fast-pacing.md) — tight list slides + real music; BUT natural voice pauses preferred (pause capping rejected on deepavali)
+- [Voice tone](feedback-voice-tone.md) — NEVER time-stretch (x1.1 sounded robotic); reference = us-midterm-2026 chain (--enhance, no DF)
+- [Engagement CTAs](feedback-engagement-ctas.md) — comment + follow asks are wanted; plan comment-bubble visuals at the end
+- [Cinema chaya series](cinema-chaya-series.md) — movie-suggestion series, E01 chaya-1917 silent draft, cinema.tsx scenes, placeholders
+- [Deepavali](deepavali.md) — retakes edited out via Malayalam Whisper check; comment line not recorded yet; diwali.tsx festival scenes
+- [Tools: earshot + Remotion](tools-earshot-remotion.md) — audio-checking CLI + Remotion plugin installed; others skipped
+- [Jatayu](jatayu.md) — where Jatayu fell; manual cuts; one follow line both versions; photos pending (Rajeev, Guru poster, Sarvatirtha)
+- [YouTube first](feedback-youtube-first.md) — render only the YouTube version until final approval, then Instagram
+- [GTA 6](gta6.md) — synthwave explainer; approved, both versions rendered; end card visual only; manual cuts
+- [Sanju Samson tribute](sanju.md) — approved, both versions final; cinematic photo film, Scott Buckley CC-BY music, holdSec in sync_voice, calendarFlip name clash noted
+- [Safe zones](feedback-safe-zones.md) — captions/CTAs inside Shorts/Reels safe zones: text bottom ≤1440, right margin ≥160, top ≥220
+- [FirstPrinciples channel](firstprinciples-channel.md) — separate English engineering project in ~/Work/FirstPrinciples; AI Kokoro voice + stickman; first video in both 3D/2D styles
+- [Bigg Boss](bigg-boss.md) — how-it-works explainer; Shorts both versions rendered + landscape main video (bigg-boss-wide); photos in public/bb/up
+- [Landscape format](landscape-format.md) — 1920×1080 main videos via format: landscape; use transitionSec 0.2667 (0.25 drifts picture ahead of voice)
+- [NVIDIA CEO](nvidia-ceo.md) — comedy news Short on Jensen Huang resigning; both versions rendered; photos in public/NVIDIA/up
+- [Chess names](chess-names.md) — Jailer 2 chess-scene explainer; clip plays with own sound (BGM auto-muted), drawn chess kit in chess.tsx, qa-stills tool
+- [Rishyasringa](rishyasringa.md) — Vaisali × Ramayana comedy Short; name fumbles kept as running gag; vaisali.tsx scenes; script notes in brackets are not spoken
+- [Doomsday Countdown](doomsday-countdown.md) — 30-day Avengers Doomsday series: dark steel/green theme, no mascot, kit in src/series/doomsday, Uprising music
+- [No repeated bass hit](feedback-no-repeated-bass-hit.md) — deep slam/boom on every key moment irritated the user; use light varied accents; no repeated comic sting (wahwah); story BGM must be audible (DUCK≈0.18)
+- [Doomsday plan page](doomsday-plan-page.md) — master plan.json in github nishadshanid/dd; edit via npm run plan or phone (Pages + GitHub key); plan:publish = page only
+- [Clean-take skill](clean-take-skill.md) — /clean-take: script + raw take → retakes/fillers removed (clean_take.py, Malayalam Whisper)
+- [pgrep wait loops](feedback-pgrep-wait-loops.md) — pgrep -f waiters self-match and hang forever; wait on PID or use [c]lean_take
+- [Marvel team game Reel](marvel-team.md) — couple slip-picking game; split cards+cam, original audio, scripts/marvel-team builder
+- [Original audio on own footage](feedback-original-audio-footage.md) — DF cleanup rejected on their camera footage; keep original, crossfade cuts only
+- [Doomsday watch hub](doomsday-watch-hub.md) — "Doomsday Countdown" site in site/doomsday, LIVE at doomsdaycountdown.pages.dev (npm run bd:deploy); no spoilers, XP levels + TVA cards, lucky-draw claim codes
+- [Instagram take only](feedback-instagram-take-only.md) — user sends only the IG take now; I make the YouTube audio (follow→subscribe, drop 'link in bio')
+- [Full-screen dialogue](feedback-fullscreen-dialogue.md) — movie scenes with dialogue play full screen with proper captions, no blur frame
+- [Chibi recap](chibi-recap.md) — chibi Marvel recaps (Avengers 2012, IW, Endgame, Loki S1+S2); SVG puppet rig in src/series/chibi; wordless + narrated cuts, no captions, funny SFX
+- [Thumbnails](thumbnails.md) — per-type thumbnail system (npm run thumbs); poster elements + title logo; Zero-to-Doomsday text style for long videos, small Malayalam OK on request
+- [No Drive upload](no-drive-upload.md) — Drive idea cancelled; connected account is not the user's, keep deliveries local
+- [Instagram comments API](instagram-comments-api.md) — scripts/ig/ig_comments.py reads/replies via graph.facebook.com; token ~/.secrets/instagram.env; approve replies before posting
+- [Cap First Avenger long recap](cap-first-avenger-long.md) — 3:42 landscape recap with 5 full-screen movie scenes (rwClip), Buckley music; awaiting review
+- [Before Doomsday long video](before-doomsday-long.md) — dd-before-doomsday: release-year order from X-Men, 4 parts, all characters/teams/status, VisionQuest + post-credit trail; script draft done
+- [Remotion bundle cleanup](remotion-bundle-cleanup.md) — /tmp bundles ~8 GB each filled the disk; scripts now rmSync, rm after CLI renders
+- [Marvel Earths long](marvel-earths.md) — dd-marvel-earths Doomsday long video on numbered Earths; script draft 1, Short later
+- [Doomsday Ultimate](doomsday-ultimate.md) — user's own script; final = p1..p4 stories, 1.5× tip card, YouTube only; UltimateThumb; promo Short dd-ultimate-promo (both rendered)
+- [Fix script mistakes](feedback-fix-script-mistakes.md) — when cleaning, also fix wrong facts/repeats in the audio by cuts or retakes; pickups if needed
+- [Autostart after plan](feedback-autostart-after-plan.md) — approved plan queued behind another session: start when it finishes, no mid-way approval stops
+- [Doomsday review Short](dd-review-short.md) — dd-review-short spoiler-free review, ReviewBoard in doomsdayReviewShort.tsx, both versions rendered 2026-12-17
+- [Parallel session files](feedback-parallel-session-files.md) — other sessions share the repo: ls before Write, video-specific file names; restore from their jsonl if clobbered
+- [Doomsday review long](doomsday-review-long.md) — dd-review-long spoiler-free review, landscape YouTube; rvBoard scenes; cuts in docs/sources-dd-review-long.md
+- [Doomsday ending explained](doomsday-ending-explained.md) — dd-ending-explained spoiler explainer, exBoard drawn scenes + comic covers, landscape YouTube
+- [Doomsday ending Nomad Short](dd-ending-nomad.md) — dd-ending-nomad P1 spoiler Short; NomadBoard, Portals/Juggernaut, m4a >0 dBFS scale fix
+- [PCL Team Mystery + Tournament](pcl-team-mystery.md) — cricket Reels in src/series/pcl: team intro (approved) + tournament hype (faces/names never paired, 11 photos pending)
+- [Toon alternate-ending series](toon-sus-series.md) — detailed rig ToonDetail.tsx, 12-character cast; v2 scene out/toon-sus-v2.mp4 (no dialogue text, user dubs later); awaiting review + voice
+- [My Cup of Cinema](my-cup-of-cinema.md) — movie-suggestion series: title/poster only at the spoken name, no mascot in video, Clapper cup logo, common episode thumbnail (CupThumb + Canva twin), E01 cup-the-walk
+- [Movies & Series Suggestions](movies-series-suggestions.md) — clean English-only OTT/movie series, no mascot, theme "movies", kit src/series/movies; E01 ms-xmas-ott draft
+- [Clean look](feedback-clean-look.md) — no question-mark frames, no colour grade, nothing unneeded (user disliked cup-the-walk's template feel)

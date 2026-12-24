@@ -1,0 +1,557 @@
+{
+  "id": "jatayu",
+  "seriesTitle": "Myth Mysteries",
+  "title": "ജടായു വീണത് എവിടെ?",
+  "transitionSec": 0.25,
+  "transition": "whip",
+  "grade": {
+    "warm": 0.6,
+    "leak": 0.3,
+    "vignette": 0.6
+  },
+  "audio": {
+    "narration": "audio/narration-jatayu.wav",
+    "bgm": "audio/bgm-jatayu.wav",
+    "bgmVolume": 0.6,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.4
+    }
+  },
+  "shots": [
+    {
+      "scene": "skyBattle",
+      "durationSec": 4,
+      "props": {
+        "diveAt": 0.2,
+        "clashAt": 1.99
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ജടായു vs രാവണൻ",
+          "en": "Jatayu vs Ravana"
+        }
+      ],
+      "overlays": [],
+      "narration": "സീതയെ രക്ഷിക്കാൻ രാവണനോട് ഏറ്റുമുട്ടിയ ജടായു..."
+    },
+    {
+      "scene": "wingFall",
+      "durationSec": 4,
+      "props": {
+        "cutAt": 0.59,
+        "hitAt": 1.67
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ചിറകറ്റ് വീണു",
+          "en": "Wings cut, he fell"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഒടുവിൽ ചിറകറ്റ് ഭൂമിയിലേക്ക് വീണു."
+    },
+    {
+      "scene": "whereQuestion",
+      "durationSec": 4,
+      "props": {
+        "qAt": 0.61,
+        "landAt": 1.66
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "എവിടെ?",
+          "en": "Where did he fall?"
+        }
+      ],
+      "overlays": [],
+      "narration": "പക്ഷേ, ആ ജടായു വീണത് എവിടെയാണെന്ന് നിങ്ങൾക്കറിയാമോ?"
+    },
+    {
+      "scene": "jackKerala",
+      "durationSec": 4,
+      "props": {
+        "signAt": 0.15
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "കേരളം?",
+          "en": "Kerala?"
+        }
+      ],
+      "overlays": [],
+      "narration": "കേരളത്തിലാണെന്ന് പറയുന്നവരുണ്ട്."
+    },
+    {
+      "scene": "indiaPins",
+      "durationSec": 4,
+      "props": {
+        "keralaAt": 0.15,
+        "andhraAt": 0.55,
+        "mahaAt": 1.33
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "3 സംസ്ഥാനങ്ങൾ",
+          "en": "3 states claim it"
+        }
+      ],
+      "overlays": [],
+      "narration": "എന്നാൽ ആന്ധ്രാപ്രദേശിലും മഹാരാഷ്ട്രയിലും ഇതുമായി ബന്ധപ്പെട്ട സ്ഥലങ്ങളുണ്ട്!"
+    },
+    {
+      "scene": "caseFile",
+      "durationSec": 4,
+      "props": {
+        "p1At": 0.61,
+        "p2At": 0.9099999999999999,
+        "p3At": 1.21,
+        "stringAt": 1.69,
+        "stampAt": 2.26
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "കേസ്: ജടായു",
+          "en": "Case: Jatayu"
+        }
+      ],
+      "overlays": [],
+      "narration": "അപ്പോൾ ശരിക്കും ജടായു വീണത് എവിടെയാണ്? വാ നമുക്കൊന്ന് നോക്കാം."
+    },
+    {
+      "scene": "mapFly",
+      "durationSec": 4,
+      "props": {
+        "to": "kerala",
+        "num": "01",
+        "flyAt": 0.2,
+        "flyEnd": 1.26,
+        "chipAt": 0.86
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ആദ്യം നമ്മുടെ കേരളത്തിലേക്ക് വരാം."
+    },
+    {
+      "scene": "placePhoto",
+      "durationSec": 4,
+      "props": {
+        "photo": "earth",
+        "tag": "ചടയമംഗലം, കൊല്ലം",
+        "tagEn": "Chadayamangalam, Kollam",
+        "pose": "pointing"
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ജടായു എർത്ത്‌സ് സെന്റർ",
+          "en": "Jatayu Earth's Center"
+        }
+      ],
+      "overlays": [],
+      "narration": "കൊല്ലം ജില്ലയിലെ ചടയമംഗലത്താണ് പ്രശസ്തമായ ജടായു എർത്ത്‌സ് സെന്റർ സ്ഥിതി ചെയ്യുന്നത്."
+    },
+    {
+      "scene": "beliefRock",
+      "durationSec": 4,
+      "props": {
+        "photo": "earth2",
+        "featherAt": 2.39,
+        "stamp": "പ്രാദേശിക വിശ്വാസം",
+        "stampEn": "LOCAL BELIEF",
+        "stampAt": 4.63,
+        "pose": "explaining"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ജടായു രാവണനുമായുള്ള പോരാട്ടത്തിനൊടുവിൽ ചിറകറ്റ് വീണത് ഇവിടെയാണെന്നാണ് ഇവിടുത്തെ പ്രാദേശിക വിശ്വാസം."
+    },
+    {
+      "scene": "sculptureScale",
+      "durationSec": 4,
+      "props": {
+        "sizeAt": 0.78,
+        "cinemaAt": 3.21
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "സിനിമാ ബന്ധം",
+          "en": "A cinema connection"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഇവിടെയുള്ള കൂറ്റൻ ജടായു ശിൽപ്പത്തിന് പിന്നിലും ഒരു കൗതുകകരമായ സിനിമാ ബന്ധമുണ്ട്."
+    },
+    {
+      "scene": "directorSculptor",
+      "durationSec": 4,
+      "props": {
+        "guruAt": 0.7,
+        "nameAt": 2.4,
+        "sculptAt": 4.61
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "സംവിധായകൻ → ശിൽപി",
+          "en": "Director → Sculptor"
+        }
+      ],
+      "overlays": [],
+      "narration": "നമ്മുടെ ഗുരു എന്ന സിനിമയുടെ സംവിധായകൻ രാജീവ് അഞ്ചലാണ് ഈ ജടായു ശിൽപ്പത്തിന്റെ രൂപകൽപ്പനയും ശിൽപ്പനിർമ്മാണവും നിർവഹിച്ചത്."
+    },
+    {
+      "scene": "mapFly",
+      "durationSec": 4,
+      "props": {
+        "to": "andhra",
+        "from": "kerala",
+        "done": [
+          "kerala"
+        ],
+        "num": "02",
+        "flyAt": 0.2,
+        "flyEnd": 1.71,
+        "chipAt": 0.48
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി ആന്ധ്രാപ്രദേശിലേക്ക് പോകാം."
+    },
+    {
+      "scene": "placePhoto",
+      "durationSec": 4,
+      "props": {
+        "photo": "lepakshi",
+        "tag": "ലേപാക്ഷി",
+        "tagEn": "Lepakshi, Andhra Pradesh",
+        "pose": "presenting"
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ലേപാക്ഷി, ആന്ധ്രാപ്രദേശ്",
+          "en": "Lepakshi village"
+        }
+      ],
+      "overlays": [],
+      "narration": "അവിടെയാണ് ലേപാക്ഷി എന്ന ഗ്രാമം."
+    },
+    {
+      "scene": "ramaFinds",
+      "durationSec": 4,
+      "props": {
+        "walkAt": 1.72,
+        "kneelAt": 4.87,
+        "place": "ലേപാക്ഷി"
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ശ്രീരാമൻ കണ്ടെത്തി",
+          "en": "Rama finds him"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഇവിടുത്തെ ഐതിഹ്യമനുസരിച്ച്, രാവണനുമായുള്ള പോരാട്ടത്തിനുശേഷം മുറിവേറ്റ് കിടന്ന ജടായുവിനെ ശ്രീരാമൻ ഇവിടെവെച്ചാണ് കാണുന്നത്."
+    },
+    {
+      "scene": "wordSplit",
+      "durationSec": 4,
+      "props": {
+        "mode": "say",
+        "sayAt": 1.84
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ജടായുവിനോട് ശ്രീരാമൻ പറഞ്ഞത് \"ലേ പക്ഷി\" എന്നാണ്."
+    },
+    {
+      "scene": "wordSplit",
+      "durationSec": 4,
+      "props": {
+        "mode": "meaning",
+        "teluguAt": 0.74,
+        "riseAt": 1.42,
+        "birdAt": 2.22
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതായത്, തെലുങ്കിൽ \"എഴുന്നേൽക്കൂ പക്ഷീ\" എന്നർത്ഥം."
+    },
+    {
+      "scene": "wordSplit",
+      "durationSec": 4,
+      "props": {
+        "mode": "merge",
+        "mergeAt": 0.78,
+        "boardAt": 1.48
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഈ വാക്കുകളിൽ നിന്നാണ് ലേപാക്ഷി എന്ന സ്ഥലനാമം ഉണ്ടായതെന്നാണ് ഒരു പ്രാദേശിക ഐതിഹ്യം."
+    },
+    {
+      "scene": "mapFly",
+      "durationSec": 4,
+      "props": {
+        "to": "maha",
+        "from": "andhra",
+        "done": [
+          "kerala",
+          "andhra"
+        ],
+        "num": "03",
+        "flyAt": 0.2,
+        "flyEnd": 0.93,
+        "chipAt": 0.43
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി മഹാരാഷ്ട്രയിലേക്ക്."
+    },
+    {
+      "scene": "mapZoom",
+      "durationSec": 4,
+      "props": {
+        "nashikAt": 0.25,
+        "igatAt": 1.17,
+        "takedAt": 2.4,
+        "storyAt": 3.69
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നാസിക് ജില്ലയിലെ ഇഗത്പുരി താലൂക്കിലുള്ള ടാക്കേഡ് എന്ന സ്ഥലത്തും ജടായുവിന്റെ കഥയുമായി ബന്ധപ്പെട്ട ഒരു വിശ്വാസമുണ്ട്."
+    },
+    {
+      "scene": "ramaFinds",
+      "durationSec": 4,
+      "props": {
+        "walkAt": 0.2,
+        "kneelAt": 3.23,
+        "place": "ടാക്കേഡ്"
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "മുറിവേറ്റ ജടായു",
+          "en": "The wounded Jatayu"
+        }
+      ],
+      "overlays": [],
+      "narration": "ഇവിടുത്തെ ഐതിഹ്യമനുസരിച്ച്, മുറിവേറ്റ് കിടന്ന ജടായുവിനെ ശ്രീരാമൻ കണ്ടെത്തുകയും,"
+    },
+    {
+      "scene": "arrowSpring",
+      "durationSec": 4,
+      "props": {
+        "shootAt": 1.71,
+        "springAt": 3.17
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "അമ്പിൽ നിന്ന് ജലം",
+          "en": "Water from an arrow"
+        }
+      ],
+      "overlays": [],
+      "narration": "ജടായുവിന്റെ ദാഹം മാറ്റാൻ അമ്പെയ്ത് ഭൂമിയിൽ നിന്ന് ജലം പുറപ്പെടുവിക്കുകയും ചെയ്തു."
+    },
+    {
+      "scene": "lastRites",
+      "durationSec": 4,
+      "props": {
+        "lightAt": 0.74
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "അന്ത്യകർമം",
+          "en": "Last rites"
+        }
+      ],
+      "overlays": [],
+      "narration": "ജടായുവിന് അന്ത്യകർമങ്ങൾ നടത്തിയതും ഇവിടെയാണെന്നാണ് വിശ്വാസം."
+    },
+    {
+      "scene": "placePhoto",
+      "durationSec": 4,
+      "props": {
+        "photo": "taked",
+        "tag": "ടാക്കേഡ്, നാസിക്",
+        "tagEn": "Taked, Nashik",
+        "title": "സർവതീർത്ഥം",
+        "titleAt": 0.87,
+        "pose": "presenting"
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഈ സ്ഥലമാണ് സർവതീർത്ഥം എന്ന പേരിലും അറിയപ്പെടുന്നത്."
+    },
+    {
+      "scene": "threePlaces",
+      "durationSec": 4,
+      "props": {
+        "c1At": 0.59,
+        "c2At": 0.8899999999999999,
+        "c3At": 1.19,
+        "legendsAt": 1.86
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അപ്പോൾ മൂന്ന് സ്ഥലങ്ങൾ... മൂന്ന് വ്യത്യസ്ത ഐതിഹ്യങ്ങൾ!"
+    },
+    {
+      "scene": "valmikiBook",
+      "durationSec": 4,
+      "props": {
+        "openAt": 0.8
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "വാല്മീകി രാമായണം",
+          "en": "Valmiki Ramayana"
+        }
+      ],
+      "overlays": [],
+      "narration": "പക്ഷേ, ഇതിൽ വാല്മീകി രാമായണം എന്താണ് പറയുന്നത്?"
+    },
+    {
+      "scene": "indiaPins",
+      "durationSec": 4,
+      "props": {
+        "mode": "unsaid",
+        "q1At": 2.61,
+        "q2At": 3.73,
+        "q3At": 4.91,
+        "sayAt": 5.97
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "പറയുന്നില്ല",
+          "en": "It doesn't say"
+        }
+      ],
+      "overlays": [],
+      "narration": "വാല്മീകി രാമായണം ജടായു വീണത് ഇന്നത്തെ ചടയമംഗലത്താണെന്നോ ലേപാക്ഷിയിലാണെന്നോ ടാക്കേഡിലാണെന്നോ കൃത്യമായി പറയുന്നില്ല."
+    },
+    {
+      "scene": "verdict",
+      "durationSec": 4,
+      "props": {
+        "stampAt": 4.87
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഉറപ്പില്ല",
+          "en": "Not historically proven"
+        }
+      ],
+      "overlays": [],
+      "narration": "അതുകൊണ്ടുതന്നെ ഈ മൂന്ന് സ്ഥലങ്ങളിൽ ഏതെങ്കിലും ഒന്നാണ് ജടായു വീണ യഥാർത്ഥ സ്ഥലം എന്ന് ചരിത്രപരമായി ഉറപ്പിച്ച് പറയാൻ നമുക്ക് കഴിയില്ല."
+    },
+    {
+      "scene": "whereQuestion",
+      "durationSec": 4,
+      "props": {
+        "again": true,
+        "qAt": 0.3,
+        "landAt": 3.0
+      },
+      "pills": [
+        {
+          "at": 0.25,
+          "ml": "ഉത്തരമില്ല",
+          "en": "No clear answer"
+        }
+      ],
+      "overlays": [],
+      "narration": "അപ്പോൾ ജടായു ശരിക്കും എവിടെയാണ് വീണത്? അതിന് കൃത്യമായൊരു ഉത്തരം ഇന്നും നമ്മുടെ മുന്നിലില്ല."
+    },
+    {
+      "scene": "oneThing",
+      "durationSec": 4,
+      "props": {
+        "lightAt": 0.47
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ, ഒരു കാര്യം ഉറപ്പാണ്."
+    },
+    {
+      "scene": "goldenJatayu",
+      "durationSec": 4,
+      "props": {
+        "mode": "form",
+        "linkAt": 1.14,
+        "birdAt": 2.92,
+        "courageAt": 3.55
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "സീതയെ രക്ഷിക്കാൻ സ്വന്തം ജീവൻ പോലും പണയപ്പെടുത്തിയ ജടായുവിന്റെ ധീരതയ്ക്ക് ഈ മൂന്ന് സ്ഥലങ്ങളിലും ഒരുപോലെ പ്രാധാന്യമുണ്ട്."
+    },
+    {
+      "scene": "goldenJatayu",
+      "durationSec": 4,
+      "props": {
+        "mode": "fly",
+        "liftAt": 0.3,
+        "courageAt": 3.56,
+        "sacrificeAt": 4.27
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "കാരണം, ജടായുവിന്റെ കഥ ഒരു സ്ഥലത്തിന്റെ മാത്രം കഥയല്ല... ധീരതയുടെയും ത്യാഗത്തിന്റെയും കഥയാണ്."
+    },
+    {
+      "scene": "jatayuComment",
+      "durationSec": 4.5,
+      "props": {
+        "titleAt": 0.2,
+        "chipsAt": 0.8,
+        "buttonAt": 2.4
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": ""
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1560
+        },
+        {
+          "type": "caption",
+          "at": 1.3,
+          "ml": "അടുത്ത വീഡിയോയിൽ പുതിയ കഥ!",
+          "en": "A new story next time",
+          "y": 190
+        }
+      ],
+      "narration": "ഇതുപോലെയുള്ള കൗതുകകരമായ കാര്യങ്ങൾ അറിയാൻ Danish of All Trades ഫോളോ ചെയ്യൂ."
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+ "dir": "public/doomsday/trailer-top5",
+ "src": "media-src/doomsday/trailer-top5",
+ "h": 1072,
+ "w": 2560,
+ "clips": {
+  "doom-hood": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     83.88,
+     1.98
+    ]
+   ],
+   "min": 5
+  },
+  "witches": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     85.96,
+     0.66
+    ]
+   ],
+   "min": 6.6
+  },
+  "planets": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     92.9,
+     1.35
+    ]
+   ],
+   "min": 5
+  },
+  "thor-strike": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     95.12,
+     1.1
+    ]
+   ],
+   "min": 3
+  },
+  "thor-blue": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     96.35,
+     1.25
+    ]
+   ],
+   "min": 3
+  },
+  "thor-eyes": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     100.0,
+     0.62
+    ]
+   ],
+   "min": 3.9
+  },
+  "ruins": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     100.88,
+     0.65
+    ]
+   ],
+   "min": 3
+  },
+  "doom-hand": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     101.62,
+     0.72
+    ]
+   ],
+   "min": 3.8
+  },
+  "lib-red": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     113.05,
+     0.9
+    ]
+   ],
+   "min": 3.5
+  },
+  "sam-face": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     114.06,
+     0.42
+    ]
+   ],
+   "min": 3.5
+  },
+  "lib-fight": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     114.6,
+     0.95
+    ]
+   ],
+   "min": 4.6
+  },
+  "lib-shield": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     116.2,
+     0.4
+    ]
+   ],
+   "min": 2.5
+  },
+  "lib-beam": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     116.95,
+     0.7
+    ]
+   ],
+   "min": 4.7
+  },
+  "thor-face": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     124.95,
+     1.15
+    ]
+   ],
+   "min": 3.5
+  },
+  "horizon": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     126.42,
+     1.1
+    ]
+   ],
+   "min": 5.5
+  },
+  "lineup": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     127.6,
+     0.8
+    ]
+   ],
+   "min": 3.5
+  },
+  "gold-forest": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     133.42,
+     0.3
+    ]
+   ],
+   "min": 3.5
+  },
+  "thor-gold": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     134.06,
+     0.58
+    ]
+   ],
+   "min": 4
+  },
+  "sky-planet": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     135.42,
+     0.42
+    ]
+   ],
+   "min": 5.0
+  },
+  "doom-sent": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     136.8,
+     1.37
+    ]
+   ],
+   "min": 3
+  },
+  "doom-arms": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     138.26,
+     2.08
+    ]
+   ],
+   "min": 3.5
+  },
+  "cyc-line": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     140.9,
+     2.7
+    ]
+   ],
+   "min": 3.7,
+   "noslow": true
+  },
+  "gambit": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     144.35,
+     1.2
+    ]
+   ],
+   "min": 2
+  },
+  "mystique": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     145.6,
+     1.25
+    ]
+   ],
+   "min": 2.4
+  },
+  "sam-charge": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     147.9,
+     1.0
+    ]
+   ],
+   "min": 2
+  },
+  "shang": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     151.1,
+     1.85
+    ]
+   ],
+   "min": 3
+  },
+  "reed": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     153.62,
+     1.85
+    ]
+   ],
+   "min": 3
+  },
+  "thor-battle": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     155.72,
+     1.8
+    ]
+   ],
+   "min": 4
+  },
+  "team-line": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     158.1,
+     2.95
+    ]
+   ],
+   "min": 5
+  },
+  "cyc-blast": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     161.1,
+     0.82
+    ]
+   ],
+   "min": 3.8
+  },
+  "sentinel": {
+   "segs": [
+    [
+     "yt-Wb8Tq_HD4E8.mp4",
+     162.18,
+     0.36
+    ]
+   ],
+   "min": 1.8
+  }
+ }
+}

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recap & games · Before Doomsday</title>
+<meta name="description" content="Recap, quiz and games for the films to watch before Avengers: Doomsday.">
+<meta name="theme-color" content="#060908" id="tc">
+<script>try{var t=JSON.parse(localStorage.getItem("ddhub.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recap & games · Before Doomsday">
+<meta property="og:description" content="Watch the recap, take the quiz, play the games. How much do you remember?">
+<meta property="og:image" content="og.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#E9ECE7; --surface:#F6F8F4; --surface2:#E1E6DF; --line:rgba(16,38,27,.16);
+  --text:#0C1410; --muted:#46534C; --faint:#76827B; --green:#0C7A45; --ink:#F3FFF8; --soft:rgba(12,122,69,.12); --red:#C8372D; --glow:rgba(24,163,94,.16); --grain:.05;
+  --display:'Bebas Neue','Arial Narrow',sans-serif;
+  --sans:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#060908; --surface:#0C1210; --surface2:#121A17; --line:rgba(160,185,170,.16);
+  --text:#E7EEE9; --muted:#95A39B; --faint:#62706A; --green:#3FD08A; --ink:#03130A; --soft:rgba(63,208,138,.16); --red:#FF6A5C; --glow:var(--soft); --grain:.07;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#060908; --surface:#0C1210; --surface2:#121A17; --line:rgba(160,185,170,.16);
+  --text:#E7EEE9; --muted:#95A39B; --faint:#62706A; --green:#3FD08A; --ink:#03130A; --soft:rgba(63,208,138,.16); --red:#FF6A5C; --glow:var(--soft); --grain:.07;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--sans);overflow-x:hidden;
+  background-image:radial-gradient(90% 380px at 50% -120px,var(--glow),transparent 70%);background-repeat:no-repeat}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 40px}
+.back{display:inline-block;margin-top:18px;font-size:13px;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--text)}
+
+/* header */
+.head{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:end;margin-top:18px}
+.head .poster{width:84px;aspect-ratio:2/3;border-radius:8px;overflow:hidden;background:var(--surface2)}
+.head img{width:100%;height:100%;object-fit:cover;display:block}
+.kicker{font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+h1{margin:4px 0 0;font:400 clamp(38px,10vw,56px)/.95 var(--display);letter-spacing:.02em}
+.meta{margin-top:4px;font-size:13px;color:var(--faint)}
+
+/* sections */
+section{margin-top:40px}
+h2{margin:0 0 4px;font:400 26px/1 var(--display);letter-spacing:.05em}
+.sub{margin:0 0 14px;color:var(--muted);font-size:14px}
+.card{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px}
+
+/* video */
+.video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000 center/cover no-repeat;border:1px solid var(--line)}
+.video.short{aspect-ratio:9/16;max-width:340px;margin:0 auto}
+.video button{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.45))}
+.video button span{width:68px;height:68px;border-radius:50%;background:rgba(5,8,7,.75);border:1.5px solid var(--green);display:grid;place-items:center}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;justify-content:center}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:500;text-decoration:none;background:var(--surface2);border:1px solid var(--line)}
+.soon{text-align:center;padding:26px 16px}
+.soon b{display:block;font:400 24px/1 var(--display);letter-spacing:.05em;margin-bottom:6px}
+.soon p{margin:0 0 12px;color:var(--muted);font-size:14px}
+
+/* story */
+.story{counter-reset:s;margin:0;padding:0;list-style:none}
+.story li{position:relative;padding:0 0 14px 34px;color:var(--muted);font-size:14.5px}
+.story li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;font-weight:600;background:var(--surface2);border:1px solid var(--line);color:var(--text)}
+.spoil{position:relative}
+.spoil.hidden .story{filter:blur(7px);user-select:none;pointer-events:none;max-height:150px;overflow:hidden}
+.spoil .reveal{display:none}
+.spoil.hidden .reveal{display:flex;position:absolute;inset:0;align-items:center;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;background:var(--surface2);border:1px solid var(--line)}
+.btn.primary{background:var(--green);color:var(--ink);border-color:var(--green)}
+.matters{margin:0;padding:14px 16px;border-left:2px solid var(--green);background:var(--surface);border-radius:0 12px 12px 0;color:var(--text);font-size:14.5px}
+
+/* quiz + games shared */
+.stepper{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--faint);margin-bottom:10px}
+.dots{display:flex;gap:5px}
+.dots i{width:18px;height:4px;border-radius:9px;background:var(--line)}
+.dots i.ok{background:var(--green)}
+.dots i.no{background:var(--red)}
+.dots i.cur{background:var(--muted)}
+.q{margin:0 0 14px;font-size:17px;font-weight:600;line-height:1.35}
+.opts{display:grid;gap:8px}
+.opt{width:100%;text-align:left;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);font-size:14.5px;transition:border-color .15s,background .15s}
+.opt:hover:not([disabled]){border-color:var(--green)}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--green);background:var(--soft)}
+.opt.wrong{border-color:var(--red);background:rgba(200,55,45,.16)}
+.why{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+.why b{color:var(--text)}
+.nextq{margin-top:14px;display:flex;justify-content:flex-end}
+.result{text-align:center;padding:8px 0}
+.result .big{font:400 64px/1 var(--display);color:var(--green)}
+.result p{margin:6px 0 16px;color:var(--muted)}
+.result .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.opts.two{grid-template-columns:1fr 1fr}
+@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.shake{animation:shake .35s}
+
+/* guess */
+.face{width:180px;height:180px;margin:0 auto 16px;border-radius:50%;overflow:hidden;background:var(--surface2);border:2px solid var(--line);position:relative}
+.face img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.7);filter:blur(3px);transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .7s}
+.face.show img{transform:none;filter:none}
+.face.show{border-color:var(--green)}
+
+/* match */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.match .col{display:grid;gap:8px;align-content:start}
+.tile{padding:11px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);font-size:13.5px;text-align:center;min-height:46px;transition:all .15s}
+.tile.sel{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+.tile.done{border-color:transparent;background:var(--soft);color:var(--green);cursor:default}
+
+/* order */
+.order{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:560px){.order{grid-template-columns:repeat(3,1fr)}}
+.shot{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--surface2)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot .n{position:absolute;top:6px;left:6px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:13px;background:var(--green);color:var(--ink);opacity:0;transform:scale(.6);transition:all .2s}
+.shot.picked .n{opacity:1;transform:none}
+.shot.picked img{opacity:.55}
+.shot .lb{position:absolute;left:0;right:0;bottom:0;padding:14px 8px 5px;font-size:11.5px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.shot.ok{border-color:var(--green)}
+.shot.bad{border-color:var(--red)}
+.order.txt{grid-template-columns:1fr!important}
+.shot.txt{aspect-ratio:auto;min-height:50px;display:flex;align-items:center;gap:10px;padding:10px 12px;text-align:left;font-size:14px;background:var(--surface2)}
+.shot.txt .n{position:static;flex:none;opacity:1;transform:none;background:var(--line);color:var(--faint)}
+.shot.txt.picked .n{background:var(--green);color:var(--ink)}
+.shot.txt.picked{opacity:.75}
+.shot.txt.ok,.shot.txt.bad{opacity:1}
+.quote{margin:0 0 16px;padding:18px 18px 16px;border-radius:12px;background:var(--surface2);border-left:3px solid var(--green);font-size:17px;line-height:1.45;font-weight:500}
+.quote::before{content:"\201C";display:block;font:400 44px/0.6 var(--display);color:var(--green);margin-bottom:6px}
+.gamebar{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:13px;color:var(--muted)}
+
+.strip{margin-top:16px}
+.strip div{height:28px;border-radius:6px;background:#000 center/100% 100% no-repeat}
+.strip small{display:block;margin-top:5px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.next{display:flex;align-items:center;gap:14px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--surface);text-decoration:none}
+.next img{width:44px;aspect-ratio:2/3;border-radius:5px;object-fit:cover}
+.next small{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.next b{font-weight:600}
+.next .arr{margin-left:auto;color:var(--green);font-size:20px}
+footer{padding:30px 0 0;font-size:11.5px;color:var(--faint);text-align:center}
+.empty{padding:60px 0;text-align:center;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:var(--grain);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.theme{position:fixed;top:12px;right:12px;z-index:9;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--surface)}
+.theme svg{width:18px;height:18px}
+.theme .sun{display:none}
+:root[data-theme="dark"] .theme .sun{display:block} :root[data-theme="dark"] .theme .moon{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme .sun{display:block} :root:not([data-theme="light"]) .theme .moon{display:none}}
+</style>
+</head>
+<body>
+<button class="theme" id="theme" aria-label="Switch light or dark theme">
+  <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+  <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<script>(function(){var r=document.documentElement,mq=matchMedia("(prefers-color-scheme: dark)"),tc=document.getElementById("tc");
+function dk(){return r.dataset.theme?r.dataset.theme==="dark":mq.matches}function paint(){tc.setAttribute("content",dk()?"#060908":"#E9ECE7")}paint();
+document.getElementById("theme").onclick=function(){var t=dk()?"light":"dark";r.dataset.theme=t;try{localStorage.setItem("ddhub.theme",JSON.stringify(t))}catch(e){}paint()}})();</script>
+<div class="wrap" id="app"><div class="empty">Loading…</div></div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("ddhub." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem("ddhub." + k, JSON.stringify(v)); } catch (e) {} },
+  };
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const hrs = m => { const h = m / 60; return h >= 10 ? Math.round(h) + " h" : (Math.round(h * 2) / 2) + " h"; };
+  const ytId = u => { const m = String(u || "").match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/); return m ? m[1] : null; };
+  const PLAY = '<svg width="26" height="26" viewBox="0 0 24 24" fill="#49D18B"><path d="M8 5v14l11-7z"/></svg>';
+  const id = new URLSearchParams(location.search).get("id") || "";
+  let T, F, DATA, scores;
+
+  function saveScore(key, got, total) {
+    scores = store.get("scores", {});
+    scores[id] = scores[id] || {};
+    const prev = scores[id][key];
+    if (!prev || got >= prev[0]) scores[id][key] = [got, total];
+    store.set("scores", scores);
+  }
+  function shareScore(text) {
+    const url = location.href.split("#")[0];
+    if (navigator.share) { navigator.share({title: document.title, text, url}).catch(() => {}); return; }
+    location.href = "https://wa.me/?text=" + encodeURIComponent(text + " " + url);
+  }
+
+  /* ---------- page ---------- */
+  function render() {
+    const essentials = DATA.titles.filter(t => t.level === "essential").sort((a, b) => a.year - b.year || a.story - b.story);
+    const i = essentials.findIndex(t => t.id === T.id), nx = essentials[i + 1];
+    document.title = `${T.title} · Recap & games`;
+    $("#app").innerHTML = `
+      <a class="back" href="./">← All titles</a>
+      <div class="head">
+        <div class="poster">${T.poster ? `<img src="${T.poster}" alt="">` : ""}</div>
+        <div><div class="kicker">${i >= 0 ? `Must watch · ${i + 1} of ${essentials.length}` : "Before Doomsday"}</div>
+        <h1>${esc(T.title)}</h1><div class="meta">${T.year} · ${hrs(T.minutes)}</div></div>
+      </div>
+      ${T.barcode ? `<div class="strip"><div style="background-image:url(${T.barcode})"></div><small>This film in colour · from its trailer</small></div>` : ""}
+      <section><h2>The recap</h2><p class="sub">Short on time? Watch this instead.</p><div id="recap"></div></section>
+      ${F.story ? `<section><h2>The story in a minute</h2><p class="sub">Spoilers, obviously.</p>
+        <div class="spoil hidden" id="spoil"><ol class="story">${F.story.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+        <div class="reveal"><button class="btn" id="showStory">Show the story</button></div></div></section>` : ""}
+      ${F.matters ? `<section><h2>Why it matters for Doomsday</h2><p class="matters">${esc(F.matters)}</p></section>` : ""}
+      ${F.quiz ? `<section><h2>Quiz</h2><p class="sub">${F.quiz.length} questions. How much do you remember?</p><div class="card" id="quiz"></div></section>` : ""}
+      ${(F.games || []).map((g, k) => `<section><h2>${esc(g.title)}</h2><p class="sub">${esc(g.intro || "")}</p><div class="card" id="game${k}"></div></section>`).join("")}
+      ${nx ? `<section><a class="next" href="film.html?id=${nx.id}">${nx.poster ? `<img src="${nx.poster}" alt="">` : ""}<span><small>Next on the list</small><b>${esc(nx.title)}</b></span><span class="arr">→</span></a></section>` : `<section><a class="next" href="./"><span><small>That's the whole list</small><b>See you on 17 December</b></span><span class="arr">→</span></a></section>`}
+      <footer>Fan-made by Danish of all Trades. Not affiliated with Marvel Studios or Disney.</footer>`;
+    renderRecap();
+    if ($("#showStory")) $("#showStory").onclick = () => $("#spoil").classList.remove("hidden");
+    if (F.quiz) quiz($("#quiz"), F.quiz);
+    (F.games || []).forEach((g, k) => ({guess, said: guess, match, order}[g.type] || (() => {}))($("#game" + k), g, k));
+  }
+
+  function renderRecap() {
+    const r = F.recap || {}, L = DATA.links || {}, el = $("#recap");
+    const main = r.youtube || r.long, vid = ytId(main);
+    const links = [];
+    if (r.instagram) links.push(`<a class="pill" href="${esc(r.instagram)}" target="_blank" rel="noopener">Watch on Instagram</a>`);
+    if (r.long && r.long !== main) links.push(`<a class="pill" href="${esc(r.long)}" target="_blank" rel="noopener">Full recap on YouTube</a>`);
+    if (vid) {
+      const short = /shorts\//.test(main);
+      el.innerHTML = `<div class="video ${short ? "short" : ""}" style="background-image:url(https://i.ytimg.com/vi/${vid}/hqdefault.jpg)">
+        <button aria-label="Play recap"><span>${PLAY}</span></button></div>${links.length ? `<div class="links">${links.join("")}</div>` : ""}`;
+      el.querySelector("button").onclick = e => {
+        e.currentTarget.parentNode.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Recap"></iframe>`;
+      };
+    } else if (links.length) {
+      el.innerHTML = `<div class="card soon"><b>Watch the recap</b><div class="links">${links.join("")}</div></div>`;
+    } else {
+      const ch = [L.youtube && `<a class="pill" href="${esc(L.youtube)}" target="_blank" rel="noopener">YouTube channel</a>`,
+                  L.instagram && `<a class="pill" href="${esc(L.instagram)}" target="_blank" rel="noopener">Instagram</a>`].filter(Boolean);
+      el.innerHTML = `<div class="card soon"><b>Recap coming soon</b><p>The video for this film is on its way.</p>${ch.length ? `<div class="links">${ch.join("")}</div>` : ""}</div>`;
+    }
+  }
+
+  /* ---------- quiz ---------- */
+  function quiz(el, Q) {
+    let i = 0, got = 0, res = [];
+    const qs = Q.map(q => { const order = shuffle(q.o.map((_, k) => k)); return {q: q.q, o: order.map(k => q.o[k]), a: order.indexOf(q.a), why: q.why}; });
+    const dots = () => `<div class="dots">${qs.map((_, k) => `<i class="${res[k] === true ? "ok" : res[k] === false ? "no" : k === i ? "cur" : ""}"></i>`).join("")}</div>`;
+    function show() {
+      const q = qs[i];
+      el.innerHTML = `<div class="stepper"><span>Question ${i + 1} of ${qs.length}</span>${dots()}</div>
+        <p class="q">${esc(q.q)}</p><div class="opts">${q.o.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div>`;
+      el.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(+b.dataset.k));
+    }
+    function answer(k) {
+      const q = qs[i], ok = k === q.a;
+      res[i] = ok; if (ok) got++;
+      el.querySelectorAll(".opt").forEach((b, n) => { b.disabled = true; if (n === q.a) b.classList.add("right"); else if (n === k) b.classList.add("wrong"); });
+      el.querySelector(".dots").outerHTML = dots();
+      el.insertAdjacentHTML("beforeend", `<p class="why"><b>${ok ? "Correct." : "Not quite."}</b> ${esc(q.why || "")}</p>
+        <div class="nextq"><button class="btn primary">${i + 1 < qs.length ? "Next question" : "See your score"}</button></div>`);
+      el.querySelector(".nextq button").onclick = () => { i++; i < qs.length ? show() : done(); };
+    }
+    function done() {
+      saveScore("quiz", got, qs.length);
+      const line = got === qs.length ? "Perfect. You really watched it." : got >= qs.length - 1 ? "So close. Great memory." : got >= qs.length / 2 ? "Not bad. The recap will fill the gaps." : "Time for a rewatch, or the recap.";
+      el.innerHTML = `<div class="result"><div class="big">${got}/${qs.length}</div><p>${line}</p>
+        <div class="row"><button class="btn primary" id="qshare">Challenge a friend</button><button class="btn" id="qagain">Try again</button></div></div>`;
+      el.querySelector("#qshare").onclick = () => shareScore(`I got ${got}/${qs.length} on the ${T.title} quiz before Avengers: Doomsday. Beat that:`);
+      el.querySelector("#qagain").onclick = () => quiz(el, Q);
+    }
+    show();
+  }
+
+  /* ---------- game: guess (zoom + blur reveal) ---------- */
+  function guess(el, g, gk) {
+    const items = shuffle(g.items);
+    let i = 0, got = 0;
+    function show() {
+      const it = items[i];
+      const opts = shuffle([it.a, ...shuffle(g.pool.filter(p => p !== it.a)).slice(0, 3)]);
+      el.innerHTML = `<div class="stepper"><span>${i + 1} of ${items.length}</span><span>Score ${got}</span></div>
+        ${it.img ? `<div class="face"><img src="${it.img}" alt=""></div>` : `<blockquote class="quote">${esc(it.q)}</blockquote>`}
+        <div class="opts two">${opts.map(o => `<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+      el.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+        const ok = b.dataset.o === it.a; if (ok) got++;
+        el.querySelectorAll(".opt").forEach(x => { x.disabled = true; if (x.dataset.o === it.a) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
+        if (it.img) el.querySelector(".face").classList.add("show");
+        if (it.who) el.insertAdjacentHTML("beforeend", `<p class="why">${esc(it.who)}</p>`);
+        el.insertAdjacentHTML("beforeend", `<div class="nextq"><button class="btn primary">${i + 1 < items.length ? "Next" : "Finish"}</button></div>`);
+        el.querySelector(".nextq button").onclick = () => { i++; i < items.length ? show() : end(); };
+      });
+    }
+    function end() {
+      saveScore("g" + gk, got, items.length);
+      el.innerHTML = `<div class="result"><div class="big">${got}/${items.length}</div><p>${got === items.length ? (g.win || "Perfect. You know them all.") : (g.lose || "Some are harder than they look.")}</p>
+        <div class="row"><button class="btn" id="again">Play again</button></div></div>`;
+      el.querySelector("#again").onclick = () => guess(el, g, gk);
+    }
+    show();
+  }
+
+  /* ---------- game: match pairs ---------- */
+  function match(el, g, gk) {
+    const left = shuffle(g.pairs.map((p, k) => ({k, t: p[0]}))), right = shuffle(g.pairs.map((p, k) => ({k, t: p[1]})));
+    let sel = null, misses = 0, done = 0;
+    el.innerHTML = `<div class="match"><div class="col">${left.map(x => `<button class="tile" data-s="l" data-k="${x.k}">${esc(x.t)}</button>`).join("")}</div>
+      <div class="col">${right.map(x => `<button class="tile" data-s="r" data-k="${x.k}">${esc(x.t)}</button>`).join("")}</div></div>
+      <div class="gamebar"><span id="mstat">0 of ${g.pairs.length} matched</span><span id="mmiss"></span></div>`;
+    el.querySelectorAll(".tile").forEach(b => b.onclick = () => {
+      if (b.classList.contains("done")) return;
+      if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove("sel"); sel = b; b.classList.add("sel"); return; }
+      if (sel.dataset.k === b.dataset.k) {
+        [sel, b].forEach(x => { x.classList.remove("sel"); x.classList.add("done"); x.disabled = true; });
+        done++; el.querySelector("#mstat").textContent = `${done} of ${g.pairs.length} matched`;
+        if (done === g.pairs.length) finish();
+      } else {
+        misses++; [sel, b].forEach(x => { x.classList.remove("shake"); void x.offsetWidth; x.classList.add("shake"); });
+        sel.classList.remove("sel");
+        el.querySelector("#mmiss").textContent = `${misses} miss${misses > 1 ? "es" : ""}`;
+      }
+      sel = null;
+    });
+    function finish() {
+      const score = Math.max(0, g.pairs.length - misses);
+      saveScore("g" + gk, score, g.pairs.length);
+      el.insertAdjacentHTML("beforeend", `<div class="result" style="margin-top:14px"><p>${misses ? `Done with ${misses} miss${misses > 1 ? "es" : ""}.` : "Flawless. Not a single miss."}</p>
+        <div class="row"><button class="btn" id="again">Play again</button></div></div>`);
+      el.querySelector("#again").onclick = () => match(el, g, gk);
+    }
+  }
+
+  /* ---------- game: tap scenes in order ---------- */
+  function order(el, g, gk) {
+    const items = shuffle(g.items.map((x, k) => ({...x, k})));
+    let picks = [];
+    const txt = !items.some(x => x.img);
+    el.innerHTML = `<div class="order ${txt ? "txt" : ""}">${items.map(x => txt
+      ? `<button class="shot txt" data-k="${x.k}"><span class="n">·</span><span>${esc(x.label)}</span></button>`
+      : `<button class="shot" data-k="${x.k}"><img src="${x.img}" alt="" loading="lazy"><span class="n"></span><span class="lb">${esc(x.label)}</span></button>`).join("")}</div>
+      <div class="gamebar"><span id="ostat">Tap the ${txt ? "first event" : "first scene"}</span><button class="btn" id="oreset" style="padding:7px 12px">Reset</button></div>`;
+    el.querySelector("#oreset").onclick = () => order(el, g, gk);
+    el.querySelectorAll(".shot").forEach(b => b.onclick = () => {
+      if (b.classList.contains("picked") || picks.length === items.length) return;
+      picks.push(+b.dataset.k); b.classList.add("picked"); b.querySelector(".n").textContent = picks.length;
+      el.querySelector("#ostat").textContent = picks.length < items.length ? `Now scene ${picks.length + 1}` : "";
+      if (picks.length === items.length) check();
+    });
+    function check() {
+      let ok = 0;
+      el.querySelectorAll(".shot").forEach(b => { const k = +b.dataset.k, pos = picks.indexOf(k); const good = pos === k; if (good) ok++; b.classList.add(good ? "ok" : "bad"); b.querySelector(".n").textContent = good ? pos + 1 : k + 1; b.querySelector(".n").style.background = good ? "" : "var(--red)"; });
+      saveScore("g" + gk, ok, items.length);
+      el.querySelector("#ostat").innerHTML = ok === items.length ? "<b style='color:var(--green)'>Perfect order!</b>" : `${ok} of ${items.length} in the right place. Red numbers show the real order.`;
+      el.querySelector("#oreset").textContent = "Play again";
+    }
+  }
+
+  Promise.all([fetch("data.json").then(r => r.json()), fetch(`films/${encodeURIComponent(id)}.json`).then(r => { if (!r.ok) throw 0; return r.json(); })])
+    .then(([d, f]) => { DATA = d; F = f; T = d.titles.find(t => t.id === id); if (!T) throw 0; render(); })
+    .catch(() => { $("#app").innerHTML = `<a class="back" href="./">← All titles</a><div class="empty">This film page isn't ready yet.</div>`; });
+})();
+</script>
+</body>
+</html>

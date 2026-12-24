@@ -1,0 +1,331 @@
+{
+ "dir": "public/doomsday/xmen-2000",
+ "src": "media-src/doomsday/xmen-2000",
+ "clips": {
+  "camp": {
+   "segs": [
+    [
+     "yt-NYPANONsUPo.mp4",
+     24.0,
+     8.0
+    ]
+   ]
+  },
+  "erik": {
+   "segs": [
+    [
+     "yt-NYPANONsUPo.mp4",
+     36.0,
+     8.5
+    ]
+   ]
+  },
+  "gate": {
+   "segs": [
+    [
+     "yt-NYPANONsUPo.mp4",
+     138.5,
+     2.6
+    ],
+    [
+     "yt-NYPANONsUPo.mp4",
+     168.5,
+     4.9
+    ]
+   ]
+  },
+  "logan": {
+   "segs": [
+    [
+     "yt-rzyIUMtE574.mp4",
+     3.5,
+     7.5
+    ]
+   ]
+  },
+  "rogue": {
+   "segs": [
+    [
+     "yt-rzyIUMtE574.mp4",
+     111.5,
+     8.0
+    ]
+   ]
+  },
+  "rogue-touch": {
+   "segs": [
+    [
+     "yt-RE8W8JZbOHw.mp4",
+     60.5,
+     4.0
+    ],
+    [
+     "yt-RE8W8JZbOHw.mp4",
+     73.5,
+     5.5
+    ]
+   ]
+  },
+  "rogue-alone": {
+   "segs": [
+    [
+     "yt-rzyIUMtE574.mp4",
+     54.5,
+     8.0
+    ]
+   ]
+  },
+  "logan-rogue": {
+   "segs": [
+    [
+     "yt-rzyIUMtE574.mp4",
+     38.5,
+     7.5
+    ]
+   ]
+  },
+  "xavier": {
+   "segs": [
+    [
+     "yt-wPq-7WQVVdQ.mp4",
+     72.2,
+     3.4
+    ]
+   ],
+   "min": 9
+  },
+  "school": {
+   "segs": [
+    [
+     "yt-qq96fOkxKJU.mp4",
+     79.45,
+     0.45
+    ]
+   ],
+   "min": 8
+  },
+  "cyclops": {
+   "segs": [
+    [
+     "yt-wPq-7WQVVdQ.mp4",
+     98.6,
+     2.4
+    ],
+    [
+     "yt-qq96fOkxKJU.mp4",
+     161.92,
+     0.28
+    ]
+   ],
+   "min": 8,
+   "stillAt": 1.5
+  },
+  "jean": {
+   "segs": [
+    [
+     "yt-65h9fSOkIb0.mp4",
+     27.5,
+     4.5
+    ]
+   ],
+   "min": 8,
+   "stillAt": 7.6
+  },
+  "storm": {
+   "segs": [
+    [
+     "trailer-s4Wqw8tqgdM.mp4",
+     73.2,
+     1.9
+    ]
+   ],
+   "min": 8,
+   "stillAt": 7
+  },
+  "magneto": {
+   "segs": [
+    [
+     "yt-8_ig0WOt5Fg.mp4",
+     51.9,
+     1.0
+    ],
+    [
+     "yt-8_ig0WOt5Fg.mp4",
+     55.0,
+     1.5
+    ]
+   ],
+   "min": 9,
+   "stillAt": 0.5
+  },
+  "magneto-power": {
+   "segs": [
+    [
+     "yt-8_ig0WOt5Fg.mp4",
+     21.5,
+     7.0
+    ]
+   ]
+  },
+  "summit": {
+   "segs": [
+    [
+     "yt-qq96fOkxKJU.mp4",
+     97.5,
+     1.05
+    ]
+   ],
+   "min": 6
+  },
+  "machine": {
+   "segs": [
+    [
+     "yt-qq96fOkxKJU.mp4",
+     157.2,
+     0.45
+    ]
+   ],
+   "min": 8,
+   "crop": "1920:816:0:132"
+  },
+  "rogue-machine": {
+   "segs": [
+    [
+     "yt-65h9fSOkIb0.mp4",
+     150.9,
+     1.6
+    ],
+    [
+     "yt-65h9fSOkIb0.mp4",
+     154.0,
+     3.2
+    ]
+   ],
+   "min": 6.5,
+   "eq": "gamma=1.4:contrast=1.1:saturation=1.2",
+   "crop": "1920:800:0:140"
+  },
+  "team": {
+   "segs": [
+    [
+     "trailer-s4Wqw8tqgdM.mp4",
+     129.45,
+     1.0
+    ]
+   ],
+   "min": 7
+  },
+  "statue": {
+   "segs": [
+    [
+     "yt-65h9fSOkIb0.mp4",
+     146.4,
+     2.5
+    ],
+    [
+     "yt-65h9fSOkIb0.mp4",
+     160.4,
+     2.5
+    ]
+   ],
+   "min": 7,
+   "eq": "gamma=1.3:saturation=1.15",
+   "crop": "1920:800:0:140"
+  },
+  "claws": {
+   "segs": [
+    [
+     "yt-65h9fSOkIb0.mp4",
+     238.15,
+     1.0
+    ],
+    [
+     "yt-65h9fSOkIb0.mp4",
+     234.2,
+     2.1
+    ]
+   ],
+   "min": 6,
+   "eq": "gamma=1.4:saturation=1.1"
+  },
+  "liberty": {
+   "segs": [
+    [
+     "trailer-s4Wqw8tqgdM.mp4",
+     107.45,
+     0.3
+    ]
+   ],
+   "min": 7,
+   "crop": "1920:816:0:132"
+  },
+  "cerebro": {
+   "segs": [
+    [
+     "yt-_IbfBwZe7nE.mp4",
+     127.05,
+     2.3
+    ],
+    [
+     "yt-_IbfBwZe7nE.mp4",
+     133.6,
+     4.7
+    ]
+   ]
+  },
+  "xavier-talk": {
+   "segs": [
+    [
+     "yt-_IbfBwZe7nE.mp4",
+     185.6,
+     1.8
+    ],
+    [
+     "yt-_IbfBwZe7nE.mp4",
+     177.1,
+     1.8
+    ]
+   ],
+   "min": 7
+  },
+  "storm-power": {
+   "segs": [
+    [
+     "yt-fe32Iag9RCQ.mp4",
+     57.05,
+     2.4
+    ],
+    [
+     "yt-fe32Iag9RCQ.mp4",
+     45.1,
+     4.2
+    ]
+   ]
+  },
+  "heal": {
+   "segs": [
+    [
+     "yt-vuotCQoBsrM.mp4",
+     81.6,
+     2.3
+    ],
+    [
+     "yt-vuotCQoBsrM.mp4",
+     85.7,
+     1.2
+    ]
+   ],
+   "min": 6
+  },
+  "cage": {
+   "segs": [
+    [
+     "yt-6R99FEsWf4w.mp4",
+     62.6,
+     4.2
+    ]
+   ],
+   "min": 6
+  }
+ }
+}

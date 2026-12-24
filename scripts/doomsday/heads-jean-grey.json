@@ -1,0 +1,8 @@
+{
+ "dir": "public/doomsday/jean-grey",
+ "heads": [
+  {"name": "sophie", "src": "apoc-face.jpg", "cx": 395, "cy": 245, "size": 440},
+  {"name": "sadie", "src": "bnd-close.jpg", "cx": 480, "cy": 230, "size": 480},
+  {"name": "phoenix", "src": "ls-face.jpg", "cx": 480, "cy": 240, "size": 460}
+ ]
+}

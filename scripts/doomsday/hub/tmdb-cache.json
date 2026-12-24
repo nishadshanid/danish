@@ -1,0 +1,392 @@
+{
+ "iron-man": {
+  "tmdb": "https://www.themoviedb.org/movie/1726",
+  "poster": "78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+  "minutes": 126
+ },
+ "incredible-hulk": {
+  "tmdb": "https://www.themoviedb.org/movie/1724",
+  "poster": "gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+  "minutes": 114
+ },
+ "iron-man-2": {
+  "tmdb": "https://www.themoviedb.org/movie/10138",
+  "poster": "6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+  "minutes": 124
+ },
+ "thor": {
+  "tmdb": "https://www.themoviedb.org/movie/10195",
+  "poster": "prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+  "minutes": 115
+ },
+ "captain-america-first-avenger": {
+  "tmdb": "https://www.themoviedb.org/movie/1771",
+  "poster": "vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+  "minutes": 124
+ },
+ "avengers": {
+  "tmdb": "https://www.themoviedb.org/movie/24428",
+  "poster": "RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+  "minutes": 143
+ },
+ "iron-man-3": {
+  "tmdb": "https://www.themoviedb.org/movie/68721",
+  "poster": "qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+  "minutes": 130
+ },
+ "thor-dark-world": {
+  "tmdb": "https://www.themoviedb.org/movie/76338",
+  "poster": "wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+  "minutes": 112
+ },
+ "winter-soldier": {
+  "tmdb": "https://www.themoviedb.org/movie/100402",
+  "poster": "tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+  "minutes": 136
+ },
+ "guardians": {
+  "tmdb": "https://www.themoviedb.org/movie/118340",
+  "poster": "r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+  "minutes": 121
+ },
+ "age-of-ultron": {
+  "tmdb": "https://www.themoviedb.org/movie/99861",
+  "poster": "4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+  "minutes": 141
+ },
+ "ant-man": {
+  "tmdb": "https://www.themoviedb.org/movie/102899",
+  "poster": "rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+  "minutes": 117
+ },
+ "civil-war": {
+  "tmdb": "https://www.themoviedb.org/movie/271110",
+  "poster": "rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+  "minutes": 147
+ },
+ "doctor-strange": {
+  "tmdb": "https://www.themoviedb.org/movie/284052",
+  "poster": "uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+  "minutes": 115
+ },
+ "guardians-2": {
+  "tmdb": "https://www.themoviedb.org/movie/283995",
+  "poster": "y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+  "minutes": 137
+ },
+ "homecoming": {
+  "tmdb": "https://www.themoviedb.org/movie/315635",
+  "poster": "c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+  "minutes": 133
+ },
+ "ragnarok": {
+  "tmdb": "https://www.themoviedb.org/movie/284053",
+  "poster": "rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+  "minutes": 131
+ },
+ "black-panther": {
+  "tmdb": "https://www.themoviedb.org/movie/284054",
+  "poster": "uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+  "minutes": 135
+ },
+ "infinity-war": {
+  "tmdb": "https://www.themoviedb.org/movie/299536",
+  "poster": "7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+  "minutes": 149
+ },
+ "ant-man-wasp": {
+  "tmdb": "https://www.themoviedb.org/movie/363088",
+  "poster": "cFQEO687n1K6umXbInzocxcnAQz.jpg",
+  "minutes": 119
+ },
+ "captain-marvel": {
+  "tmdb": "https://www.themoviedb.org/movie/299537",
+  "poster": "AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+  "minutes": 124
+ },
+ "endgame": {
+  "tmdb": "https://www.themoviedb.org/movie/299534",
+  "poster": "jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+  "minutes": 181
+ },
+ "far-from-home": {
+  "tmdb": "https://www.themoviedb.org/movie/429617",
+  "poster": "4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+  "minutes": 129
+ },
+ "black-widow": {
+  "tmdb": "https://www.themoviedb.org/movie/497698",
+  "poster": "qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
+  "minutes": 134
+ },
+ "shang-chi": {
+  "tmdb": "https://www.themoviedb.org/movie/566525",
+  "poster": "9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+  "minutes": 132
+ },
+ "eternals": {
+  "tmdb": "https://www.themoviedb.org/movie/524434",
+  "poster": "lFByFSLV5WDJEv3KabbdAF959F2.jpg",
+  "minutes": 156
+ },
+ "no-way-home": {
+  "tmdb": "https://www.themoviedb.org/movie/634649",
+  "poster": "1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+  "minutes": 148
+ },
+ "multiverse-of-madness": {
+  "tmdb": "https://www.themoviedb.org/movie/453395",
+  "poster": "ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
+  "minutes": 126
+ },
+ "love-and-thunder": {
+  "tmdb": "https://www.themoviedb.org/movie/616037",
+  "poster": "pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+  "minutes": 119
+ },
+ "wakanda-forever": {
+  "tmdb": "https://www.themoviedb.org/movie/505642",
+  "poster": "sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+  "minutes": 162
+ },
+ "quantumania": {
+  "tmdb": "https://www.themoviedb.org/movie/640146",
+  "poster": "qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+  "minutes": 125
+ },
+ "guardians-3": {
+  "tmdb": "https://www.themoviedb.org/movie/447365",
+  "poster": "r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+  "minutes": 150
+ },
+ "the-marvels": {
+  "tmdb": "https://www.themoviedb.org/movie/609681",
+  "poster": "9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+  "minutes": 105
+ },
+ "deadpool-wolverine": {
+  "tmdb": "https://www.themoviedb.org/movie/533535",
+  "poster": "8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+  "minutes": 128
+ },
+ "brave-new-world": {
+  "tmdb": "https://www.themoviedb.org/movie/822119",
+  "poster": "pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+  "minutes": 119
+ },
+ "thunderbolts": {
+  "tmdb": "https://www.themoviedb.org/movie/986056",
+  "poster": "hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+  "minutes": 127
+ },
+ "fantastic-four-first-steps": {
+  "tmdb": "https://www.themoviedb.org/movie/617126",
+  "poster": "nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+  "minutes": 115
+ },
+ "wandavision": {
+  "tmdb": "https://www.themoviedb.org/tv/85271",
+  "poster": "glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+  "minutes": null
+ },
+ "falcon-winter-soldier": {
+  "tmdb": "https://www.themoviedb.org/tv/88396",
+  "poster": "6kbAMLteGO8yyewYau6bJ683sw7.jpg",
+  "minutes": null
+ },
+ "loki": {
+  "tmdb": "https://www.themoviedb.org/tv/84958",
+  "poster": "kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+  "minutes": null
+ },
+ "what-if": {
+  "tmdb": "https://www.themoviedb.org/tv/91363",
+  "poster": "lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+  "minutes": null
+ },
+ "hawkeye": {
+  "tmdb": "https://www.themoviedb.org/tv/88329",
+  "poster": "ct5pNE5dDHryHLDnxyZPYcqO1sz.jpg",
+  "minutes": null
+ },
+ "moon-knight": {
+  "tmdb": "https://www.themoviedb.org/tv/92749",
+  "poster": "9K3lbMf8TKvL9xGEbzi7TggWCNQ.jpg",
+  "minutes": null
+ },
+ "ms-marvel": {
+  "tmdb": "https://www.themoviedb.org/tv/92782",
+  "poster": "3HWWh92kZbD7odwJX7nKmXNZsYo.jpg",
+  "minutes": null
+ },
+ "she-hulk": {
+  "tmdb": "https://www.themoviedb.org/tv/92783",
+  "poster": "5xz2orV8f0usyrfGNshcoXHmiaV.jpg",
+  "minutes": null
+ },
+ "secret-invasion": {
+  "tmdb": "https://www.themoviedb.org/tv/114472",
+  "poster": "3rINdUPSy9AklJg74jWHOyUXuZd.jpg",
+  "minutes": null
+ },
+ "echo": {
+  "tmdb": "https://www.themoviedb.org/tv/122226",
+  "poster": "vFyJH630cF68LohVYjQW49074Sy.jpg",
+  "minutes": null
+ },
+ "x-men-97": {
+  "tmdb": "https://www.themoviedb.org/tv/138502",
+  "poster": "2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+  "minutes": null
+ },
+ "agatha": {
+  "tmdb": "https://www.themoviedb.org/tv/138501",
+  "poster": "mGsxKwXUjojitRv2E9qMTbxbBRd.jpg",
+  "minutes": null
+ },
+ "daredevil-born-again": {
+  "tmdb": "https://www.themoviedb.org/tv/202555",
+  "poster": "xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+  "minutes": null
+ },
+ "ironheart": {
+  "tmdb": "https://www.themoviedb.org/tv/114471",
+  "poster": "dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg",
+  "minutes": null
+ },
+ "x-men-first-class": {
+  "tmdb": "https://www.themoviedb.org/movie/49538",
+  "poster": "hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+  "minutes": 132
+ },
+ "x-men-origins-wolverine": {
+  "tmdb": "https://www.themoviedb.org/movie/2080",
+  "poster": "yj8LbTju1p7CUJg7US2unSBk33s.jpg",
+  "minutes": 107
+ },
+ "x-men": {
+  "tmdb": "https://www.themoviedb.org/movie/36657",
+  "poster": "bRDAc4GogyS9ci3ow7UnInOcriN.jpg",
+  "minutes": 104
+ },
+ "x2": {
+  "tmdb": "https://www.themoviedb.org/movie/36658",
+  "poster": "bst4alFUXCxISwdRUKSMhhkrX1M.jpg",
+  "minutes": 133
+ },
+ "last-stand": {
+  "tmdb": "https://www.themoviedb.org/movie/36668",
+  "poster": "a2xicU8DpKtRizOHjQLC1JyCSRS.jpg",
+  "minutes": 104
+ },
+ "the-wolverine": {
+  "tmdb": "https://www.themoviedb.org/movie/76170",
+  "poster": "t2wVAcoRlKvEIVSbiYDb8d0QqqS.jpg",
+  "minutes": 126
+ },
+ "days-of-future-past": {
+  "tmdb": "https://www.themoviedb.org/movie/127585",
+  "poster": "tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+  "minutes": 132
+ },
+ "apocalypse": {
+  "tmdb": "https://www.themoviedb.org/movie/246655",
+  "poster": "ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
+  "minutes": 144
+ },
+ "dark-phoenix": {
+  "tmdb": "https://www.themoviedb.org/movie/320288",
+  "poster": "cCTJPelKGLhALq3r51A9uMonxKj.jpg",
+  "minutes": 114
+ },
+ "new-mutants": {
+  "tmdb": "https://www.themoviedb.org/movie/340102",
+  "poster": "xiDGcXJTvu1lazFRYip6g1eLt9c.jpg",
+  "minutes": 94
+ },
+ "deadpool": {
+  "tmdb": "https://www.themoviedb.org/movie/293660",
+  "poster": "3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+  "minutes": 108
+ },
+ "deadpool-2": {
+  "tmdb": "https://www.themoviedb.org/movie/383498",
+  "poster": "gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
+  "minutes": 120
+ },
+ "logan": {
+  "tmdb": "https://www.themoviedb.org/movie/263115",
+  "poster": "fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+  "minutes": 137
+ },
+ "spider-man-2002": {
+  "tmdb": "https://www.themoviedb.org/movie/557",
+  "poster": "or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+  "minutes": 121
+ },
+ "spider-man-2": {
+  "tmdb": "https://www.themoviedb.org/movie/558",
+  "poster": "aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+  "minutes": 127
+ },
+ "spider-man-3": {
+  "tmdb": "https://www.themoviedb.org/movie/559",
+  "poster": "qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+  "minutes": 139
+ },
+ "amazing-spider-man": {
+  "tmdb": "https://www.themoviedb.org/movie/1930",
+  "poster": "3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg",
+  "minutes": 136
+ },
+ "amazing-spider-man-2": {
+  "tmdb": "https://www.themoviedb.org/movie/102382",
+  "poster": "bU7nTmvmy0h3VUP01v1T2imgH6N.jpg",
+  "minutes": 141
+ },
+ "fantastic-four-2005": {
+  "tmdb": "https://www.themoviedb.org/movie/9738",
+  "poster": "4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
+  "minutes": 125
+ },
+ "silver-surfer": {
+  "tmdb": "https://www.themoviedb.org/movie/1979",
+  "poster": "9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg",
+  "minutes": 92
+ },
+ "loki-2": {
+  "tmdb": "https://www.themoviedb.org/tv/84958",
+  "poster": "eP0gsotw38OI0cowI4RO1WXFpkg.jpg",
+  "minutes": null
+ },
+ "netflix-shows": {
+  "tmdb": "https://www.themoviedb.org/tv/61889",
+  "poster": "QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+  "minutes": null
+ },
+ "daredevil-born-again-2": {
+  "tmdb": "https://www.themoviedb.org/tv/202555",
+  "poster": "timvsedxh5ce795tsv6EDTZmmXW.jpg",
+  "minutes": null
+ },
+ "wonder-man": {
+  "tmdb": "https://www.themoviedb.org/tv/198178",
+  "poster": "6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
+  "minutes": null
+ },
+ "punisher-special": {
+  "tmdb": "https://www.themoviedb.org/movie/1439930",
+  "poster": "qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+  "minutes": 51
+ },
+ "brand-new-day": {
+  "tmdb": "https://www.themoviedb.org/movie/969681",
+  "poster": "bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+  "minutes": 145
+ },
+ "visionquest": {
+  "tmdb": "https://www.themoviedb.org/tv/213375",
+  "poster": "WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+  "minutes": null
+ }
+}

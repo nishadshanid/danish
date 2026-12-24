@@ -1,0 +1,280 @@
+{
+  "id": "rishyasringa",
+  "seriesTitle": "Cinema × Epic",
+  "title": "ഒരു കഥാപാത്രം, രണ്ട് ഇതിഹാസങ്ങൾ",
+  "transitionSec": 0.2667,
+  "transition": "whip",
+  "platform": "youtube",
+  "grade": {
+    "warm": 0.15,
+    "leak": 0.1,
+    "vignette": 0.5
+  },
+  "audio": {
+    "narration": "audio/narration-rishyasringa.wav",
+    "bgm": "audio/bgm-rishyasringa.wav",
+    "bgmVolume": 0.5,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.35
+    }
+  },
+  "shots": [
+    {
+      "scene": "rsHook",
+      "durationSec": 4,
+      "props": {
+        "pointAt": 1.3,
+        "at": 2.7,
+        "at2": 4.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "വൈശാലി സിനിമയിലെ ഈ കഥാപാത്രവും രാമായണത്തിലെ ശ്രീരാമനും തമ്മിൽ എന്തെങ്കിലും ബന്ധമുണ്ടോ?"
+    },
+    {
+      "scene": "rsIntro",
+      "durationSec": 4,
+      "props": {
+        "at": 1.4
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമ്മൾ വൈശാലി സിനിമയിൽ കണ്ടത്"
+    },
+    {
+      "scene": "rsFumble",
+      "durationSec": 4,
+      "props": {
+        "v": 1,
+        "at": 0.2,
+        "failAt": 0.95,
+        "at2": 1.54,
+        "ahemAt": 2.74
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "റിഷ്... ഋഷ്യശ്രി... ഋഷ്യശൃംഗനെ... (ഹ്ഹും)"
+    },
+    {
+      "scene": "rsSticker",
+      "durationSec": 4,
+      "props": {
+        "at": 0.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഈ കഥാപാത്രത്തെയാണ്."
+    },
+    {
+      "scene": "rsForest",
+      "durationSec": 4,
+      "props": {
+        "at": 1.39
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "കാട്ടിൽ വളർന്ന, സ്ത്രീകളെക്കുറിച്ച് പോലും അറിയാത്ത ഒരു മുനികുമാരൻ!"
+    },
+    {
+      "scene": "rsHook",
+      "durationSec": 4,
+      "props": {
+        "v": 2,
+        "pointAt": 0.2,
+        "at": 1.25,
+        "at2": 2.1
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ ഈ കഥാപാത്രവും രാമായണവുമായി എന്താണ് ബന്ധം?"
+    },
+    {
+      "scene": "rsDrought",
+      "durationSec": 4,
+      "props": {
+        "at": 0.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അംഗരാജ്യത്ത് മഴയില്ലാതായപ്പോൾ,"
+    },
+    {
+      "scene": "rsProphecy",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.17,
+          0.87,
+          1.73
+        ],
+        "at": 2.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഈ കഥാപാത്രത്തെ രാജ്യത്തെത്തിച്ചാൽ മഴ പെയ്യുമെന്ന് രാജഗുരു പറയുന്നു."
+    },
+    {
+      "scene": "rsJourney",
+      "durationSec": 4,
+      "props": {
+        "at": 1.0,
+        "at2": 3.25
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെയാണ് വൈശാലി അദ്ദേഹത്തെ കാട്ടിൽ നിന്ന് അംഗരാജ്യത്തിലേക്ക് കൊണ്ടുവരുന്നത്."
+    },
+    {
+      "scene": "rsRamayana",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "overlays": [],
+      "narration": "എന്നാൽ രാമായണത്തിലോട്ട് വരുമ്പോൾ"
+    },
+    {
+      "scene": "rsDasharatha",
+      "durationSec": 4,
+      "props": {
+        "at": 2.08
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അയോധ്യയിലെ രാജാവായ ദശരഥന് മക്കളില്ലാതിരുന്നപ്പോൾ,"
+    },
+    {
+      "scene": "rsFumble",
+      "durationSec": 4,
+      "props": {
+        "v": 2,
+        "at": 0.2,
+        "failAt": 0.98,
+        "ahemAt": 1.19
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പുത്രകാമേഷ്... (ഹ്ഹും)"
+    },
+    {
+      "scene": "rsYagam",
+      "durationSec": 4,
+      "props": {
+        "at": 1.1
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പുത്രകാമേഷ്ടി യാഗം നടത്താൻ നിയോഗിക്കപ്പെട്ടത്"
+    },
+    {
+      "scene": "rsSuccess",
+      "durationSec": 4,
+      "props": {
+        "at": 0.6,
+        "at2": 1.55,
+        "holdSec": 0.8
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതേ ഋഷ്യശൃംഗനെയാണ്!"
+    },
+    {
+      "scene": "rsYagam",
+      "durationSec": 4,
+      "props": {
+        "v": 2,
+        "at": 0.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അദ്ദേഹം നടത്തിയ യാഗത്തിന്റെ ഫലമായാണ്"
+    },
+    {
+      "scene": "rsBrothers",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.79,
+          1.53,
+          2.25,
+          3.03
+        ],
+        "at2": 3.8
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ദശരഥന് രാമനും ഭരതനും ലക്ഷ്മണനും ശത്രുഘ്നനും ജനിക്കുന്നത്!"
+    },
+    {
+      "scene": "rsBridge",
+      "durationSec": 4,
+      "props": {
+        "v": 1,
+        "at": 2.0
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതായത്, വൈശാലിയിൽ ഒരു രാജ്യത്തിന് മഴ കൊണ്ടുവന്ന"
+    },
+    {
+      "scene": "rsFumble",
+      "durationSec": 4,
+      "props": {
+        "v": 3,
+        "at": 0.2,
+        "failAt": 0.52,
+        "at2": 1.17
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഋഷ്യ... ഈ കഥാപാത്രം,"
+    },
+    {
+      "scene": "rsBridge",
+      "durationSec": 4,
+      "props": {
+        "v": 2,
+        "at": 1.05,
+        "at2": 2.05
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "രാമായണത്തിൽ ശ്രീരാമന്റെ ജനനത്തിനും കാരണക്കാരനായി!"
+    },
+    {
+      "scene": "rsThree",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.16,
+          1.18,
+          2.36
+        ]
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഒരു കഥാപാത്രം, രണ്ട് ഇതിഹാസങ്ങൾ, ഇത്രയും രസകരമായ കാര്യങ്ങൾ!"
+    },
+    {
+      "scene": "rsOutro",
+      "durationSec": 4,
+      "props": {
+        "at": 1.3,
+        "holdSec": 1.5
+      },
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 1.0,
+          "ml": "Follow",
+          "y": 1370
+        }
+      ],
+      "narration": "ഇതുപോലെയുള്ള സിനിമാ വിശേഷങ്ങൾക്കായി ഫോളോ ചെയ്യൂ, Danish of All Trades!"
+    }
+  ]
+}

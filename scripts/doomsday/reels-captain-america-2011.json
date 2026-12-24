@@ -1,0 +1,1450 @@
+{
+ "dir": "public/doomsday/cap1",
+ "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+ "srcSize": [
+  3840,
+  2160
+ ],
+ "reels": {
+  "a1-m": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.58,
+   "segs": [
+    [
+     120.0,
+     0.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     123.6,
+     2.4,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-THJ1kTC6UFs.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "b1-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.72,
+   "segs": [
+    [
+     9.4,
+     1.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "b1-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 4.23,
+   "segs": [
+    [
+     11.0,
+     4.2,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "b2-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.92,
+   "segs": [
+    [
+     143.1,
+     2.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "b2-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.28,
+   "segs": [
+    [
+     107.7,
+     2.9,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "b3-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.95,
+   "segs": [
+    [
+     126.0,
+     2.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-THJ1kTC6UFs.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "c1-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.27,
+   "segs": [
+    [
+     6.3,
+     1.9,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "c1-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.48,
+   "segs": [
+    [
+     6.6,
+     1.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "c1-2": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.85,
+   "segs": [
+    [
+     26.0,
+     5.1,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "c1-3": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.9,
+   "segs": [
+    [
+     25.2,
+     2.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     27.3,
+     0.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "c2-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.57,
+   "segs": [
+    [
+     99.6,
+     1.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     105.5,
+     1.85,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.35,
+   "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "c2-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.23,
+   "segs": [
+    [
+     48.95,
+     3.45,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     52.5,
+     1.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "c3-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.07,
+   "segs": [
+    [
+     131.6,
+     2.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     194.3,
+     1.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     197.6,
+     2.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "c3-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.63,
+   "segs": [
+    [
+     251.7,
+     6.3,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "c4-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.47,
+   "segs": [
+    [
+     15.0,
+     5.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-rtSrWn7eYbU.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "c4-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 4.93,
+   "segs": [
+    [
+     26.0,
+     7.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     70.0,
+     3.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-rtSrWn7eYbU.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "d1-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.57,
+   "segs": [
+    [
+     80.6,
+     2.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "d1-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 1.12,
+   "segs": [
+    [
+     89.6,
+     1.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "d1-2": {
+   "w": 1080,
+   "h": 1920,
+   "need": 5.86,
+   "segs": [
+    [
+     118.6,
+     9.3,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "d2-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.02,
+   "segs": [
+    [
+     58.5,
+     4.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ajNwoS3Nsas.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "d2-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.86,
+   "segs": [
+    [
+     80.6,
+     1.9,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "d2-2": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.27,
+   "segs": [
+    [
+     108.6,
+     5.7,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "d3-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.37,
+   "segs": [
+    [
+     100.0,
+     2.4,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ajNwoS3Nsas.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "d3-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.68,
+   "segs": [
+    [
+     96.1,
+     1.1,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     97.3,
+     3.9,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "d4-c0": {
+   "w": 740,
+   "h": 552,
+   "need": 4.58,
+   "segs": [
+    [
+     199.7,
+     4.2,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "d4-c1": {
+   "w": 740,
+   "h": 552,
+   "need": 2.61,
+   "segs": [
+    [
+     190.5,
+     2.4,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-dmb2k5e-_w4.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "d4-c2": {
+   "w": 740,
+   "h": 552,
+   "need": 1.61,
+   "segs": [
+    [
+     96.0,
+     3.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ajNwoS3Nsas.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "d5-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.77,
+   "segs": [
+    [
+     122.4,
+     2.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     127.05,
+     1.05,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-JerVrbLldXw.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "e1-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 1.76,
+   "segs": [
+    [
+     128.8,
+     2.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-THJ1kTC6UFs.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e1-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 1.86,
+   "segs": [
+    [
+     140.4,
+     5.9,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     151.95,
+     2.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     154.5,
+     3.1,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-THJ1kTC6UFs.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e1-2": {
+   "w": 1080,
+   "h": 1920,
+   "need": 2.03,
+   "segs": [
+    [
+     157.75,
+     5.75,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-THJ1kTC6UFs.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e2-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 1.87,
+   "segs": [
+    [
+     83.3,
+     3.2,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e2-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.83,
+   "segs": [
+    [
+     89.45,
+     1.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     91.7,
+     2.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     93.75,
+     1.1,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-W4DlMggBPvc.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    140,
+    1920,
+    800
+   ]
+  },
+  "e3-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.25,
+   "segs": [
+    [
+     63.8,
+     2.1,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     72.7,
+     1.9,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e4-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 1.85,
+   "segs": [
+    [
+     86.7,
+     1.7,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     88.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e4-1": {
+   "w": 1080,
+   "h": 1920,
+   "need": 4.15,
+   "segs": [
+    [
+     139.95,
+     4.45,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     144.5,
+     6.3,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     150.9,
+     2.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e5-0": {
+   "w": 1080,
+   "h": 1920,
+   "need": 3.27,
+   "segs": [
+    [
+     162.4,
+     6.0,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-1iDIXDgXyXY.mp4",
+   "srcSize": [
+    3840,
+    2160
+   ],
+   "srcBox": [
+    0,
+    280,
+    3840,
+    1600
+   ]
+  },
+  "e5-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.98,
+   "segs": [
+    [
+     122.75,
+     4.3,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ORPBvVqdVIQ.mp4",
+   "srcSize": [
+    1280,
+    720
+   ],
+   "srcBox": [
+    0,
+    0,
+    1280,
+    720
+   ]
+  },
+  "e5-2": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.92,
+   "segs": [
+    [
+     117.3,
+     5.3,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ORPBvVqdVIQ.mp4",
+   "srcSize": [
+    1280,
+    720
+   ],
+   "srcBox": [
+    0,
+    0,
+    1280,
+    720
+   ]
+  },
+  "e6-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.07,
+   "segs": [
+    [
+     132.5,
+     4.1,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ORPBvVqdVIQ.mp4",
+   "srcSize": [
+    1280,
+    720
+   ],
+   "srcBox": [
+    0,
+    0,
+    1280,
+    720
+   ]
+  },
+  "e6-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.61,
+   "segs": [
+    [
+     170.4,
+     4.6,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ORPBvVqdVIQ.mp4",
+   "srcSize": [
+    1280,
+    720
+   ],
+   "srcBox": [
+    0,
+    0,
+    1280,
+    720
+   ]
+  },
+  "f1-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.37,
+   "segs": [
+    [
+     60.5,
+     5.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-21WaGYBlb9M.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "f1-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.33,
+   "segs": [
+    [
+     155.1,
+     4.7,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-21WaGYBlb9M.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "f2-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.47,
+   "segs": [
+    [
+     0.3,
+     7.7,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-gZa82Xz1nys.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "f2-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 2.18,
+   "segs": [
+    [
+     116.8,
+     7.7,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-gZa82Xz1nys.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  },
+  "f3-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.8,
+   "segs": [
+    [
+     65.3,
+     3.5,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     74.75,
+     1.45,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-eOrNdBpGMv8.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    22,
+    1920,
+    1036
+   ]
+  },
+  "f4-0": {
+   "w": 1080,
+   "h": 452,
+   "need": 1.57,
+   "segs": [
+    [
+     127.2,
+     1.8,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-ORPBvVqdVIQ.mp4",
+   "srcSize": [
+    1280,
+    720
+   ],
+   "srcBox": [
+    0,
+    0,
+    1280,
+    720
+   ]
+  },
+  "f4-1": {
+   "w": 1080,
+   "h": 452,
+   "need": 3.0,
+   "segs": [
+    [
+     142.2,
+     3.2,
+     0.5,
+     0.5,
+     1.0,
+     0.5
+    ]
+   ],
+   "maxSlow": 1.3,
+   "src": "media-src/doomsday/captain-america-2011/yt-gZa82Xz1nys.mp4",
+   "srcSize": [
+    1920,
+    1080
+   ],
+   "srcBox": [
+    0,
+    132,
+    1920,
+    816
+   ]
+  }
+ }
+}

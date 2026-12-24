@@ -1,0 +1,236 @@
+{
+ "iron-man": {
+  "gross": 585800000,
+  "page": "Iron Man (2008 film)"
+ },
+ "incredible-hulk": {
+  "gross": 265000000,
+  "page": "The Incredible Hulk (film)"
+ },
+ "iron-man-2": {
+  "gross": 623900000,
+  "page": "Iron Man 2"
+ },
+ "thor": {
+  "gross": 449300000,
+  "page": "Thor (film)"
+ },
+ "captain-america-first-avenger": {
+  "gross": 370600000,
+  "page": "Captain America: The First Avenger"
+ },
+ "avengers": {
+  "gross": 1520000000,
+  "page": "The Avengers (2012 film)"
+ },
+ "iron-man-3": {
+  "gross": 1215000000,
+  "page": "Iron Man 3"
+ },
+ "thor-dark-world": {
+  "gross": 644800000,
+  "page": "Thor: The Dark World"
+ },
+ "winter-soldier": {
+  "gross": 714400000,
+  "page": "Captain America: The Winter Soldier"
+ },
+ "guardians": {
+  "gross": 773300000,
+  "page": "Guardians of the Galaxy (film)",
+  "note": "infobox gives a range ($772.8\u2013773.3 million); upper figure typed in by hand"
+ },
+ "age-of-ultron": {
+  "gross": 1405000000,
+  "page": "Avengers: Age of Ultron"
+ },
+ "ant-man": {
+  "gross": 519299999,
+  "page": "Ant-Man (film)"
+ },
+ "civil-war": {
+  "gross": 1155000000,
+  "page": "Captain America: Civil War"
+ },
+ "doctor-strange": {
+  "gross": 677800000,
+  "page": "Doctor Strange (2016 film)"
+ },
+ "guardians-2": {
+  "gross": 869100000,
+  "page": "Guardians of the Galaxy Vol. 2"
+ },
+ "homecoming": {
+  "gross": 880900000,
+  "page": "Spider-Man: Homecoming"
+ },
+ "ragnarok": {
+  "gross": 855000000,
+  "page": "Thor: Ragnarok"
+ },
+ "black-panther": {
+  "gross": 1350000000,
+  "page": "Black Panther (film)"
+ },
+ "infinity-war": {
+  "gross": 2052000000,
+  "page": "Avengers: Infinity War"
+ },
+ "ant-man-wasp": {
+  "gross": 622700000,
+  "page": "Ant-Man and the Wasp"
+ },
+ "captain-marvel": {
+  "gross": 1131000000,
+  "page": "Captain Marvel (film)"
+ },
+ "endgame": {
+  "gross": 2942000000,
+  "page": "Avengers: Endgame"
+ },
+ "far-from-home": {
+  "gross": 1133000000,
+  "page": "Spider-Man: Far From Home"
+ },
+ "black-widow": {
+  "gross": 379800000,
+  "page": "Black Widow (2021 film)"
+ },
+ "shang-chi": {
+  "gross": 432200000,
+  "page": "Shang-Chi and the Legend of the Ten Rings"
+ },
+ "eternals": {
+  "gross": 402100000,
+  "page": "Eternals (film)"
+ },
+ "no-way-home": {
+  "gross": 1921000000,
+  "page": "Spider-Man: No Way Home"
+ },
+ "multiverse-of-madness": {
+  "gross": 955800000,
+  "page": "Doctor Strange in the Multiverse of Madness"
+ },
+ "love-and-thunder": {
+  "gross": 760900000,
+  "page": "Thor: Love and Thunder"
+ },
+ "wakanda-forever": {
+  "gross": 859200000,
+  "page": "Black Panther: Wakanda Forever"
+ },
+ "quantumania": {
+  "gross": 476100000,
+  "page": "Ant-Man and the Wasp: Quantumania"
+ },
+ "guardians-3": {
+  "gross": 845600000,
+  "page": "Guardians of the Galaxy Vol. 3"
+ },
+ "the-marvels": {
+  "gross": 206100000,
+  "page": "The Marvels"
+ },
+ "deadpool-wolverine": {
+  "gross": 1338000000,
+  "page": "Deadpool & Wolverine"
+ },
+ "brave-new-world": {
+  "gross": 415000000,
+  "page": "Captain America: Brave New World"
+ },
+ "thunderbolts": {
+  "gross": 382400000,
+  "page": "Thunderbolts*"
+ },
+ "fantastic-four-first-steps": {
+  "gross": 521900000,
+  "page": "The Fantastic Four: First Steps"
+ },
+ "punisher-special": null,
+ "brand-new-day": {
+  "gross": 2526000000,
+  "page": "Spider-Man: Brand New Day"
+ },
+ "x-men-first-class": {
+  "gross": 353000000,
+  "page": "X-Men: First Class"
+ },
+ "x-men-origins-wolverine": {
+  "gross": 373000000,
+  "page": "X-Men Origins: Wolverine"
+ },
+ "x-men": {
+  "gross": 296300000,
+  "page": "X-Men (film)"
+ },
+ "x2": {
+  "gross": 407700000,
+  "page": "X2 (film)"
+ },
+ "last-stand": {
+  "gross": 460000000,
+  "page": "X-Men: The Last Stand"
+ },
+ "the-wolverine": {
+  "gross": 414800000,
+  "page": "The Wolverine (film)"
+ },
+ "days-of-future-past": {
+  "gross": 747900000,
+  "page": "X-Men: Days of Future Past"
+ },
+ "apocalypse": {
+  "gross": 545000000,
+  "page": "X-Men: Apocalypse"
+ },
+ "dark-phoenix": {
+  "gross": 252400000,
+  "page": "Dark Phoenix (film)"
+ },
+ "new-mutants": {
+  "gross": 49200000,
+  "page": "The New Mutants (film)"
+ },
+ "deadpool": {
+  "gross": 782600000,
+  "page": "Deadpool (film)"
+ },
+ "deadpool-2": {
+  "gross": 786000000,
+  "page": "Deadpool 2"
+ },
+ "logan": {
+  "gross": 619200000,
+  "page": "Logan (film)"
+ },
+ "spider-man-2002": {
+  "gross": 810900000,
+  "page": "Spider-Man (2002 film)"
+ },
+ "spider-man-2": {
+  "gross": 797000000,
+  "page": "Spider-Man 2"
+ },
+ "spider-man-3": {
+  "gross": 896300000,
+  "page": "Spider-Man 3"
+ },
+ "amazing-spider-man": {
+  "gross": 758700000,
+  "page": "The Amazing Spider-Man (film)"
+ },
+ "amazing-spider-man-2": {
+  "gross": 717000000,
+  "page": "The Amazing Spider-Man 2"
+ },
+ "fantastic-four-2005": {
+  "gross": 333500000,
+  "page": "Fantastic Four (2005 film)"
+ },
+ "silver-surfer": {
+  "gross": 301900000,
+  "page": "Fantastic Four: Rise of the Silver Surfer"
+ }
+}

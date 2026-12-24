@@ -1,0 +1,89 @@
+{
+  "id": "channel-intro",
+  "seriesTitle": "Danish of all Trades",
+  "title": "ചാനൽ ആമുഖം",
+  "transitionSec": 0.4,
+  "shots": [
+    {
+      "scene": "cardHook", "durationSec": 5,
+      "pills": [{ "at": 0.3, "ml": "ജാക്ക് ഓഫ് ഓൾ ട്രേഡ്സ്?", "en": "Jack of all trades?" }],
+      "overlays": [{ "type": "float", "words": [
+        { "text": "എല്ലാം കുറച്ചറിയും…", "x": 540, "y": 1480, "at": 1.4, "size": 50, "color": "#F7E3AE" },
+        { "text": "ഒന്നിലും ആഴമില്ല?", "x": 540, "y": 1580, "at": 2.4, "size": 50, "color": "#FFB0A8" } ] }],
+      "narration": "ജാക്ക് ഓഫ് ഓൾ ട്രേഡ്സ്… എല്ലാം കുറച്ചറിയും, ഒന്നിലും ആഴമില്ല. അല്ലേ?"
+    },
+    {
+      "scene": "hostIntro", "durationSec": 5,
+      "pills": [{ "at": 2.3, "ml": "ഞാൻ ഡാനിഷ്", "en": "I'm Danish" }],
+      "overlays": [{ "type": "stamp", "at": 0.4, "until": 1.5, "ml": "ജാക്ക് അല്ല!", "en": "Not Jack", "x": 540, "y": 1000, "rotate": -10, "color": "red" }],
+      "narration": "പക്ഷേ ഞാൻ ജാക്ക് അല്ല. ഞാൻ ഡാനിഷ്!"
+    },
+    {
+      "scene": "sports", "durationSec": 5,
+      "pills": [{ "at": 0.2, "ml": "എനിക്ക് സ്പോർട്സ് ഇഷ്ടം", "en": "I love sports" }],
+      "overlays": [{ "type": "float", "words": [{ "text": "ഗോൾ!", "x": 880, "y": 820, "at": 2.3, "size": 90, "color": "#F0CB74" }] }],
+      "narration": "എനിക്ക് സ്പോർട്സ് ഇഷ്ടമാണ്…"
+    },
+    {
+      "scene": "music", "durationSec": 5,
+      "pills": [{ "at": 0.2, "ml": "സംഗീതം ഇഷ്ടം", "en": "I love music" }],
+      "narration": "സംഗീതം ഇഷ്ടമാണ്…"
+    },
+    {
+      "scene": "cinema", "durationSec": 5,
+      "pills": [{ "at": 0.2, "ml": "സിനിമ ഇഷ്ടം", "en": "I love cinema" }],
+      "narration": "സിനിമ — അത് പിന്നെ പറയണ്ടല്ലോ!"
+    },
+    {
+      "scene": "historyLang", "durationSec": 4,
+      "pills": [{ "at": 0.2, "ml": "ചരിത്രം · ഭാഷ", "en": "History & language" }],
+      "narration": "ചരിത്രം, ഭാഷ, വാക്കുകളുടെ കഥകൾ…"
+    },
+    {
+      "scene": "sciTech", "durationSec": 4,
+      "pills": [{ "at": 0.2, "ml": "ശാസ്ത്രം · ടെക്", "en": "Science & tech" }],
+      "narration": "ശാസ്ത്രം, ടെക്നോളജി…"
+    },
+    {
+      "scene": "foodTravel", "durationSec": 4,
+      "pills": [{ "at": 0.2, "ml": "ഭക്ഷണം · യാത്ര", "en": "Food & travel" }],
+      "narration": "ഭക്ഷണം, യാത്രകൾ…"
+    },
+    {
+      "scene": "booksArt", "durationSec": 4,
+      "pills": [{ "at": 0.2, "ml": "പുസ്തകം · കല", "en": "Books & art" }],
+      "narration": "പുസ്തകങ്ങൾ, കല…"
+    },
+    {
+      "scene": "montage", "durationSec": 6,
+      "pills": [{ "at": 0.2, "ml": "എല്ലാം എനിക്ക് ഇഷ്ടം", "en": "I love it all" }],
+      "overlays": [
+        { "type": "counter", "at": 1.2, "len": 1.2, "from": 0, "to": 7, "suffix": "+", "labelMl": "വിഷയങ്ങൾ… ഇനിയും", "labelEn": "topics, and counting", "y": 1430 },
+        { "type": "quote", "at": 3.3, "ml": "എല്ലാം — ആഴത്തിൽ", "en": "everything, in depth", "y": 380 }
+      ],
+      "narration": "സത്യം പറഞ്ഞാൽ, എനിക്ക് എല്ലാം ഇഷ്ടമാണ് — അതും ആഴത്തിൽ അറിയാൻ."
+    },
+    {
+      "scene": "logoReveal", "durationSec": 6,
+      "overlays": [{ "type": "caption", "at": 2.7, "ml": "എല്ലാ വിഷയങ്ങളും · വിശദമായി", "en": "Every topic, in depth", "y": 1500, "size": 44 }],
+      "narration": "അതാണ് എന്നെ ഇങ്ങനെയാക്കിയത് — ഡാനിഷ് ഓഫ് ഓൾ ട്രേഡ്സ്."
+    },
+    {
+      "scene": "hostOutro", "durationSec": 5,
+      "pills": [{ "at": 0.2, "ml": "ഏത് വിഷയം വേണം?", "en": "Which topic next?" }],
+      "overlays": [
+        { "type": "caption", "at": 0.6, "ml": "കമന്റ് ചെയ്യൂ", "en": "comment below", "y": 420, "size": 38 },
+        { "type": "cta", "at": 1.2, "ml": "ഫോളോ ചെയ്യൂ", "y": 1620 }
+      ],
+      "narration": "ഏത് വിഷയവും, വിശദമായി — ഇവിടെ. ഫോളോ ചെയ്യൂ, നിങ്ങൾക്ക് അറിയേണ്ട വിഷയം കമന്റ് ചെയ്യൂ!"
+    }
+  ],
+  "audio": {
+    "narration": "audio/narration-channel-intro.wav",
+    "bgm": "audio/bgm-intro.wav",
+    "bgmVolume": 0.45,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": { "transition": "audio/sfx/whoosh.wav", "reveal": "audio/sfx/chime.wav", "volume": 0.45 }
+  }
+}

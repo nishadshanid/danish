@@ -1,0 +1,132 @@
+{
+ "id": "loki",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "The 2012 Loki escapes with the Tesseract during Endgame's time heist, and is arrested at once by the Time Variance Authority (TVA).",
+  "The TVA guards one 'Sacred Timeline'. Agent Mobius recruits Loki to hunt a dangerous variant: another Loki.",
+  "That variant is Sylvie. The two get stranded on Lamentis-1, a moon about to be destroyed, and grow close.",
+  "They find out the TVA's agents are variants with wiped memories, and the Time-Keepers are fake.",
+  "In the Void at the End of Time, Loki meets other Lokis and the cloud monster Alioth.",
+  "Past Alioth, in a castle, they meet He Who Remains, the man who built the TVA. Sylvie kills him, and the single timeline splits into a multiverse."
+ ],
+ "matters": "This is where the multiverse breaks open. He Who Remains warns that his other versions will go to war across realities. Tom Hiddleston's Loki is back in Avengers: Doomsday.",
+ "quiz": [
+  {
+   "q": "What does TVA stand for?",
+   "o": [
+    "Time Vault Agency",
+    "Time Variance Authority",
+    "Temporal Vigilance Army",
+    "Timeline Verification Authority"
+   ],
+   "a": 1,
+   "why": "They prune any branch that strays from the Sacred Timeline."
+  },
+  {
+   "q": "Which agent recruits Loki?",
+   "o": [
+    "Hunter B-15",
+    "Ravonna Renslayer",
+    "Mobius",
+    "Miss Minutes"
+   ],
+   "a": 2,
+   "why": "Mobius M. Mobius, who loves jet skis."
+  },
+  {
+   "q": "Where are Loki and Sylvie stranded?",
+   "o": [
+    "Sakaar",
+    "Lamentis-1",
+    "Vormir",
+    "Titan"
+   ],
+   "a": 1,
+   "why": "A moon about to be crushed by its planet."
+  },
+  {
+   "q": "What is Alioth?",
+   "o": [
+    "A Loki variant",
+    "A storm-like creature in the Void",
+    "A TVA weapon",
+    "Kang's ship"
+   ],
+   "a": 1,
+   "why": "It eats whatever gets pruned into the Void."
+  },
+  {
+   "q": "Who is at the end of time?",
+   "o": [
+    "Kang the Conqueror",
+    "He Who Remains",
+    "The Time-Keepers",
+    "Thanos"
+   ],
+   "a": 1,
+   "why": "A variant of Kang who kept the timeline in one line."
+  }
+ ],
+ "games": [
+  {
+   "type": "match",
+   "title": "Meet the Lokis",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Sylvie",
+     "The variant the TVA is hunting"
+    ],
+    [
+     "Classic Loki",
+     "Faked his death to hide from Thanos"
+    ],
+    [
+     "Kid Loki",
+     "Killed his own Thor"
+    ],
+    [
+     "Alligator Loki",
+     "An actual alligator"
+    ],
+    [
+     "President Loki",
+     "Turns on the other Lokis"
+    ],
+    [
+     "Boastful Loki",
+     "Brags about wins nobody saw"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Loki is arrested by the TVA"
+    },
+    {
+     "label": "Mobius recruits him"
+    },
+    {
+     "label": "Stranded on Lamentis-1"
+    },
+    {
+     "label": "Loki is pruned into the Void"
+    },
+    {
+     "label": "They face Alioth"
+    },
+    {
+     "label": "He Who Remains is killed"
+    }
+   ]
+  }
+ ]
+}

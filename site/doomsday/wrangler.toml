@@ -1,0 +1,9 @@
+# Cloudflare Pages settings for the Doomsday Countdown site (the challenge server lives in functions/).
+name = "doomsdaycountdown"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "doomsday-challenge"
+database_id = "0ad225b1-19e3-4ec4-8225-3587656cb0e5"

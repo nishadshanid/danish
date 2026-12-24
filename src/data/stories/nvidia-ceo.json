@@ -1,0 +1,294 @@
+{
+  "id": "nvidia-ceo",
+  "seriesTitle": "Tech News",
+  "title": "NVIDIA CEO രാജിവെച്ചു!",
+  "transitionSec": 0.2667,
+  "transition": "whip",
+  "platform": "youtube",
+  "grade": {
+    "warm": 0.1,
+    "leak": 0.1,
+    "vignette": 0.6
+  },
+  "audio": {
+    "narration": "audio/narration-nvidia-ceo.wav",
+    "bgm": "audio/bgm-nvidia-ceo.wav",
+    "bgmVolume": 0.55,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.35
+    }
+  },
+  "shots": [
+    {
+      "scene": "nvBreaking",
+      "durationSec": 4,
+      "props": {
+        "pillAt": 1.1,
+        "logoAt": 3.25,
+        "photoAt": 4.5,
+        "stampAt": 5.15
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ലോകത്തിലെ ഏറ്റവും വലിയ AI ചിപ്പ് നിർമ്മാതാക്കളിലൊന്നായ NVIDIA-യുടെ CEO, Jensen Huang രാജിവെച്ചിരിക്കുന്നു!"
+    },
+    {
+      "scene": "nvQuestion",
+      "durationSec": 4,
+      "props": {
+        "at": 0.25
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "കാരണം എന്താണെന്നല്ലേ?"
+    },
+    {
+      "scene": "nvComedy",
+      "durationSec": 4,
+      "props": {
+        "at": 0.35,
+        "at2": 1.6
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "സംഭവം ഇച്ചിരി കോമഡിയാണ്, വാ പറഞ്ഞുതരാം."
+    },
+    {
+      "scene": "nvVersus",
+      "durationSec": 4,
+      "props": {
+        "v": "amd",
+        "at": 3.45,
+        "at0": 2.4
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നമ്മളൊക്കെ വിചാരിച്ചിരുന്നത് AI ലോകത്തെ ഏറ്റവും വലിയ competition NVIDIA-യും AMD-യും തമ്മിലാണെന്നാണ്."
+    },
+    {
+      "scene": "nvVersus",
+      "durationSec": 4,
+      "props": {
+        "v": "love",
+        "at": 2.0
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ പുള്ളിയുടെ ജീവിതത്തിൽ വന്നത് വേറൊരു competition ആയിരുന്നു!"
+    },
+    {
+      "scene": "nvPair",
+      "durationSec": 4,
+      "props": {
+        "at": 1.25,
+        "at2": 2.05
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "Jensen Huang-ന് Alice Huang എന്ന ചൈനീസ് ബിസിനസ് എക്സിക്യൂട്ടീവുമായി ബന്ധമുണ്ടായിരുന്നുവെന്നും,"
+    },
+    {
+      "scene": "nvSuspect",
+      "durationSec": 4,
+      "props": {
+        "at": 0.73,
+        "at2": 1.9,
+        "stampAt": 4.2
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അവരെ അമേരിക്കൻ അധികൃതർ ചൈനീസ് ഇന്റലിജൻസുമായി ബന്ധമുള്ള വ്യക്തിയായി സംശയിച്ചിരുന്നുവെന്നുമാണ് റിപ്പോർട്ടുകൾ."
+    },
+    {
+      "scene": "nvMeter",
+      "durationSec": 4,
+      "props": {
+        "at": 3.4
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതോടെ വിഷയം ഒരു personal relationship-ൽ നിന്ന് അമേരിക്കയുടെ ദേശീയ സുരക്ഷയുമായി ബന്ധപ്പെട്ട വലിയ വിവാദത്തിലേക്ക് മാറി."
+    },
+    {
+      "scene": "nvSecond",
+      "durationSec": 4,
+      "props": {
+        "at": 1.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതുമാത്രമല്ല, മറ്റൊരു NVIDIA എക്സിക്യൂട്ടീവുമായും Jensen-ന് ബന്ധമുണ്ടായിരുന്നുവെന്ന റിപ്പോർട്ടുകളും പുറത്തുവന്നു."
+    },
+    {
+      "scene": "nvBench",
+      "durationSec": 4,
+      "props": {
+        "v": "bench",
+        "at": 0.5,
+        "at2": 2.0
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇത്രയും കാലം നമ്മൾ NVIDIA-യുടെ GPU performance ആണ് benchmark ചെയ്തിരുന്നത്."
+    },
+    {
+      "scene": "nvBench",
+      "durationSec": 4,
+      "props": {
+        "v": "probe",
+        "at": 0.65
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇപ്പോൾ അവരുടെ CEO-യുടെ personal life ആണ് investigation-ൽ!"
+    },
+    {
+      "scene": "nvStock",
+      "durationSec": 4,
+      "props": {
+        "at": 1.7
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ ഇവിടെ NVIDIA-യ്ക്ക് സംഭവിച്ച നഷ്ടം അത്ര ചെറിയ കാര്യമല്ല."
+    },
+    {
+      "scene": "nvBadges",
+      "durationSec": 4,
+      "props": {
+        "at": 2.4,
+        "at2": 2.8
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "കാരണം Jensen Huang എന്നത് NVIDIA-യുടെ ഒരു CEO മാത്രമായിരുന്നില്ല."
+    },
+    {
+      "scene": "nvTimeline",
+      "durationSec": 4,
+      "props": {
+        "at": 0.25,
+        "at2": 2.15,
+        "at3": 3.8
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "1993-ൽ കമ്പനി സ്ഥാപിച്ച മൂന്ന് പേരിൽ ഒരാളും, കഴിഞ്ഞ 33 വർഷമായി അതിനെ നയിച്ച മനുഷ്യനുമാണ് അദ്ദേഹം."
+    },
+    {
+      "scene": "nvMorph",
+      "durationSec": 4,
+      "props": {
+        "at": 0.2,
+        "at2": 1.75
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "Gaming graphics cards-ൽ നിന്ന് AI revolution-ന്റെ കേന്ദ്രത്തിലെത്തിയ NVIDIA-യുടെ വളർച്ചയിൽ അദ്ദേഹത്തിന്റെ പങ്ക് വളരെ വലുതാണ്."
+    },
+    {
+      "scene": "nvAssets",
+      "durationSec": 4,
+      "props": {
+        "at": 2.95
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ചുരുക്കിപ്പറഞ്ഞാൽ, NVIDIA-യുടെ ഏറ്റവും വലിയ ആസ്തികളിലൊന്ന് അതിന്റെ CEO തന്നെയായിരുന്നു."
+    },
+    {
+      "scene": "nvExit",
+      "durationSec": 4,
+      "props": {
+        "at": 1.3,
+        "at2": 2.75,
+        "holdSec": 0.4
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെ ഒടുവിൽ നവംബർ 12-ന് Jensen Huang രാജിവെച്ചു."
+    },
+    {
+      "scene": "nvKress",
+      "durationSec": 4,
+      "props": {
+        "at": 0.75,
+        "at2": 3.05,
+        "at3": 4.1
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പകരം ഇടക്കാല CEO ആയി ചുമതലയേറ്റിരിക്കുന്നത് CFO ആയ Colette Kress ആണ്."
+    },
+    {
+      "scene": "nvJobAd",
+      "durationSec": 4,
+      "props": {
+        "at": 3.65
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതായത് ഇത്രയും കാലം AI models-നെ train ചെയ്തുകൊണ്ടിരുന്ന കമ്പനി, ഇപ്പോൾ പുതിയ CEO-യെ കണ്ടെത്താനുള്ള recruitment process-ലാണ്!"
+    },
+    {
+      "scene": "nvThink",
+      "durationSec": 4,
+      "props": {
+        "at": 1.0
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "എന്തായാലും ഒരു കാര്യം മനസ്സിലായി..."
+    },
+    {
+      "scene": "nvRobot",
+      "durationSec": 4,
+      "props": {
+        "v": "fear",
+        "at": 0.5
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "AI മനുഷ്യരുടെ ജോലി കളയും എന്നായിരുന്നു ഇത്രയും കാലം നമ്മൾ കേട്ടിരുന്നത്."
+    },
+    {
+      "scene": "nvRobot",
+      "durationSec": 4,
+      "props": {
+        "v": "twist",
+        "at": 2.6,
+        "stampAt": 3.5,
+        "holdSec": 0.8
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇവിടെ AI ചിപ്പുകൾ ഉണ്ടാക്കുന്ന കമ്പനിയുടെ CEO-യുടെ ജോലി തന്നെ പോയി!"
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1380
+        },
+        {
+          "type": "caption",
+          "at": 0.4,
+          "ml": "അടുത്ത CEO ആരാകും? കമന്റ് ചെയ്യൂ 👇",
+          "en": "Who should be the next CEO? Comment",
+          "y": 300
+        }
+      ],
+      "narration": "ഇതുപോലെയുള്ള രസകരമായ കാര്യങ്ങൾ അറിയാൻ Danish of All Trades ഫോളോ ചെയ്യൂ!"
+    }
+  ]
+}

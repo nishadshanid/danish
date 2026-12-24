@@ -1,0 +1,188 @@
+{
+  "id": "ep03-hidden-history",
+  "seriesTitle": "അറിയാത്ത മലയാളം",
+  "episodeNumber": 3,
+  "episodeTitle": "കേരളത്തിന്റെ മറഞ്ഞ ചരിത്രം",
+  "hook": {
+    "text": [
+      "പാഠപുസ്തകം",
+      "പറയാത്ത",
+      "കേരള ചരിത്രം"
+    ],
+    "narration": "റോമൻ കപ്പലുകൾ മുതൽ ചൈനീസ് പടക്കപ്പലുകൾ വരെ — പാഠപുസ്തകം പറയാത്ത കേരള ചരിത്രം.",
+    "durationSec": 4
+  },
+  "facts": [
+    {
+      "category": "history",
+      "headlineMl": [
+        "റോമൻ കാലത്തെ",
+        "ഒരു വായ്പാ കരാർ"
+      ],
+      "bodyMl": [
+        "അലക്സാൻഡ്രിയയിൽ നിന്ന് മുസിരിസിലേക്ക്",
+        "കുരുമുളക് കച്ചവടത്തിനുള്ള യാത്രയുടെ രേഖ."
+      ],
+      "visual": {
+        "type": "map",
+        "markers": [],
+        "journeys": [
+          {
+            "from": "alexandria",
+            "to": "pattanam",
+            "route": "red-sea",
+            "labelMl": "മുസിരിസ് (പട്ടണം?)"
+          }
+        ],
+        "tagMl": "മുസിരിസ് പാപ്പിറസ് · എ.ഡി. 2-ാം നൂറ്റാണ്ട്"
+      },
+      "narration": "വിയന്നയിലുള്ള ഒരു ഗ്രീക്ക് പാപ്പിറസ്, രണ്ടാം നൂറ്റാണ്ടിലെ ഒരു വായ്പാ കരാറാണ് — അലക്സാൻഡ്രിയയിൽ നിന്ന് മുസിരിസിലേക്കുള്ള കച്ചവടയാത്രയ്ക്ക്. മുസിരിസ് എവിടെയായിരുന്നു എന്നത് ഇന്നും ചർച്ചയിലാണ്.",
+      "sources": [
+        "De Romanis, The Indo-Roman Pepper Trade and the Muziris Papyrus (OUP, 2020) — https://rmblf.be/2020/06/06/publication-federico-de-romanis-the-indo-roman-pepper-trade-and-the-muziris-papyrus/",
+        "Shajan, Tomber, Selvakumar & Cherian, 'Locating the ancient port of Muziris', Journal of Roman Archaeology 17 (2004) — https://doi.org/10.1017/S1047759400008278",
+        "Wikipedia: Pattanam (identification debate) — https://en.wikipedia.org/wiki/Pattanam"
+      ],
+      "durationSec": 11
+    },
+    {
+      "category": "history",
+      "headlineMl": [
+        "ഒരു ചെപ്പേടിൽ",
+        "നാല് ലിപികൾ!"
+      ],
+      "bodyMl": [
+        "കൊല്ലം തരിസാപ്പള്ളി ചെപ്പേട്, എ.ഡി. 849.",
+        "സാക്ഷികൾ ഒപ്പിട്ടത് അറബി, പഹ്‌ലവി, ഹീബ്രു ലിപികളിൽ."
+      ],
+      "visual": {
+        "type": "illustration",
+        "icons": [
+          "copperPlate"
+        ],
+        "year": "849",
+        "captionMl": "വട്ടെഴുത്ത് · അറബി · പഹ്‌ലവി · ഹീബ്രു"
+      },
+      "narration": "എ.ഡി. 849-ലെ കൊല്ലം തരിസാപ്പള്ളി ചെപ്പേട്. ഇതിലെ സാക്ഷികൾ ഒപ്പിട്ടത് അറബി, പഹ്‌ലവി, ഹീബ്രു ലിപികളിൽ. അന്നത്തെ കൊല്ലം, ഒരു ലോക തുറമുഖമായിരുന്നു.",
+      "sources": [
+        "Wikipedia: Quilon Syrian copper plates (date, grantor, witness scripts; cites Cereti 2009 and M.G.S. Narayanan) — https://en.wikipedia.org/wiki/Quilon_Syrian_copper_plates",
+        "C.G. Cereti, 'The Pahlavi Signatures on the Quilon Copper Plates' (2009)"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "history",
+      "headlineMl": [
+        "കോഴിക്കോട്ട്",
+        "ചൈനീസ് കപ്പലുകൾ"
+      ],
+      "bodyMl": [
+        "ലോകസഞ്ചാരികളുടെയും കപ്പൽപ്പടകളുടെയും",
+        "പ്രധാന തുറമുഖമായിരുന്നു കോഴിക്കോട്."
+      ],
+      "visual": {
+        "type": "timeline",
+        "events": [
+          {
+            "year": "1342",
+            "labelMl": "ഇബ്നു ബത്തൂത്ത കോഴിക്കോട്ട് 13 ചൈനീസ് കപ്പലുകൾ കണ്ടു"
+          },
+          {
+            "year": "1405",
+            "labelMl": "ഷെങ് ഹെയുടെ മിങ് കപ്പൽപ്പട എത്തിത്തുടങ്ങി",
+            "highlight": true
+          },
+          {
+            "year": "1433",
+            "labelMl": "ഷെങ് ഹെ കോഴിക്കോടിനടുത്ത് മരിച്ചെന്ന് കരുതപ്പെടുന്നു"
+          }
+        ]
+      },
+      "narration": "1342-ൽ ഇബ്നു ബത്തൂത്ത കോഴിക്കോട്ട് പതിമൂന്ന് ചൈനീസ് കപ്പലുകൾ കണ്ടു. പിന്നീട് ഷെങ് ഹെയുടെ കൂറ്റൻ കപ്പൽപ്പടകളും ഇവിടെയെത്തി.",
+      "sources": [
+        "Britannica, Ibn Battuta: Time in India — https://www.britannica.com/biography/Ibn-Battuta/Time-in-India-and-later-journeys",
+        "Britannica, Zheng He timeline — https://www.britannica.com/summary/Zheng-He-Timeline",
+        "UC Berkeley ORIAS, Ibn Battuta at Calicut — https://orias.berkeley.edu/node/172"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "history",
+      "headlineMl": [
+        "കുളച്ചലിൽ",
+        "ഡച്ചുകാർ തോറ്റു"
+      ],
+      "bodyMl": [
+        "1741-ൽ മാർത്താണ്ഡവർമ്മയുടെ സൈന്യം ജയിച്ചു;",
+        "പിടിയിലായ ഡിലനോയ് പിന്നീട് ആ സൈന്യത്തെ നയിച്ചു!"
+      ],
+      "visual": {
+        "type": "map",
+        "markers": [
+          {
+            "place": "colachel",
+            "labelMl": "കുളച്ചൽ",
+            "year": "1741"
+          },
+          {
+            "place": "kochi",
+            "labelMl": "ഡച്ച് കൊച്ചി"
+          }
+        ],
+        "zoom": 1,
+        "tagMl": "തിരുവിതാംകൂർ × ഡച്ച് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനി"
+      },
+      "narration": "1741-ൽ കുളച്ചലിൽ മാർത്താണ്ഡവർമ്മയുടെ സൈന്യം ഡച്ച് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിയെ തോൽപ്പിച്ചു. പിടിയിലായ ഡച്ച് ക്യാപ്റ്റൻ ഡിലനോയ്, പിന്നീട് തിരുവിതാംകൂർ സൈന്യത്തെ തന്നെ നയിച്ചു!",
+      "sources": [
+        "Wikipedia: Battle of Colachel (date, captives, De Lannoy) — https://en.wikipedia.org/wiki/Battle_of_Colachel",
+        "Mark de Lannoy, The Kulasekhara Perumals of Travancore (Leiden, 1997)"
+      ],
+      "durationSec": 10
+    },
+    {
+      "category": "history",
+      "certainty": "debated",
+      "headlineMl": [
+        "കൊല്ലവർഷം",
+        "തുടങ്ങിയത് എന്തിന്?"
+      ],
+      "bodyMl": [
+        "എ.ഡി. 825-ൽ തുടങ്ങി — പക്ഷേ കാരണം",
+        "ഇന്നും തർക്കം; പല സിദ്ധാന്തങ്ങൾ."
+      ],
+      "visual": {
+        "type": "stat",
+        "value": 825,
+        "prefix": "എ.ഡി. ",
+        "labelMl": "കൊല്ലവർഷത്തിന്റെ തുടക്കം",
+        "icon": "scroll"
+      },
+      "narration": "മലയാളം കലണ്ടർ, കൊല്ലവർഷം, തുടങ്ങിയത് എ.ഡി. 825-ൽ. പക്ഷേ എന്തുകൊണ്ട് ആ വർഷം? കൊല്ലം തുറമുഖം മുതൽ ജ്യോതിശാസ്ത്രം വരെ പല സിദ്ധാന്തങ്ങളുണ്ട്.",
+      "sources": [
+        "Wikipedia: Malayalam calendar (825 CE epoch; origin theories; earliest dated record KE 149) — https://en.wikipedia.org/wiki/Malayalam_calendar"
+      ],
+      "durationSec": 9
+    }
+  ],
+  "closing": {
+    "line": [
+      "ചരിത്രം",
+      "നമ്മുടെ കാൽച്ചുവട്ടിലുണ്ട്."
+    ],
+    "nextTeaserMl": "അടുത്തത്: മലയാളത്തിലെ ഭാഷാ രഹസ്യങ്ങൾ",
+    "narration": "ചരിത്രം നമ്മുടെ കാൽച്ചുവട്ടിൽ തന്നെയുണ്ട്. അടുത്ത എപ്പിസോഡിൽ, മലയാളത്തിലെ ഭാഷാ രഹസ്യങ്ങൾ!",
+    "durationSec": 5
+  },
+  "audio": {
+    "narration": "audio/narration-ep03.wav",
+    "bgm": "audio/bgm-ep03.wav",
+    "bgmVolume": 0.4,
+    "bgmDuckedVolume": 0.14,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "tick": "audio/sfx/tick.wav",
+      "volume": 0.45
+    }
+  }
+}

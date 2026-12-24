@@ -1,0 +1,7 @@
+{
+ "dir": "public/doomsday/magneto-profx",
+ "heads": [
+  {"name": "charles", "src": "fc-charles.jpg", "cx": 480, "cy": 270, "size": 540, "gamma": 1.25},
+  {"name": "erik", "src": "fc-erik.jpg", "cx": 425, "cy": 270, "size": 540, "gamma": 1.15}
+ ]
+}

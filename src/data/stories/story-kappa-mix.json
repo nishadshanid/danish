@@ -1,0 +1,373 @@
+{
+  "id": "story-kappa-mix",
+  "seriesTitle": "അറിയാത്ത മലയാളം",
+  "title": "കപ്പയുടെ കഥ",
+  "transitionSec": 0.4,
+  "shots": [
+    {
+      "scene": "blenderClip",
+      "durationSec": 5,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "ഇന്ന് · കേരളം",
+          "en": "Kerala · today"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "float",
+          "words": [
+            {
+              "text": "കപ്പ",
+              "x": 400,
+              "y": 1540,
+              "at": 0.9,
+              "color": "#FFE7A0",
+              "size": 46
+            },
+            {
+              "text": "മീൻകറി",
+              "x": 720,
+              "y": 1530,
+              "at": 1.3,
+              "color": "#FFD0B0",
+              "size": 46
+            }
+          ]
+        },
+        {
+          "type": "caption",
+          "at": 2.4,
+          "ml": "ഇത് നമ്മുടേതാണോ?",
+          "en": "Is it really ours?",
+          "y": 420,
+          "size": 44
+        },
+        {
+          "type": "question",
+          "at": 2.8,
+          "x": 540,
+          "y": 700,
+          "size": 170
+        }
+      ],
+      "narration": "കപ്പയും മീൻകറിയും — ഇതിലും മലയാളിയായ ഒരു ഭക്ഷണമുണ്ടോ?",
+      "sources": [],
+      "props": {
+        "clip": "verandah.mp4",
+        "fallback": "p25Verandah"
+      }
+    },
+    {
+      "scene": "p25Map",
+      "durationSec": 5,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "ജന്മനാട്?",
+          "en": "Where is it from?"
+        },
+        {
+          "at": 2.7,
+          "ml": "ജന്മനാട് · ബ്രസീൽ",
+          "en": "Origin · Brazil"
+        }
+      ],
+      "narration": "പക്ഷേ കപ്പയുടെ ജന്മനാട് കേരളമല്ല — ദൂരെ തെക്കേ അമേരിക്കയിലെ ബ്രസീൽ.",
+      "sources": [
+        "ICAR-CTCRI policy brief on cassava (native to Brazil / South America) — https://www.ctcri.org/public/publications/2025-07/02_policy-brief-on-quality-planting-material-production-in-cassava-final-11.7.25.pdf"
+      ],
+      "overlays": [
+        {
+          "type": "title",
+          "at": 3.0,
+          "ml": "ബ്രസീൽ",
+          "en": "Brazil",
+          "y": 1380,
+          "size": 170
+        }
+      ],
+      "props": {}
+    },
+    {
+      "scene": "voyageMix",
+      "durationSec": 7,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "1600-കൾ · പോർച്ചുഗീസ് കപ്പലുകൾ",
+          "en": "17th century · Portuguese ships"
+        }
+      ],
+      "narration": "പോർച്ചുഗീസ് കച്ചവടക്കപ്പലുകളിൽ, ഏകദേശം പതിനേഴാം നൂറ്റാണ്ടിൽ, അത് കടൽ കടന്ന് കേരളത്തിലെത്തി.",
+      "sources": [
+        "ICAR-CTCRI policy brief (introduced to Kerala by Portuguese traders, 17th c.) — https://www.ctcri.org/public/publications/2025-07/02_policy-brief-on-quality-planting-material-production-in-cassava-final-11.7.25.pdf"
+      ],
+      "overlays": [
+        {
+          "type": "title",
+          "at": 0.5,
+          "ml": "കടൽ കടന്ന്",
+          "en": "across the sea",
+          "y": 1420,
+          "size": 120,
+          "until": 3.0
+        }
+      ],
+      "props": {
+        "clip": "ship.mp4"
+      }
+    },
+    {
+      "scene": "blenderClip",
+      "durationSec": 5,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "ഒരു അപരിചിത വിള",
+          "en": "A stranger crop"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "at": 1.2,
+          "x": 410,
+          "y": 1232,
+          "w": 400
+        },
+        {
+          "type": "question",
+          "at": 2.3,
+          "x": 820,
+          "y": 1130,
+          "size": 110
+        },
+        {
+          "type": "question",
+          "at": 2.6,
+          "x": 960,
+          "y": 1170,
+          "size": 100
+        }
+      ],
+      "narration": "ആദ്യമൊക്കെ, നാട്ടുകാർക്ക് ഇതൊരു അപരിചിത വിളയായിരുന്നു.",
+      "sources": [],
+      "props": {
+        "clip": "village.mp4",
+        "fallback": "p25Village"
+      }
+    },
+    {
+      "scene": "p25Famine",
+      "durationSec": 7,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "ക്ഷാമകാലം",
+          "en": "Times of famine"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "caption",
+          "at": 1.8,
+          "ml": "അരി കിട്ടാതായി",
+          "en": "Rice ran short",
+          "y": 420,
+          "size": 44
+        }
+      ],
+      "narration": "പിന്നെ വന്നു ക്ഷാമകാലം. അരി കിട്ടാതായി; പാടങ്ങൾ വരണ്ടു.",
+      "sources": [
+        "Wikipedia: Visakham Thirunal (kappa promoted against food scarcity; sources differ on which famine) — https://en.wikipedia.org/wiki/Visakham_Thirunal"
+      ],
+      "props": {}
+    },
+    {
+      "scene": "blenderClip",
+      "durationSec": 8,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "1883 · കൊട്ടാരവളപ്പിൽ",
+          "en": "1883 · Palace grounds"
+        },
+        {
+          "at": 3.9,
+          "ml": "വിശാഖം തിരുനാൾ മഹാരാജാവ്",
+          "en": "Maharaja Visakham Thirunal"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stamp",
+          "at": 1.6,
+          "ml": "പാരമ്പര്യ കഥ",
+          "en": "As told",
+          "x": 780,
+          "y": 560,
+          "rotate": -8,
+          "color": "amber"
+        },
+        {
+          "type": "caption",
+          "at": 5.0,
+          "ml": "കപ്പ എങ്ങനെ പാകം ചെയ്യണം — ഒരു അറിയിപ്പ്",
+          "en": "A notice on cooking it safely",
+          "y": 1250,
+          "size": 36
+        }
+      ],
+      "narration": "ആ കാലത്ത് വിശാഖം തിരുനാൾ മഹാരാജാവ് കൊട്ടാരവളപ്പിൽ കപ്പ നട്ടു; സുരക്ഷിതമായി പാകം ചെയ്യാനുള്ള അറിയിപ്പും ഇറക്കി എന്നാണ് കഥ.",
+      "sources": [
+        "Wikipedia: Visakham Thirunal (planting at Kowdiar palace grounds, 31 July 1883, and a cooking notice; cites Malayala Manorama 2017, The Hindu 2019) — https://en.wikipedia.org/wiki/Visakham_Thirunal"
+      ],
+      "props": {
+        "clip": "palace.mp4",
+        "fallback": "p25Palace",
+        "scroll": true
+      }
+    },
+    {
+      "scene": "p25Fields",
+      "durationSec": 6,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "1906 · തിരുവിതാംകൂർ മാന്വൽ",
+          "en": "Travancore State Manual, 1906"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "quote",
+          "at": 2.0,
+          "ml": "പാവപ്പെട്ടവന്റെ ഭക്ഷണം",
+          "en": "the poor man's food par excellence",
+          "y": 760
+        }
+      ],
+      "narration": "1906-ലെ തിരുവിതാംകൂർ സ്റ്റേറ്റ് മാന്വൽ കപ്പയെ വിളിച്ചത് — പാവപ്പെട്ടവന്റെ ഏറ്റവും നല്ല ഭക്ഷണം.",
+      "sources": [
+        "South First, 'It's Kappa Day' (quotes the 1906 Travancore State Manual) — https://thesouthfirst.com/kerala/its-kappa-day-all-about-how-tapioca-evolved-from-famine-food-to-everyday-staple/"
+      ],
+      "props": {}
+    },
+    {
+      "scene": "p25Harbour",
+      "durationSec": 7,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "രണ്ടാം ലോകയുദ്ധം",
+          "en": "World War II"
+        },
+        {
+          "at": 4.0,
+          "ml": "1943 · ടാപ്പിയോക്ക കൺട്രോൾ ഓർഡർ",
+          "en": "Tapioca Control Order"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stamp",
+          "at": 2.4,
+          "ml": "ബർമ്മ അരി നിലച്ചു",
+          "en": "Burma rice stopped",
+          "x": 540,
+          "y": 760,
+          "rotate": -7,
+          "color": "red"
+        },
+        {
+          "type": "caption",
+          "at": 4.6,
+          "ml": "നാടിനെ താങ്ങിയത് കപ്പ",
+          "en": "Kappa kept Kerala fed",
+          "y": 1150,
+          "size": 42
+        }
+      ],
+      "narration": "രണ്ടാം ലോകയുദ്ധകാലത്ത് ബർമ്മയിൽ നിന്നുള്ള അരി നിലച്ചപ്പോൾ, നാടിനെ താങ്ങിയത് കപ്പയാണ്.",
+      "sources": [
+        "South First, 'It's Kappa Day' (WWII rice shortage; 1943 Tapioca Control Order; Famine Inquiry Commission 1945) — https://thesouthfirst.com/kerala/its-kappa-day-all-about-how-tapioca-evolved-from-famine-food-to-everyday-staple/"
+      ],
+      "props": {}
+    },
+    {
+      "scene": "p25Verandah",
+      "durationSec": 6,
+      "props": {
+        "finale": true
+      },
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "ബ്രസീലിൽ നിന്ന് നമ്മുടെ സ്വന്തം",
+          "en": "From Brazil to our plate"
+        }
+      ],
+      "narration": "ബ്രസീലിൽ നിന്ന് വന്ന ഒരു കിഴങ്ങ് — ഇന്ന് നമ്മുടെ സ്വന്തം.",
+      "sources": [],
+      "overlays": [
+        {
+          "type": "title",
+          "at": 2.0,
+          "ml": "നമ്മുടെ സ്വന്തം",
+          "en": "our very own",
+          "y": 1380,
+          "size": 130
+        }
+      ]
+    },
+    {
+      "scene": "p25Outro",
+      "durationSec": 4,
+      "pills": [
+        {
+          "at": 0.2,
+          "ml": "അടുത്തത്: 'മുളക്' ആദ്യം കുരുമുളക്",
+          "en": "Next: when chilli was pepper"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "caption",
+          "at": 0.6,
+          "ml": "സുഹൃത്തിന് അയക്കൂ",
+          "en": "send this to a friend",
+          "y": 420,
+          "size": 34
+        },
+        {
+          "type": "cta",
+          "at": 1.1,
+          "ml": "ഫോളോ ചെയ്യൂ",
+          "y": 1600
+        }
+      ],
+      "narration": "അടുത്ത കഥ: മുളക് ആദ്യം കുരുമുളകായിരുന്നു! ഫോളോ ചെയ്യൂ.",
+      "sources": [],
+      "props": {}
+    }
+  ],
+  "audio": {
+    "narration": "audio/narration-story-kappa.wav",
+    "bgm": "audio/bgm-ep02.wav",
+    "bgmVolume": 0.4,
+    "bgmDuckedVolume": 0.14,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "volume": 0.45
+    }
+  },
+  "grade": {
+    "warm": 1.0,
+    "leak": 0.5,
+    "vignette": 0.7
+  }
+}

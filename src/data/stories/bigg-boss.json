@@ -1,0 +1,805 @@
+{
+  "id": "bigg-boss",
+  "seriesTitle": "How It Works",
+  "title": "Bigg Boss Malayalam എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?",
+  "transitionSec": 0.25,
+  "transition": "whip",
+  "platform": "youtube",
+  "grade": {
+    "warm": 0.3,
+    "leak": 0.25,
+    "vignette": 0.6
+  },
+  "audio": {
+    "narration": "audio/narration-bigg-boss.wav",
+    "bgm": "audio/bgm-bigg-boss.wav",
+    "bgmVolume": 0.55,
+    "bgmDuckedVolume": 0.15,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.35
+    }
+  },
+  "shots": [
+    {
+      "scene": "bbHook",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.42,
+          1.81,
+          3.28
+        ],
+        "askAt": 5.18
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ബോംബ് പൊട്ടിക്കുന്നതാണോ, ഡയമണ്ട് കണ്ടെത്തുന്നതാണോ, അതോ കപ്പൽ യാത്ര നടത്തുന്നതോ... എന്തൊക്കെയാണ് ഇവിടെ നടക്കുന്നത്!"
+    },
+    {
+      "scene": "bbLogo",
+      "durationSec": 4,
+      "props": {
+        "slamAt": 0.15
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "Bigg Boss എന്ന് കേട്ടിട്ടുണ്ടാകും, അല്ലേ?"
+    },
+    {
+      "scene": "bbIndia",
+      "durationSec": 4,
+      "props": {
+        "ats": [
+          0.72,
+          0.92,
+          1.12,
+          1.32,
+          1.52,
+          1.72
+        ],
+        "mlAt": 2.28,
+        "capAt": 3.18
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇന്ത്യയിൽ പല ഭാഷകളിലായി ഏറ്റവും കൂടുതൽ ജനപ്രീതി നേടിയ റിയാലിറ്റി ഷോകളിൽ ഒന്നാണിത്."
+    },
+    {
+      "scene": "bbHouse",
+      "durationSec": 4,
+      "props": {
+        "v": "mystery",
+        "at": 0.68
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പക്ഷേ, ഈ ഷോയിൽ എന്തൊക്കെയാണ് നടക്കുന്നത് എന്ന് നിങ്ങൾ എപ്പോഴെങ്കിലും ആലോചിച്ചിട്ടുണ്ടോ?"
+    },
+    {
+      "scene": "bbHouse",
+      "durationSec": 4,
+      "props": {
+        "v": "inOut",
+        "at": 0.12,
+        "at2": 2.19
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "കുറേ ആൾക്കാർ ഒരു വീട്ടിലേക്ക് പോകുന്നു, ചിലർ പുറത്തേക്ക് വരുന്നു."
+    },
+    {
+      "scene": "bbBeats",
+      "durationSec": 4,
+      "props": {
+        "items": [
+          {
+            "icon": "⚡",
+            "ml": "വഴക്ക്",
+            "en": "Fights",
+            "at": 0.12
+          },
+          {
+            "icon": "🤝",
+            "ml": "സൗഹൃദം",
+            "en": "Friendships",
+            "at": 0.89
+          },
+          {
+            "icon": "⏱️",
+            "ml": "ടാസ്ക്",
+            "en": "Tasks",
+            "at": 1.41
+          }
+        ],
+        "cap": "അങ്ങനെ എന്തൊക്കെ!",
+        "capEn": "And so much more",
+        "capAt": 2.71
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതിനിടയിൽ വഴക്കുകളും സൗഹൃദങ്ങളും ടാസ്കുകളും അങ്ങനെ എന്തൊക്കെ കാര്യങ്ങൾ!"
+    },
+    {
+      "scene": "bbTrophy",
+      "durationSec": 4,
+      "props": {
+        "v": "mystery",
+        "at": 0.68,
+        "holdSec": 0.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അവസാനം ഒരാൾ വിജയിയാകുന്നു."
+    },
+    {
+      "scene": "bbHouse",
+      "durationSec": 4,
+      "props": {
+        "v": "machine",
+        "at": 0.12,
+        "capAt": 1.66
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതെങ്ങനെയാണ് നടക്കുന്നത്? എന്താണ് ഇതിന്റെ വർക്കിംഗ്?"
+    },
+    {
+      "scene": "bbHouse",
+      "durationSec": 4,
+      "props": {
+        "v": "enter",
+        "at": 0.64
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "വരൂ, നമുക്കൊന്ന് നോക്കാം!"
+    },
+    {
+      "scene": "bbCounter",
+      "durationSec": 4,
+      "props": {
+        "countAt": 0.86,
+        "weeksAt": 2.96
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "So, Bigg Boss എന്നത് ഏകദേശം 100 ദിവസം, അതായത് 15 ആഴ്ചയോളം നീണ്ടുനിൽക്കുന്ന ഒരു റിയാലിറ്റി ഗെയിം ഷോ ആണ്."
+    },
+    {
+      "scene": "bbCast",
+      "durationSec": 4,
+      "props": {
+        "v": "strangers",
+        "at": 0.1,
+        "at2": 0.82
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പരസ്പരം പരിചയമില്ലാത്ത കുറേ മത്സരാർത്ഥികളെ"
+    },
+    {
+      "scene": "bbHouse",
+      "durationSec": 4,
+      "props": {
+        "v": "sealed",
+        "photo": "house-1",
+        "at": 0.15,
+        "at2": 0.62,
+        "ats": [
+          0.62,
+          1.04,
+          1.46,
+          1.88
+        ],
+        "capAt": 1.02
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "പുറംലോകവുമായി യാതൊരു ബന്ധവുമില്ലാതെ ഒരു വീട്ടിൽ ഒരുമിച്ച് താമസിപ്പിക്കുന്നു."
+    },
+    {
+      "scene": "bbWeek",
+      "durationSec": 4,
+      "props": {
+        "v": "intro",
+        "at": 0.28,
+        "at2": 1.38
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി ഒരു ആഴ്ചയിൽ ഈ വീട്ടിൽ എന്തൊക്കെയാണ് നടക്കുന്നതെന്ന് നോക്കാം."
+    },
+    {
+      "scene": "bbWeek",
+      "durationSec": 4,
+      "props": {
+        "v": "shuffle",
+        "at": 0.99,
+        "at2": 3.29
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇത് exact ആയിട്ട് ഇങ്ങനെ തന്നെ ആവണം എന്നില്ല, ഇതിൽ ചില മാറ്റങ്ങൾ ഗെയിമിന് അനുസരിച്ച് അവർ വരുത്താറുണ്ട്."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "days": [
+          0
+        ],
+        "dayAt": 0.1,
+        "photos": [
+          {
+            "k": "nomination",
+            "at": 0.1
+          }
+        ],
+        "title": {
+          "ml": "തിങ്കൾ: നോമിനേഷൻ",
+          "en": "Monday: Nomination",
+          "at": 0.99
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "pointing"
+            }
+          ]
+        },
+        "holdSec": 0.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "തിങ്കളാഴ്ചയാണ് സാധാരണയായി നോമിനേഷൻ നടക്കുന്നത്."
+    },
+    {
+      "scene": "bbCast",
+      "durationSec": 4,
+      "props": {
+        "v": "nominate",
+        "at": 1.3,
+        "capAt": 1.6
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അതായത്, മത്സരാർത്ഥികൾക്ക് തങ്ങൾ പുറത്തുപോകണമെന്ന് ആഗ്രഹിക്കുന്ന മറ്റ് മത്സരാർത്ഥികളെ നോമിനേറ്റ് ചെയ്യാം."
+    },
+    {
+      "scene": "bbCast",
+      "durationSec": 4,
+      "props": {
+        "v": "list",
+        "at": 0.68
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെ നോമിനേഷൻ ലഭിക്കുന്നവരിൽ ചിലർ എവിക്ഷൻ ലിസ്റ്റിൽ വരും."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "days": [
+          1,
+          2,
+          3
+        ],
+        "dayAt": 0.1,
+        "photos": [
+          {
+            "k": "task-ship",
+            "at": 0.1,
+            "y": 640,
+            "h": 500,
+            "pos": "50% 60%"
+          },
+          {
+            "k": "task-bomb",
+            "at": 1.45,
+            "x": 600,
+            "y": 1010,
+            "w": 620,
+            "h": 350,
+            "rot": 4,
+            "pos": "50% 40%"
+          }
+        ],
+        "title": {
+          "ml": "പലതരം ടാസ്കുകൾ",
+          "en": "All kinds of tasks",
+          "at": 1.83,
+          "y": 1230,
+          "size": 62
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "explaining"
+            },
+            {
+              "at": 1.45,
+              "pose": "curious"
+            }
+          ],
+          "x": 870,
+          "h": 420
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "തുടർന്നുള്ള ദിവസങ്ങളിൽ പലതരത്തിലുള്ള ടാസ്കുകളാണ് നടക്കുന്നത്."
+    },
+    {
+      "scene": "bbTask",
+      "durationSec": 4,
+      "props": {
+        "v": "soloGroup",
+        "at": 0.12,
+        "at2": 1.85
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ചിലത് വ്യക്തിഗതമായിരിക്കും, ചിലത് ഗ്രൂപ്പുകളായിട്ടായിരിക്കും."
+    },
+    {
+      "scene": "bbTask",
+      "durationSec": 4,
+      "props": {
+        "v": "perks",
+        "at": 1.63,
+        "at2": 2.47,
+        "at3": 3.37
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതിൽ വിജയിക്കുന്നവർക്ക് ക്യാപ്റ്റൻസി, ഇമ്യൂണിറ്റി പോലുള്ള പ്രത്യേക ആനുകൂല്യങ്ങൾ ലഭിക്കാം."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "days": [
+          4
+        ],
+        "dayAt": 0.15,
+        "photos": [
+          {
+            "k": "jail",
+            "at": 1.85
+          }
+        ],
+        "fx": "bars",
+        "fxAt": 3.25,
+        "pre": {
+          "ml": "വെള്ളി",
+          "en": "Friday"
+        },
+        "riseAt": 1.75,
+        "title": {
+          "ml": "ജയിൽ നോമിനേഷൻ",
+          "en": "Jail nomination",
+          "at": 3.55
+        },
+        "jack": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "neutral"
+            },
+            {
+              "at": 3.25,
+              "pose": "panicking"
+            }
+          ]
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "explaining"
+            },
+            {
+              "at": 3.25,
+              "pose": "pointing"
+            }
+          ],
+          "h": 440
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി വെള്ളിയാഴ്ചയിലേക്ക് വരാം. സാധാരണയായി ഈ സമയത്താണ് ജയിൽ നോമിനേഷൻ നടക്കുന്നത്."
+    },
+    {
+      "scene": "bbJail",
+      "durationSec": 4,
+      "props": {
+        "v": "choose",
+        "at": 0.35,
+        "at2": 4.08,
+        "at3": 5.9
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ആ ആഴ്ചയിലെ മോശം പ്രകടനത്തിന്റെ അടിസ്ഥാനത്തിലോ മറ്റ് കാരണങ്ങളാലോ വീട്ടിലുള്ള മത്സരാർത്ഥികൾ ഒന്നോ രണ്ടോ പേരെ ജയിലിലേക്ക് തിരഞ്ഞെടുക്കാം."
+    },
+    {
+      "scene": "bbJail",
+      "durationSec": 4,
+      "props": {
+        "v": "sentence",
+        "at": 1.32,
+        "at2": 3.15
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇങ്ങനെ തിരഞ്ഞെടുക്കപ്പെടുന്നവർക്ക് ഒരു ദിവസത്തെ ജയിൽ ശിക്ഷ ലഭിക്കും. ചിലപ്പോൾ ജയിലിൽ നിന്ന് പുറത്തുവരാൻ ജയിൽ ടാസ്കും ഉണ്ടാകും."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "days": [
+          5,
+          6
+        ],
+        "dayAt": 0.29,
+        "tone": "gold",
+        "fx": "spot",
+        "fxAt": 2.59,
+        "riseAt": 1.72,
+        "pre": {
+          "ml": "ശനി · ഞായർ",
+          "en": "The weekend"
+        },
+        "photos": [
+          {
+            "k": "mohanlal-stage",
+            "at": 0.05,
+            "y": 740,
+            "h": 560,
+            "pos": "50% 20%"
+          }
+        ],
+        "title": {
+          "ml": "ലാലേട്ടന്റെ വീക്കെൻഡ്",
+          "en": "Weekend with Mohanlal",
+          "at": 2.94,
+          "y": 1090
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "confident"
+            },
+            {
+              "at": 2.09,
+              "pose": "celebrating"
+            }
+          ]
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇനി ശനി, ഞായർ ദിവസങ്ങൾ! മലയാളം Bigg Boss ആണെങ്കിൽ നമ്മുടെ മോഹൻലാലിന്റെ വീക്കെൻഡ് എപ്പിസോഡുകൾ."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "days": [
+          5,
+          6
+        ],
+        "dayAt": -1,
+        "tone": "blue",
+        "photos": [
+          {
+            "k": "mohanlal-2",
+            "at": 0.05,
+            "y": 660,
+            "h": 500,
+            "pos": "50% 25%"
+          }
+        ],
+        "chips": [
+          {
+            "icon": "📺",
+            "ml": "ചർച്ച",
+            "en": "Review",
+            "at": 2.12
+          },
+          {
+            "icon": "💬",
+            "ml": "സംസാരം",
+            "en": "Talk",
+            "at": 3.92
+          },
+          {
+            "icon": "⚖️",
+            "ml": "വിലയിരുത്തൽ",
+            "en": "Judge",
+            "at": 5.52
+          }
+        ],
+        "chipsY": 1060,
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "explaining"
+            },
+            {
+              "at": 5.52,
+              "pose": "confident"
+            }
+          ],
+          "h": 420
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ആ ആഴ്ച വീട്ടിൽ നടന്ന സംഭവങ്ങൾ ചർച്ച ചെയ്യുകയും മത്സരാർത്ഥികളോട് സംസാരിക്കുകയും പ്രശ്നങ്ങൾ വിലയിരുത്തുകയും ചെയ്യും."
+    },
+    {
+      "scene": "bbCast",
+      "durationSec": 4,
+      "props": {
+        "v": "list",
+        "back": true,
+        "at": 0.13,
+        "at3": 1.03,
+        "holdSec": 0.5
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതിനിടയിലാണ് എവിക്ഷനും നടക്കുന്നത്."
+    },
+    {
+      "scene": "bbAudience",
+      "durationSec": 4,
+      "props": {
+        "at": 0.12,
+        "at2": 0.9,
+        "holdSec": 0.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇവിടെയാണ് പ്രേക്ഷകരുടെ റോൾ വരുന്നത്."
+    },
+    {
+      "scene": "bbVote",
+      "durationSec": 4,
+      "props": {
+        "v": "phone",
+        "at": 2.96
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "നോമിനേറ്റ് ചെയ്യപ്പെട്ട മത്സരാർത്ഥികളിൽ നിങ്ങൾക്ക് ഇഷ്ടമുള്ളവരെ വോട്ട് ചെയ്ത് സേവ് ചെയ്യാം."
+    },
+    {
+      "scene": "bbVote",
+      "durationSec": 4,
+      "props": {
+        "v": "bars",
+        "at": 0.25,
+        "at2": 1.95,
+        "at3": 3.65
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "വോട്ടിംഗ് അവസാനിക്കുമ്പോൾ ഏറ്റവും കുറവ് വോട്ട് ലഭിക്കുന്ന മത്സരാർത്ഥിയാണ് സാധാരണയായി പുറത്താകുന്നത്."
+    },
+    {
+      "scene": "bbCast",
+      "durationSec": 4,
+      "props": {
+        "v": "shrinking",
+        "at": 0.46,
+        "step": 0.3
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെ ഓരോ ആഴ്ചയും മത്സരാർത്ഥികൾ പുറത്തായിക്കൊണ്ടിരിക്കും."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "photos": [
+          {
+            "k": "wildcard",
+            "at": 0.1,
+            "y": 620,
+            "pos": "50% 50%"
+          }
+        ],
+        "fx": "card",
+        "fxAt": 2.14,
+        "title": {
+          "ml": "വൈൽഡ് കാർഡ് എൻട്രി",
+          "en": "New housemates join midway",
+          "at": 2.55,
+          "y": 1210,
+          "size": 62
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "explaining"
+            },
+            {
+              "at": 2.14,
+              "pose": "celebrating"
+            }
+          ],
+          "x": 250,
+          "h": 480,
+          "enter": "slideL"
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതിനിടയിൽ പുതിയ മത്സരാർത്ഥികൾക്ക് Wild Card Entry വഴി വീട്ടിലേക്ക് വരാനും അവസരമുണ്ട്."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "photos": [
+          {
+            "k": "celebration",
+            "at": 0.1,
+            "y": 700,
+            "h": 640,
+            "w": 880,
+            "pos": "50% 50%"
+          }
+        ],
+        "fx": "confetti",
+        "fxAt": 1.64,
+        "title": {
+          "ml": "ആഘോഷങ്ങൾ · ഫൺ ടാസ്കുകൾ",
+          "en": "Celebrations and fun tasks",
+          "at": 1.84,
+          "y": 1110,
+          "size": 58
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "explaining"
+            },
+            {
+              "at": 1.64,
+              "pose": "celebrating"
+            }
+          ]
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതൊന്നുമല്ലാതെ ഇടയ്ക്കിടെ പ്രത്യേക ആഘോഷങ്ങളും ഫൺ ടാസ്കുകളും നടക്കും."
+    },
+    {
+      "scene": "bbPhoto",
+      "durationSec": 4,
+      "props": {
+        "photos": [
+          {
+            "k": "family",
+            "at": 0.1,
+            "y": 680,
+            "pos": "50% 30%"
+          }
+        ],
+        "fx": "hearts",
+        "fxAt": 1.45,
+        "title": {
+          "ml": "ഫാമിലി വീക്ക്",
+          "en": "Family week",
+          "at": 1.65,
+          "y": 1040,
+          "size": 76
+        },
+        "danish": {
+          "poses": [
+            {
+              "at": 0,
+              "pose": "explaining"
+            },
+            {
+              "at": 1.45,
+              "pose": "helping"
+            }
+          ]
+        }
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ചില ആഴ്ചകളിൽ മത്സരാർത്ഥികളുടെ കുടുംബാംഗങ്ങൾക്കും വീട്ടിലേക്ക് വരാനുള്ള അവസരം ലഭിക്കും."
+    },
+    {
+      "scene": "bbWeek",
+      "durationSec": 4,
+      "props": {
+        "v": "loop",
+        "at": 0.28,
+        "len": 2.8
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെ ഓരോ ആഴ്ചയും വ്യത്യസ്തമായ സംഭവങ്ങളുമായി ഗെയിം മുന്നോട്ടുപോകും."
+    },
+    {
+      "scene": "bbCast",
+      "durationSec": 4,
+      "props": {
+        "v": "finalists",
+        "at": 0.88,
+        "at2": 3.88,
+        "capAt": 2.83
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അവസാനം ഫൈനലിൽ എത്തുന്ന മത്സരാർത്ഥികളിൽ നിന്ന് പ്രേക്ഷകരുടെ വോട്ടിന്റെ അടിസ്ഥാനത്തിൽ വിജയിയെ കണ്ടെത്തും."
+    },
+    {
+      "scene": "bbTrophy",
+      "durationSec": 4,
+      "props": {
+        "v": "winner",
+        "at": 0.73,
+        "holdSec": 0.6
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "അങ്ങനെ ഒരാൾ Bigg Boss കിരീടം സ്വന്തമാക്കുന്നു!"
+    },
+    {
+      "scene": "bbRecap",
+      "durationSec": 4,
+      "props": {
+        "at": 0.15,
+        "step": 0.2,
+        "commentAt": 2.2,
+        "holdSec": 1.9
+      },
+      "pills": [],
+      "overlays": [],
+      "narration": "ഇതാണ് ബേസിക്കലി Bigg Boss-ന്റെ വർക്കിംഗ്!"
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 4,
+      "props": {},
+      "pills": [],
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 0.9,
+          "ml": "Follow",
+          "y": 1380
+        },
+        {
+          "type": "caption",
+          "at": 0.4,
+          "ml": "ഫേവറിറ്റ് ആരെന്ന് കമന്റ് ചെയ്യൂ!",
+          "en": "Tell us your favourite in the comments",
+          "y": 300
+        }
+      ],
+      "narration": "ഇതുപോലെയുള്ള രസകരമായ കാര്യങ്ങൾ അറിയാൻ Danish of All Trades ഫോളോ ചെയ്യാൻ മറക്കല്ലേ!"
+    }
+  ]
+}

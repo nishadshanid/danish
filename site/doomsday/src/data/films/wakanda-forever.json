@@ -1,0 +1,181 @@
+{
+ "id": "wakanda-forever",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "King T'Challa dies of an illness Shuri couldn't cure in time. Wakanda mourns.",
+  "A machine built to find vibranium under the sea draws out Namor, the ruler of the hidden underwater kingdom of Talokan.",
+  "Namor demands that Wakanda hand over the machine's inventor, a student named Riri Williams. Shuri and Okoye find her first.",
+  "Talokan captures Shuri and Riri. When Wakanda frees them, Namor floods the city and Queen Ramonda dies.",
+  "Shuri recreates the heart-shaped herb and becomes the new Black Panther.",
+  "She beats Namor but spares him, and the two nations make peace. After the credits, we meet T'Challa's son."
+ ],
+ "matters": "Namor and Talokan are now a world power in the MCU, and Shuri is Black Panther. Letitia Wright, Tenoch Huerta and Winston Duke are all in the Avengers: Doomsday cast.",
+ "quiz": [
+  {
+   "q": "What is Namor's kingdom called?",
+   "o": [
+    "Atlantis",
+    "Talokan",
+    "Lemuria",
+    "K'un-Lun"
+   ],
+   "a": 1,
+   "why": "A hidden Mesoamerican-inspired city under the sea."
+  },
+  {
+   "q": "Who builds the vibranium detector?",
+   "o": [
+    "Shuri",
+    "Riri Williams",
+    "Everett Ross",
+    "Nakia"
+   ],
+   "a": 1,
+   "why": "A college student at MIT."
+  },
+  {
+   "q": "Who becomes the new Black Panther?",
+   "o": [
+    "Okoye",
+    "M'Baku",
+    "Shuri",
+    "Nakia"
+   ],
+   "a": 2,
+   "why": "With the herb she rebuilt herself."
+  },
+  {
+   "q": "Who dies when Namor attacks Wakanda?",
+   "o": [
+    "Okoye",
+    "Queen Ramonda",
+    "M'Baku",
+    "Nakia"
+   ],
+   "a": 1,
+   "why": "She saves Riri and drowns."
+  },
+  {
+   "q": "Who do we meet after the credits of Wakanda Forever?",
+   "o": [
+    "T'Challa's son",
+    "Killmonger",
+    "Storm",
+    "Ironheart"
+   ],
+   "a": 0,
+   "why": "Raised in Haiti by Nakia."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that?",
+   "intro": "A very close look that pulls back step by step. The faster you name them, the more you score.",
+   "items": [
+    {
+     "img": "films/mcu/faces/namor.webp",
+     "a": "Namor"
+    },
+    {
+     "img": "films/mcu/faces/okoye.webp",
+     "a": "Okoye"
+    },
+    {
+     "img": "films/mcu/faces/m-baku.webp",
+     "a": "M'Baku"
+    },
+    {
+     "img": "films/mcu/faces/riri-williams.webp",
+     "a": "Riri Williams"
+    },
+    {
+     "img": "films/mcu/faces/valentina.webp",
+     "a": "Valentina"
+    },
+    {
+     "img": "films/mcu/faces/t-challa.webp",
+     "a": "T'Challa"
+    }
+   ],
+   "pool": [
+    "Namor",
+    "Okoye",
+    "M'Baku",
+    "Riri Williams",
+    "Valentina",
+    "T'Challa",
+    "Shuri",
+    "Namora",
+    "Attuma",
+    "Queen Ramonda"
+   ]
+  },
+  {
+   "type": "match",
+   "title": "Who's who?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Namor",
+     "King of Talokan"
+    ],
+    [
+     "Riri Williams",
+     "Genius student at MIT"
+    ],
+    [
+     "Okoye",
+     "General of the Dora Milaje"
+    ],
+    [
+     "M'Baku",
+     "Leader of the Jabari"
+    ],
+    [
+     "Nakia",
+     "Living quietly in Haiti"
+    ],
+    [
+     "Everett Ross",
+     "CIA agent"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "T'Challa's funeral"
+    },
+    {
+     "label": "Namor visits Ramonda"
+    },
+    {
+     "label": "Shuri and Okoye find Riri"
+    },
+    {
+     "label": "Shuri is taken to Talokan"
+    },
+    {
+     "label": "Ramonda dies"
+    },
+    {
+     "label": "Shuri becomes Black Panther"
+    }
+   ]
+  }
+ ],
+ "points": [
+  "Wakanda after T'Challa, and the question of who protects it now.",
+  "Namor and his underwater kingdom Talokan arrive as a new world power.",
+  "Letitia Wright, Tenoch Huerta and Winston Duke are all in the Doomsday cast."
+ ],
+ "assets": []
+}

@@ -1,0 +1,58 @@
+{
+ "dir": "public/doomsday/cap1-long",
+ "src": "media-src/doomsday",
+ "h": 800,
+ "w": 1920,
+ "clips": {
+  "sc1": {
+   "segs": [
+    [
+     "cap-journey-1/yt-wj5sjdL1d5U.mp4",
+     186.15,
+     6.25
+    ]
+   ],
+   "noslow": true
+  },
+  "sc2": {
+   "segs": [
+    [
+     "captain-america-2011/yt-dmb2k5e-_w4.mp4",
+     252.9,
+     9.6
+    ]
+   ],
+   "noslow": true
+  },
+  "sc3": {
+   "segs": [
+    [
+     "captain-america-2011/yt-THJ1kTC6UFs.mp4",
+     140.3,
+     17.3
+    ]
+   ],
+   "noslow": true
+  },
+  "sc4": {
+   "segs": [
+    [
+     "captain-america-2011/yt-G-8KdXFCpOw.mp4",
+     108.0,
+     20.3
+    ]
+   ],
+   "noslow": true
+  },
+  "sc5": {
+   "segs": [
+    [
+     "captain-america-2011/yt-gZa82Xz1nys.mp4",
+     142.1,
+     12.4
+    ]
+   ],
+   "noslow": true
+  }
+ }
+}

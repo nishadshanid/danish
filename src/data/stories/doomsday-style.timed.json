@@ -1,0 +1,136 @@
+{
+ "id": "doomsday-style",
+ "seriesTitle": "DOOMSDAY COUNTDOWN",
+ "title": "Style frames",
+ "theme": "doomsday",
+ "series": {
+  "name": "doomsday",
+  "day": 30
+ },
+ "transitionSec": 0.4,
+ "shots": [
+  {
+   "scene": "ddCount",
+   "durationSec": 3.2,
+   "props": {
+    "chrome": false
+   }
+  },
+  {
+   "scene": "ddEndgame",
+   "durationSec": 4.4,
+   "transition": "smoke"
+  },
+  {
+   "scene": "ddTitle",
+   "durationSec": 4.6,
+   "transition": "flash",
+   "props": {
+    "chrome": false
+   }
+  },
+  {
+   "scene": "ddBeats",
+   "durationSec": 9.6,
+   "transition": "shutter",
+   "props": {
+    "beats": [
+     {
+      "kind": "detail",
+      "ml": "ശ്രദ്ധിക്കാതെ പോയ Hidden Details",
+      "hl": [
+       "Hidden Details"
+      ],
+      "en": "Hidden details we missed",
+      "src": "detail",
+      "label": "THE AVENGERS",
+      "sub": "2012",
+      "pos": "50% 50%",
+      "fx": 0.52,
+      "fy": 0.6
+     },
+     {
+      "kind": "forgotten",
+      "ml": "മറന്നുപോയ ചില സംഭവങ്ങൾ",
+      "hl": [
+       "മറന്നുപോയ"
+      ],
+      "en": "Events we forgot",
+      "src": "forgotten",
+      "label": "THE FIRST AVENGER",
+      "sub": "2011",
+      "pos": "50% 30%"
+     },
+     {
+      "kind": "hero",
+      "ml": "ഹീറോകളുടെ കഥകൾ",
+      "hl": [
+       "ഹീറോകളുടെ"
+      ],
+      "en": "Stories of the heroes",
+      "src": "hero",
+      "label": "IRON MAN",
+      "pos": "50% 20%"
+     },
+     {
+      "kind": "villain",
+      "ml": "വില്ലന്മാരുടെ കഥകൾ",
+      "hl": [
+       "വില്ലന്മാരുടെ"
+      ],
+      "en": "Stories of the villains",
+      "src": "villain",
+      "label": "THANOS",
+      "pos": "38% 20%"
+     },
+     {
+      "kind": "turn",
+      "ml": "ഹീറോകൾ വില്ലന്മാരായ കഥകൾ",
+      "hl": [
+       "വില്ലന്മാരായ"
+      ],
+      "en": "Heroes who turned villains",
+      "src": "turn-a",
+      "src2": "turn-b",
+      "label": "WANDA",
+      "label2": "SCARLET WITCH",
+      "pos": "50% 20%",
+      "pos2": "40% 20%"
+     },
+     {
+      "kind": "theory",
+      "ml": "Theories & Predictions",
+      "hl": [
+       "Theories"
+      ],
+      "en": "Doomsday theories and predictions",
+      "srcs": [
+       "theory-1",
+       "theory-2",
+       "theory-3"
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "src": "audio/sfx/doomsday/shutter.wav",
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "ddLockup",
+   "durationSec": 4.5,
+   "transition": "flash",
+   "props": {
+    "chrome": false
+   }
+  }
+ ],
+ "audio": {
+  "bgm": "audio/bgm-doomsday-test.wav",
+  "bgmVolume": 0.42
+ }
+}

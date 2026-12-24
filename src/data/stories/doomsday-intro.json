@@ -1,0 +1,294 @@
+{
+  "id": "doomsday-intro",
+  "seriesTitle": "DOOMSDAY COUNTDOWN",
+  "title": "Day 30 — Welcome to the Doomsday Countdown",
+  "theme": "doomsday",
+  "series": {
+    "name": "doomsday",
+    "day": 30
+  },
+  "transitionSec": 0.4,
+  "shots": [
+    {
+      "scene": "ddCount",
+      "durationSec": 3,
+      "narration": "ഇനി വെറും മുപ്പത് ദിവസങ്ങൾ മാത്രം!",
+      "props": {
+        "chrome": false,
+        "slamAt": 1.05
+      }
+    },
+    {
+      "scene": "ddWaiting",
+      "durationSec": 4.5,
+      "transition": "smoke",
+      "narration": "നമ്മളെല്ലാവരും കാത്തിരിക്കുന്ന, എസ്പെഷ്യലി മാർവൽ ആരാധകരെല്ലാം കാത്തിരിക്കുന്ന",
+      "sfx": [
+        {
+          "at": 0.0,
+          "src": "audio/sfx/doomsday/whoosh-d.wav",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "scene": "ddEndgame",
+      "durationSec": 5.5,
+      "transition": "shutter",
+      "narration": "അവഞ്ചേഴ്സ് എൻഡ്ഗെയിമിന് ശേഷം മാർവൽ സിനിമാറ്റിക് യൂണിവേഴ്സിലെ ഏറ്റവും വലിയ സിനിമകളിലൊന്നായ",
+      "props": {
+        "backAt": 2.4
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "src": "audio/sfx/doomsday/shutter.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "scene": "ddTitle",
+      "durationSec": 4.6,
+      "transition": "flash",
+      "narration": "അവഞ്ചേഴ്സ് ഡൂംസ്ഡേ റിലീസാവാൻ ഇനി വെറും മുപ്പത് ദിവസങ്ങൾ മാത്രമേയുള്ളൂ",
+      "props": {
+        "chrome": false,
+        "slamAt": 0.65,
+        "dateAt": 2.1
+      }
+    },
+    {
+      "scene": "ddConnect",
+      "durationSec": 6.5,
+      "transition": "smoke",
+      "narration": "ഒരു മൾട്ടിവേഴ്സ് സിനിമ എന്നതിലുപരി, ഇതുവരെയുള്ള ഒരുപാട് കഥകളും കഥാപാത്രങ്ങളും തമ്മിൽ ബന്ധിപ്പിക്കാൻ പോകുന്ന സിനിമയാണിത്",
+      "props": {
+        "linkAt": 1.9
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "src": "audio/sfx/doomsday/whoosh-a.wav",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "scene": "ddRewind",
+      "durationSec": 3.6,
+      "transition": "shutter",
+      "narration": "അതുകൊണ്ട് തന്നെ ഈ സിനിമയ്ക്ക് മുന്നേ നമുക്ക് ഒരുപാട് കാര്യങ്ങൾ ഓർത്തെടുക്കാനുണ്ട്",
+      "sfx": [
+        {
+          "at": 0.02,
+          "src": "audio/sfx/doomsday/shutter.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "scene": "ddRecap",
+      "durationSec": 7.2,
+      "transition": "smoke",
+      "narration": "മാർവൽ തന്നെ പുറത്തുവിട്ട പ്രധാനപ്പെട്ട സിനിമകളുടെ റീക്യാപ്പുകൾ മുതൽ, നമ്മൾ ഇതുവരെ കണ്ടിട്ടുള്ള പ്രധാനപ്പെട്ട കഥാപാത്രങ്ങളുടെ ജേർണി വരെ",
+      "props": {
+        "switchAt": 3.7
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "src": "audio/sfx/doomsday/whoosh-c.wav",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "scene": "ddBeats",
+      "durationSec": 12.5,
+      "transition": "shutter",
+      "narration": "നമ്മൾ ശ്രദ്ധിക്കാതെ പോയ ഹിഡൻ ഡീറ്റെയിൽസുകളും, മറന്നുപോയ ചില സംഭവങ്ങളും, ഹീറോകളുടെ കഥകളും, വില്ലന്മാരുടെ കഥകളും, ഹീറോകൾ വില്ലന്മാരായ കഥകളും, അതുപോലെ ഡൂംസ്ഡേയുമായി ബന്ധപ്പെട്ട തിയറീസും പ്രെഡിക്ഷൻസും",
+      "sfx": [
+        {
+          "at": 0.02,
+          "src": "audio/sfx/doomsday/shutter.wav",
+          "vol": 0.5
+        }
+      ],
+      "props": {
+        "beats": [
+          {
+            "kind": "detail",
+            "hl": [
+              "Hidden"
+            ],
+            "en": "Hidden Details",
+            "src": "detail",
+            "label": "THE AVENGERS",
+            "sub": "2012",
+            "pos": "50% 50%",
+            "fx": 0.52,
+            "fy": 0.6
+          },
+          {
+            "kind": "forgotten",
+            "hl": [
+              "Forgotten"
+            ],
+            "en": "Forgotten Events",
+            "src": "forgotten",
+            "label": "THE FIRST AVENGER",
+            "sub": "2011",
+            "pos": "50% 30%"
+          },
+          {
+            "kind": "hero",
+            "hl": [
+              "Hero"
+            ],
+            "en": "Hero Stories",
+            "src": "hero",
+            "label": "IRON MAN",
+            "pos": "50% 20%"
+          },
+          {
+            "kind": "villain",
+            "hl": [
+              "Villain"
+            ],
+            "en": "Villain Stories",
+            "src": "villain",
+            "label": "THANOS",
+            "pos": "38% 20%"
+          },
+          {
+            "kind": "turn",
+            "hl": [
+              "Villains"
+            ],
+            "en": "Heroes Turned Villains",
+            "src": "turn-a",
+            "src2": "turn-b",
+            "label": "WANDA",
+            "label2": "SCARLET WITCH",
+            "pos": "50% 20%",
+            "pos2": "40% 20%"
+          },
+          {
+            "kind": "theory",
+            "hl": [
+              "Theories"
+            ],
+            "en": "Theories & Predictions",
+            "srcs": [
+              "theory-1",
+              "theory-2",
+              "theory-3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scene": "ddCalendar",
+      "durationSec": 4.6,
+      "transition": "smoke",
+      "narration": "ഇതെല്ലാം അടുത്ത മുപ്പത് ദിവസങ്ങളിൽ വിശദമായി തന്നെ നമ്മൾ ഡിസ്കസ് ചെയ്യാൻ പോവുകയാണ്",
+      "sfx": [
+        {
+          "at": 0.0,
+          "src": "audio/sfx/doomsday/whoosh-d.wav",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "scene": "ddDaily",
+      "durationSec": 8.8,
+      "transition": "shutter",
+      "narration": "ഓരോ ദിവസവും പുതിയ പുതിയ എപ്പിസോഡുകൾ, അതിനിടയിൽ മാർവലുമായി ബന്ധപ്പെട്ട ക്വിസ്സുകളും ഗെയിംസുകളും, നിങ്ങൾക്ക് ചെറിയൊരു സർപ്രൈസും ഉണ്ടാവും",
+      "props": {
+        "quizAt": 4.3,
+        "gamesAt": 5.1,
+        "surpriseAt": 7.0
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "src": "audio/sfx/doomsday/shutter.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "scene": "ddReady",
+      "durationSec": 3.8,
+      "transition": "smoke",
+      "narration": "അപ്പോൾ മാർവലിന്റെ അടുത്ത ഏറ്റവും വലിയ സിനിമയ്ക്കായി നമുക്കൊരുമിച്ച് റെഡിയാവാം",
+      "sfx": [
+        {
+          "at": 0.0,
+          "src": "audio/sfx/doomsday/whoosh-c.wav",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "scene": "ddJoin",
+      "durationSec": 4.4,
+      "transition": "dissolve",
+      "narration": "",
+      "ctaNarration": {
+        "instagram": "അപ്പോൾ ഇതൊന്നും മിസ്സാവാതിരിക്കാൻ എല്ലാവരും ഫോളോ ചെയ്തു വെച്ചോളൂ",
+        "youtube": "അപ്പോൾ ഇതൊന്നും മിസ്സാവാതിരിക്കാൻ എല്ലാവരും ചാനൽ സബ്സ്ക്രൈബ് ചെയ്തു വെച്ചോളൂ"
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 1.7,
+          "ml": "Follow",
+          "y": 960
+        }
+      ],
+      "props": {
+        "askAt": 2.9
+      }
+    },
+    {
+      "scene": "ddLockup",
+      "durationSec": 3.2,
+      "transition": "flash",
+      "narration": "വെൽക്കം ടു ദി ഡൂംസ്ഡേ കൗണ്ട്ഡൗൺ!",
+      "props": {
+        "chrome": false,
+        "slamAt": 0.85
+      }
+    },
+    {
+      "scene": "ddStart",
+      "durationSec": 4.5,
+      "transition": "shutter",
+      "narration": "ദി കൗണ്ട്ഡൗൺ സ്റ്റാർട്സ് നൗ!",
+      "props": {
+        "chrome": false,
+        "nowAt": 1.9,
+        "holdSec": 4.35
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "src": "audio/sfx/doomsday/shutter.wav",
+          "vol": 0.5
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "bgm": "audio/bgm-doomsday-intro.wav",
+    "bgmVolume": 0.42,
+    "duckDb": -13,
+    "sfx": {
+      "volume": 0.45
+    }
+  }
+}

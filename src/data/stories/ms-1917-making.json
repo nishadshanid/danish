@@ -1,0 +1,1513 @@
+{
+ "id": "ms-1917-making",
+ "seriesTitle": "Movies & Series Suggestions",
+ "title": "How 1917 was shot",
+ "transitionSec": 0.3,
+ "transition": "fade",
+ "platform": "youtube",
+ "theme": "movies",
+ "season": "noir",
+ "shots": [
+  {
+   "scene": "msMix",
+   "durationSec": 6.93,
+   "narration": "1917 enna movie full aayittu ore shot-il aanu shoot cheythathu ennu last video-il paranjirunnu.",
+   "sfx": [
+    {
+     "at": 0.53,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.25
+    },
+    {
+     "at": 2.83,
+     "src": "audio/sfx/thud.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 4.83,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.28
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "frame",
+      "clip": "movies/1917/battle-run.mp4",
+      "at": 0.2,
+      "rate": 0.948,
+      "x": 500,
+      "y": 700,
+      "w": 620,
+      "h": 780,
+      "tag": "LAST VIDEO",
+      "pos": "50% 50%"
+     },
+     {
+      "kind": "title",
+      "at": 2.83,
+      "y": 1170,
+      "size": 210,
+      "lines": [
+       {
+        "text": "ONE SHOT?"
+       }
+      ]
+     },
+     {
+      "kind": "tags",
+      "at": 0,
+      "size": 56,
+      "items": [
+       {
+        "at": 4.83,
+        "text": "REALLY?",
+        "x": 690,
+        "y": 1010,
+        "fill": true,
+        "red": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 3.88,
+   "narration": "Actually ee movie literally oru single shot alla.",
+   "sfx": [
+    {
+     "at": 0.11,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 2.11,
+     "src": "audio/sfx/stamp.wav",
+     "vol": 0.3
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "splitStrip",
+      "at": 0.15,
+      "y": 700,
+      "h": 330
+     },
+     {
+      "kind": "tags",
+      "at": 0,
+      "size": 92,
+      "items": [
+       {
+        "at": 2.11,
+        "text": "NOT ONE SHOT",
+        "x": 80,
+        "y": 1000,
+        "fill": true,
+        "red": true
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 8.01,
+   "narration": "Pakaram multiple long takes cleverly edit cheythu oru continuous shot pole thonnippikkukayanu.",
+   "sfx": [
+    {
+     "at": 0.64,
+     "src": "audio/sfx/scramble.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.44,
+     "src": "audio/sfx/lock.wav",
+     "vol": 0.26
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "splitStrip",
+      "at": -5,
+      "y": 700,
+      "h": 330,
+      "splitAt": 0.64,
+      "joinAt": 4.14
+     },
+     {
+      "kind": "caps",
+      "at": 1.04,
+      "until": 4.04,
+      "y": 1040,
+      "size": 120,
+      "lines": [
+       {
+        "text": "MANY *LONG TAKES*"
+       }
+      ]
+     },
+     {
+      "kind": "caps",
+      "at": 4.34,
+      "y": 1040,
+      "size": 110,
+      "lines": [
+       {
+        "at": 4.34,
+        "text": "CLEVERLY *STITCHED*"
+       },
+       {
+        "at": 5.54,
+        "text": "TO LOOK LIKE ONE",
+        "size": 80
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 3.04,
+   "narration": "Ithu possible aakkiyathu different steps aanu.",
+   "sfx": [
+    {
+     "at": 0.45,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 0.75,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 1.05,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 1.3499999999999999,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 1.65,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "title",
+      "at": 0.2,
+      "y": 300,
+      "size": 170,
+      "align": "left",
+      "lines": [
+       {
+        "text": "5 STEPS",
+        "gold": true
+       }
+      ]
+     },
+     {
+      "kind": "tiles",
+      "at": 0,
+      "y": 520,
+      "items": [
+       {
+        "at": 0.45,
+        "text": "PLANNING"
+       },
+       {
+        "at": 0.75,
+        "text": "CAMERA TECH"
+       },
+       {
+        "at": 1.05,
+        "text": "COORDINATION"
+       },
+       {
+        "at": 1.3499999999999999,
+        "text": "LIGHTING & SETS"
+       },
+       {
+        "at": 1.65,
+        "text": "EDITING"
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 11.26,
+   "narration": "First aanu planning. Ee movie-de story oru continuous journey pole aanu. Camera movements-um actors-inte positions-um scene transitions-um ellam masangalkku mumbe plan cheythirunnu.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 1.63,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 2.83,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 5.53,
+     "src": "audio/sfx/arrow.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 8.63,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.25
+    },
+    {
+     "at": 9.18,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 9.73,
+     "src": "audio/sfx/page.wav",
+     "vol": 0.2
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": 0.2,
+      "step": 1,
+      "stepAt": 0.35
+     },
+     {
+      "kind": "chapter",
+      "at": 0.12,
+      "n": "01",
+      "name": "PLANNING",
+      "hold": 1.3
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/storyboard.mp4",
+      "at": 1.63,
+      "rate": 1.0,
+      "x": 500,
+      "y": 700,
+      "w": 840,
+      "h": 400,
+      "tag": "STORYBOARDS",
+      "enter": "left",
+      "until": 5.33
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/plan.mp4",
+      "at": 2.83,
+      "rate": 1.0,
+      "x": 500,
+      "y": 1150,
+      "w": 840,
+      "h": 400,
+      "tag": "SET PLANS",
+      "enter": "right",
+      "until": 5.33
+     },
+     {
+      "kind": "setMap",
+      "at": 5.33,
+      "drawAt": 5.53,
+      "drawLen": 2.9,
+      "calAt": 8.53,
+      "notes": [
+       {
+        "p": 0.03,
+        "text": "CAMERA MOVES"
+       },
+       {
+        "p": 0.42,
+        "text": "ACTOR POSITIONS"
+       },
+       {
+        "p": 0.82,
+        "text": "TRANSITIONS"
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "msflash"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 6.24,
+   "narration": "Director Sam Mendes-um cinematographer Roger Deakins-um oro scene-um detail aayi choreograph cheythu.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 1.4,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 3.6,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.28
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 1,
+      "stepAt": -9
+     },
+     {
+      "kind": "frame",
+      "src": "cinema/1917/sam-mendes.jpg",
+      "at": 0.2,
+      "x": 285,
+      "y": 640,
+      "w": 390,
+      "h": 480,
+      "tag": "DIRECTOR",
+      "label": "SAM MENDES",
+      "labelSize": 44,
+      "enter": "left",
+      "pos": "50% 20%"
+     },
+     {
+      "kind": "frame",
+      "src": "cinema/1917/roger-deakins.jpg",
+      "at": 1.4,
+      "x": 715,
+      "y": 640,
+      "w": 390,
+      "h": 480,
+      "tag": "CAMERA",
+      "label": "ROGER DEAKINS",
+      "labelSize": 44,
+      "enter": "right",
+      "pos": "50% 20%"
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/viewfinder.mp4",
+      "at": 3.2,
+      "rate": 1.0,
+      "x": 500,
+      "y": 1180,
+      "w": 840,
+      "h": 360,
+      "enter": "up",
+      "pos": "60% 40%",
+      "until": 4.5
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/model.mp4",
+      "at": 4.5,
+      "rate": 1.0,
+      "x": 500,
+      "y": 1180,
+      "w": 840,
+      "h": 360,
+      "enter": "none",
+      "pos": "40% 40%"
+     },
+     {
+      "kind": "tags",
+      "at": 0,
+      "size": 40,
+      "items": [
+       {
+        "at": 3.6,
+        "text": "EVERY SCENE CHOREOGRAPHED",
+        "x": 100,
+        "y": 1296,
+        "fill": true
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 11.29,
+   "narration": "Randamathu aanu camera technology. Ithrayum complicated aaya camera movements-inu Steadicam, Technocranes-um, wire rigs pole ulla different equipment use cheythu.",
+   "sfx": [
+    {
+     "at": 0.19,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 1.99,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 5.39,
+     "src": "audio/sfx/blip.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 6.44,
+     "src": "audio/sfx/blip.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 7.69,
+     "src": "audio/sfx/blip.wav",
+     "vol": 0.28
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 2,
+      "stepAt": 0.35
+     },
+     {
+      "kind": "chapter",
+      "at": 0.12,
+      "n": "02",
+      "name": "CAMERA TECH",
+      "hold": 1.3
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/forest-steadi.mp4",
+      "at": 1.99,
+      "rate": 1.0,
+      "x": 500,
+      "y": 740,
+      "w": 840,
+      "h": 520,
+      "enter": "iris",
+      "until": 5.34
+     },
+     {
+      "kind": "caps",
+      "at": 2.39,
+      "until": 5.34,
+      "y": 1080,
+      "size": 92,
+      "lines": [
+       {
+        "text": "COMPLEX *CAMERA MOVES*"
+       }
+      ]
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/steadi.mp4",
+      "at": 5.39,
+      "rate": 0.557,
+      "x": 500,
+      "y": 590,
+      "w": 840,
+      "h": 290,
+      "tag": "STEADICAM",
+      "enter": "left",
+      "pos": "50% 30%"
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/crane-car.mp4",
+      "at": 6.44,
+      "rate": 0.673,
+      "x": 500,
+      "y": 920,
+      "w": 840,
+      "h": 290,
+      "tag": "TECHNOCRANE",
+      "enter": "right",
+      "pos": "70% 40%"
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/wire-rig.mp4",
+      "at": 7.69,
+      "rate": 0.456,
+      "x": 500,
+      "y": 1250,
+      "w": 840,
+      "h": 290,
+      "tag": "WIRE RIG",
+      "enter": "left",
+      "pos": "55% 20%"
+     }
+    ]
+   },
+   "transition": "msflash"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 6.39,
+   "narration": "Oru scene-il camera oru crane-il ninnu matte oru moving rig-ilekku pass cheythittundu.",
+   "sfx": [
+    {
+     "at": 0.56,
+     "src": "audio/sfx/rise.wav",
+     "vol": 0.16
+    },
+    {
+     "at": 3.26,
+     "src": "audio/sfx/lock.wav",
+     "vol": 0.3
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 2,
+      "stepAt": -9
+     },
+     {
+      "kind": "handoff",
+      "at": 0.15,
+      "handAt": 3.26
+     },
+     {
+      "kind": "caps",
+      "at": 3.36,
+      "y": 1240,
+      "size": 88,
+      "lines": [
+       {
+        "at": 3.36,
+        "text": "CAMERA *HANDED OVER*"
+       },
+       {
+        "at": 4.46,
+        "text": "WHILE STILL ROLLING",
+        "size": 70
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 10.27,
+   "narration": "Third aanu actors-inteyum crew-inteyum coordination. Camera continuous aayi move cheyyunnathu kondu actors-inte walking speed, dialogue, camera movement ellam perfect time-il aayirikkanam.",
+   "sfx": [
+    {
+     "at": 0.19,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 2.99,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.79,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 5.69,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 6.59,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 8.39,
+     "src": "audio/sfx/chime.wav",
+     "vol": 0.2
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 3,
+      "stepAt": 0.35
+     },
+     {
+      "kind": "chapter",
+      "at": 0.12,
+      "n": "03",
+      "name": "COORDINATION",
+      "hold": 1.9,
+      "size": 150
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/operators.mp4",
+      "at": 2.99,
+      "rate": 1.0,
+      "x": 500,
+      "y": 650,
+      "w": 840,
+      "h": 380,
+      "enter": "iris",
+      "pos": "60% 40%",
+      "until": 5.69
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/track-car.mp4",
+      "at": 5.69,
+      "rate": 0.877,
+      "x": 500,
+      "y": 650,
+      "w": 840,
+      "h": 380,
+      "enter": "none"
+     },
+     {
+      "kind": "syncBars",
+      "at": 4.09,
+      "syncAt": 7.79,
+      "y": 990,
+      "gap": 125,
+      "rows": [
+       "WALKING SPEED",
+       "DIALOGUE",
+       "CAMERA"
+      ],
+      "note": "ALL IN PERFECT TIME"
+     }
+    ]
+   },
+   "transition": "msflash"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 4.56,
+   "narration": "Oru cheriya mistake sambhavichal polum aa long take muzhuvan veendum shoot cheyyendi varum.",
+   "sfx": [
+    {
+     "at": 1.02,
+     "src": "audio/sfx/fail.wav",
+     "vol": 0.26
+    },
+    {
+     "at": 2.22,
+     "src": "audio/sfx/rewind.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 2.47,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.26
+    },
+    {
+     "at": 3.27,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.26
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 3,
+      "stepAt": -9
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/trench-crew.mp4",
+      "at": -1,
+      "rate": 0.82,
+      "x": 500,
+      "y": 650,
+      "w": 840,
+      "h": 380,
+      "enter": "none",
+      "until": 2.42
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/clapper.mp4",
+      "at": 2.42,
+      "rate": 0.759,
+      "x": 500,
+      "y": 650,
+      "w": 840,
+      "h": 380,
+      "enter": "none",
+      "pos": "65% 50%"
+     },
+     {
+      "kind": "syncBars",
+      "at": -5,
+      "syncAt": -5,
+      "slipAt": 1.02,
+      "takes": [
+       2.42,
+       3.22
+      ],
+      "y": 990,
+      "gap": 125,
+      "rows": [
+       "WALKING SPEED",
+       "DIALOGUE",
+       "CAMERA"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 12.14,
+   "narration": "Fourth aanu lighting and set design. Trenches-um battlefields-um damaged buildings-um ellam camera continuous aayi move cheyyan pattunna reethiyil specially construct cheythirunnu.",
+   "sfx": [
+    {
+     "at": 0.19,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 2.99,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.39,
+     "src": "audio/sfx/blip.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 5.69,
+     "src": "audio/sfx/blip.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 7.49,
+     "src": "audio/sfx/scramble.wav",
+     "vol": 0.16
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 4,
+      "stepAt": 0.35
+     },
+     {
+      "kind": "chapter",
+      "at": 0.12,
+      "n": "04",
+      "name": "LIGHTING & SETS",
+      "hold": 1.6,
+      "size": 140
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/trench-aerial.mp4",
+      "at": 2.99,
+      "rate": 1.0,
+      "x": 500,
+      "y": 740,
+      "w": 840,
+      "h": 520,
+      "tag": "TRENCHES",
+      "enter": "iris",
+      "until": 4.39
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/crane-track.mp4",
+      "at": 4.39,
+      "rate": 1.0,
+      "x": 500,
+      "y": 740,
+      "w": 840,
+      "h": 520,
+      "tag": "BATTLEFIELDS",
+      "enter": "none",
+      "until": 5.69
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/farm-cam.mp4",
+      "at": 5.69,
+      "rate": 1.0,
+      "x": 500,
+      "y": 740,
+      "w": 840,
+      "h": 520,
+      "tag": "DAMAGED BUILDINGS",
+      "enter": "none",
+      "until": 7.39
+     },
+     {
+      "kind": "setBuild",
+      "at": 7.39,
+      "len": 2.6
+     },
+     {
+      "kind": "caps",
+      "at": 7.79,
+      "y": 1240,
+      "size": 84,
+      "lines": [
+       {
+        "at": 7.79,
+        "text": "BUILT FOR THE"
+       },
+       {
+        "at": 8.29,
+        "text": "*CAMERA'S PATH*",
+        "size": 104
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "msflash"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 8.31,
+   "narration": "Lighting-um natural aayi thonnanam, camera-yil visible aakaruthu. Especially outdoor scenes-il natural light conditions valare important aayirunnu.",
+   "sfx": [
+    {
+     "at": 0.12,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 1.82,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 3.32,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 6.12,
+     "src": "audio/sfx/ding.wav",
+     "vol": 0.2
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 4,
+      "stepAt": -9
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/bts/church.mp4",
+      "at": 0.15,
+      "rate": 1.0,
+      "x": 500,
+      "y": 740,
+      "w": 840,
+      "h": 520,
+      "enter": "iris",
+      "until": 3.27
+     },
+     {
+      "kind": "caps",
+      "at": 0.5,
+      "until": 3.27,
+      "y": 1080,
+      "size": 92,
+      "lines": [
+       {
+        "at": 0.5,
+        "text": "LIGHT MUST LOOK *NATURAL*",
+        "size": 84
+       },
+       {
+        "at": 1.82,
+        "text": "NO LAMP *IN THE SHOT*",
+        "size": 84
+       }
+      ]
+     },
+     {
+      "kind": "sunCloud",
+      "at": 3.32,
+      "cloudAt": 5.02,
+      "y": 480,
+      "h": 520
+     },
+     {
+      "kind": "caps",
+      "at": 3.52,
+      "y": 1080,
+      "size": 84,
+      "lines": [
+       {
+        "at": 3.52,
+        "text": "OUTDOORS: *NATURAL LIGHT*"
+       },
+       {
+        "at": 6.12,
+        "text": "THEY WAITED FOR *CLOUDS*"
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 7.16,
+   "narration": "And last aanu editing. Multiple long takes thammil connect cheyyumpol cuts audience notice cheyyaruthu.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "src": "audio/sfx/clapper.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 1.9,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 2.6,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 3.7,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.28
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 5,
+      "stepAt": 0.35
+     },
+     {
+      "kind": "chapter",
+      "at": 0.12,
+      "n": "05",
+      "name": "EDITING",
+      "hold": 1.3
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/door.mp4",
+      "at": 1.9,
+      "rate": 1.0,
+      "x": 285,
+      "y": 760,
+      "w": 390,
+      "h": 600,
+      "tag": "TAKE A",
+      "enter": "left",
+      "pos": "50% 50%"
+     },
+     {
+      "kind": "frame",
+      "clip": "movies/1917/battle-run.mp4",
+      "at": 2.6,
+      "rate": 1.0,
+      "x": 715,
+      "y": 760,
+      "w": 390,
+      "h": 600,
+      "tag": "TAKE B",
+      "enter": "right",
+      "pos": "50% 50%"
+     },
+     {
+      "kind": "tags",
+      "at": 0,
+      "size": 60,
+      "items": [
+       {
+        "at": 3.7,
+        "text": "CUT",
+        "x": 432,
+        "y": 720,
+        "fill": true
+       }
+      ]
+     },
+     {
+      "kind": "caps",
+      "at": 4.7,
+      "y": 1140,
+      "size": 88,
+      "lines": [
+       {
+        "at": 4.7,
+        "text": "NOBODY SHOULD"
+       },
+       {
+        "at": 5.3,
+        "text": "*NOTICE THE CUT*",
+        "size": 104
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "msflash"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 7.16,
+   "narration": "Athinu vendi camera dark areas-iloode pokumpozho, allenkil oru object frame cover cheyyumpozho aanu hidden cuts use cheythathu.",
+   "sfx": [
+    {
+     "at": 1.21,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 1.71,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.3
+    },
+    {
+     "at": 3.91,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.41,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.3
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 5,
+      "stepAt": -9
+     },
+     {
+      "kind": "hiddenCut",
+      "at": 0.1,
+      "y": 480,
+      "h": 470,
+      "passes": [
+       {
+        "at": 1.21
+       },
+       {
+        "at": 3.91,
+        "mode": "object"
+       }
+      ]
+     },
+     {
+      "kind": "caps",
+      "at": 0.91,
+      "until": 3.06,
+      "y": 1210,
+      "size": 92,
+      "lines": [
+       {
+        "text": "CUT IN THE *DARK*"
+       }
+      ]
+     },
+     {
+      "kind": "caps",
+      "at": 3.21,
+      "y": 1210,
+      "size": 92,
+      "lines": [
+       {
+        "text": "OR BEHIND AN *OBJECT*"
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 3.98,
+   "narration": "Angane aanu multiple shots oru continuous journey aayi maariyathu.",
+   "sfx": [
+    {
+     "at": 1.24,
+     "src": "audio/sfx/lock.wav",
+     "vol": 0.26
+    },
+    {
+     "at": 1.84,
+     "src": "audio/sfx/rise.wav",
+     "vol": 0.14
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "chrome",
+      "at": -1,
+      "step": 5,
+      "stepAt": -9
+     },
+     {
+      "kind": "splitStrip",
+      "at": 0.1,
+      "y": 700,
+      "h": 330,
+      "splitAt": -5,
+      "joinAt": 0.94,
+      "rollAt": 1.84
+     },
+     {
+      "kind": "caps",
+      "at": 1.54,
+      "y": 1040,
+      "size": 120,
+      "lines": [
+       {
+        "at": 1.54,
+        "text": "ONE *CONTINUOUS*"
+       },
+       {
+        "at": 2.14,
+        "text": "JOURNEY"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 7.73,
+   "narration": "Ee incredible cinematography-kku aanu Roger Deakins-inu 2020-il Oscar award kittiyathu, Best Cinematography-kku.",
+   "sfx": [
+    {
+     "at": 0.17,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 2.97,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.28
+    },
+    {
+     "at": 4.37,
+     "src": "audio/sfx/ding.wav",
+     "vol": 0.28
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "frame",
+      "src": "cinema/1917/roger-deakins.jpg",
+      "at": 0.2,
+      "x": 340,
+      "y": 760,
+      "w": 500,
+      "h": 620,
+      "label": "ROGER DEAKINS",
+      "enter": "left",
+      "pos": "50% 20%"
+     },
+     {
+      "kind": "tags",
+      "at": 0,
+      "size": 56,
+      "items": [
+       {
+        "at": 2.97,
+        "text": "OSCARS 2020",
+        "x": 560,
+        "y": 470,
+        "fill": true
+       }
+      ]
+     },
+     {
+      "kind": "statue",
+      "at": 4.07,
+      "x": 770,
+      "y": 1060,
+      "scale": 1.5
+     },
+     {
+      "kind": "caps",
+      "at": 5.77,
+      "y": 1210,
+      "size": 98,
+      "lines": [
+       {
+        "text": "BEST *CINEMATOGRAPHY*"
+       }
+      ]
+     }
+    ]
+   },
+   "transition": "msflash"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 3.91,
+   "narration": "Movie-kku total moonnu Oscar award-ukalum pathu nominations-um kittiyittundu.",
+   "sfx": [
+    {
+     "at": 0.95,
+     "src": "audio/sfx/ding.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 1.27,
+     "src": "audio/sfx/ding.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 1.59,
+     "src": "audio/sfx/ding.wav",
+     "vol": 0.22
+    },
+    {
+     "at": 1.95,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.16
+    },
+    {
+     "at": 2.15,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.16
+    },
+    {
+     "at": 2.35,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.16
+    },
+    {
+     "at": 2.55,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.16
+    },
+    {
+     "at": 2.75,
+     "src": "audio/sfx/tick.wav",
+     "vol": 0.16
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "counters",
+      "at": 0,
+      "winAt": 0.65,
+      "nomAt": 1.95
+     }
+    ]
+   },
+   "transition": "mswipe"
+  },
+  {
+   "scene": "msMix",
+   "durationSec": 6.94,
+   "narration": "1917 enna movie-yude magic storytelling mathramalla, athu create cheytha filmmaking techniques koodi aanu.",
+   "sfx": [
+    {
+     "at": 0.17,
+     "src": "audio/sfx/whoosh.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 3.97,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.19,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.41,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.63,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.2
+    },
+    {
+     "at": 4.85,
+     "src": "audio/sfx/pop.wav",
+     "vol": 0.2
+    }
+   ],
+   "props": {
+    "cuts": [],
+    "fx": [
+     {
+      "kind": "frame",
+      "src": "movies/1917/poster.jpg",
+      "at": 0.2,
+      "x": 500,
+      "y": 740,
+      "w": 440,
+      "h": 630,
+      "enter": "iris",
+      "pos": "50% 50%"
+     },
+     {
+      "kind": "caps",
+      "at": 1.67,
+      "until": 3.77,
+      "y": 1150,
+      "size": 92,
+      "align": "center",
+      "lines": [
+       {
+        "text": "NOT JUST *STORYTELLING*"
+       }
+      ]
+     },
+     {
+      "kind": "tags",
+      "at": 0,
+      "size": 46,
+      "items": [
+       {
+        "at": 3.97,
+        "text": "PLANNING",
+        "x": 80,
+        "y": 470,
+        "fill": true
+       },
+       {
+        "at": 4.19,
+        "text": "CAMERA TECH",
+        "x": 640,
+        "y": 590,
+        "fill": false
+       },
+       {
+        "at": 4.41,
+        "text": "COORDINATION",
+        "x": 80,
+        "y": 740,
+        "fill": true
+       },
+       {
+        "at": 4.63,
+        "text": "LIGHTING & SETS",
+        "x": 560,
+        "y": 880,
+        "fill": false
+       },
+       {
+        "at": 4.8500000000000005,
+        "text": "EDITING",
+        "x": 80,
+        "y": 1000,
+        "fill": true
+       }
+      ]
+     },
+     {
+      "kind": "caps",
+      "at": 3.97,
+      "y": 1150,
+      "size": 92,
+      "align": "center",
+      "lines": [
+       {
+        "text": "IT'S THE *FILMMAKING*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "scene": "msFollow",
+   "durationSec": 5.4,
+   "narration": "Adutha video-yittu namukku veendum kanam. Athuvare follow cheyyan marakkanda, Danish of All Trades. Thank you.",
+   "props": {
+    "cardAt": 0,
+    "buttonAt": 2.29,
+    "nameAt": 0.2
+   }
+  }
+ ],
+ "audio": {
+  "bgm": "audio/bgm-ms-1917-making.wav",
+  "bgmVolume": 0.9,
+  "duckDb": -9,
+  "sfx": {
+   "volume": 0.3
+  }
+ }
+}

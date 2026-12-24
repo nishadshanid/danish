@@ -1,0 +1,231 @@
+{
+  "id": "channel-intro-v2",
+  "seriesTitle": "Danish of all Trades",
+  "title": "ജാക്കും ഡാനിഷും",
+  "transitionSec": 0.25,
+  "transition": "whip",
+  "grade": {
+    "warm": 0.6,
+    "leak": 0.35,
+    "vignette": 0.6
+  },
+  "shots": [
+    {
+      "scene": "jackIntro",
+      "durationSec": 2.6,
+      "pills": [
+        {
+          "at": 0.3,
+          "ml": "ജാക്കിനെ അറിയാമോ?",
+          "en": "Do you know Jack?"
+        }
+      ],
+      "narration": "നിങ്ങൾക്ക് ജാക്കിനെ അറിയാമോ?"
+    },
+    {
+      "scene": "jackSaying",
+      "durationSec": 3.4,
+      "narration": "Jack of all trades, master of none എന്ന് കേട്ടിട്ടില്ലേ?"
+    },
+    {
+      "scene": "jackMontage",
+      "durationSec": 4.0,
+      "overlays": [
+        {
+          "type": "float",
+          "words": [
+            {
+              "text": "എല്ലാത്തിലും താൽപ്പര്യം…",
+              "x": 540,
+              "y": 430,
+              "at": 0.2,
+              "size": 58,
+              "color": "#FFD0C8"
+            }
+          ]
+        },
+        {
+          "type": "stamp",
+          "at": 2.4,
+          "ml": "ആഴത്തിലുള്ള അറിവില്ല",
+          "en": "No depth",
+          "x": 540,
+          "y": 620,
+          "rotate": -8,
+          "color": "red"
+        }
+      ],
+      "narration": "എല്ലാ കാര്യത്തിലും താൽപ്പര്യമുണ്ട്, പക്ഷേ ഒന്നിലും ആഴത്തിലുള്ള അറിവില്ല."
+    },
+    {
+      "scene": "danishIntro",
+      "durationSec": 2.6,
+      "pills": [
+        {
+          "at": 0.3,
+          "ml": "ഇത് ഡാനിഷ്!",
+          "en": "This is Danish"
+        }
+      ],
+      "narration": "പക്ഷേ, ഇത് ഡാനിഷ് ആണ്!"
+    },
+    {
+      "scene": "interestBeats",
+      "durationSec": 5.0,
+      "props": {
+        "beats": [
+          {
+            "world": "sports",
+            "pose": "celebrating",
+            "ml": "സ്പോർട്സ്",
+            "en": "Sports"
+          },
+          {
+            "world": "music",
+            "pose": "helping",
+            "ml": "സംഗീതം",
+            "en": "Music"
+          },
+          {
+            "world": "cinema",
+            "pose": "curious",
+            "ml": "സിനിമ",
+            "en": "Cinema"
+          },
+          {
+            "world": "history",
+            "pose": "learning",
+            "ml": "ചരിത്രം",
+            "en": "History"
+          },
+          {
+            "world": "language",
+            "pose": "explaining",
+            "ml": "ഭാഷ",
+            "en": "Language"
+          },
+          {
+            "world": "science",
+            "pose": "thinking",
+            "ml": "ശാസ്ത്രം",
+            "en": "Science"
+          },
+          {
+            "world": "tech",
+            "pose": "focused",
+            "ml": "ടെക്",
+            "en": "Tech"
+          },
+          {
+            "world": "food",
+            "pose": "confident",
+            "ml": "ഭക്ഷണം",
+            "en": "Food"
+          },
+          {
+            "world": "travel",
+            "pose": "pointing",
+            "ml": "യാത്ര",
+            "en": "Travel"
+          },
+          {
+            "world": "art",
+            "pose": "creating",
+            "ml": "കല",
+            "en": "Art"
+          }
+        ]
+      },
+      "narration": "സ്പോർട്സ്… സംഗീതം… സിനിമ… ചരിത്രം… ഭാഷ… ശാസ്ത്രം… ടെക്… ഭക്ഷണം… യാത്ര… കല…"
+    },
+    {
+      "scene": "swirl",
+      "durationSec": 6.0,
+      "overlays": [
+        {
+          "type": "quote",
+          "at": 2.6,
+          "ml": "ആഴത്തിൽ അറിയാൻ, ചർച്ച ചെയ്യാൻ",
+          "en": "dive deep, talk it through",
+          "y": 300
+        }
+      ],
+      "narration": "ഇതെല്ലാം ഡാനിഷിന് താൽപ്പര്യമുള്ള വിഷയങ്ങളാണ്. ഓരോന്നിനെക്കുറിച്ചും ആഴത്തിൽ അറിയാനും ചർച്ച ചെയ്യാനും ഇഷ്ടമാണ്."
+    },
+    {
+      "scene": "dailyTopics",
+      "durationSec": 4.2,
+      "pills": [
+        {
+          "at": 0.4,
+          "ml": "ഓരോ ദിവസവും ഒരു പുതിയ വിഷയം",
+          "en": "A new topic every day"
+        }
+      ],
+      "narration": "അങ്ങനെ ഓരോ ദിവസവും പുതിയൊരു വിഷയത്തെക്കുറിച്ച്,"
+    },
+    {
+      "scene": "threeCards",
+      "durationSec": 8.4,
+      "props": {
+        "cards": [
+          {
+            "at": 0.2,
+            "ml": "കഥകൾ",
+            "en": "Stories",
+            "icon": "book",
+            "color": "#FF8FA3"
+          },
+          {
+            "at": 0.31,
+            "ml": "കൗതുകങ്ങൾ",
+            "en": "Curiosities",
+            "icon": "planet",
+            "color": "#9C8CF0"
+          },
+          {
+            "at": 0.44,
+            "ml": "അറിവുകൾ",
+            "en": "Knowledge",
+            "icon": "scroll",
+            "color": "#F0CB74"
+          }
+        ]
+      },
+      "narration": "അതിന്റെ പിന്നിലെ കഥകളും കൗതുകങ്ങളും അറിവുകളും പങ്കുവെക്കാൻ ഡാനിഷ് ഇവിടെ ഉണ്ടാകും."
+    },
+    {
+      "scene": "mascotLogo",
+      "durationSec": 5.4,
+      "overlays": [
+        {
+          "type": "cta",
+          "at": 1.0,
+          "ml": "Follow",
+          "y": 1560
+        },
+        {
+          "type": "caption",
+          "at": 2.1,
+          "ml": "നമുക്ക് ഓരോ ദിവസവും ഓരോ കാര്യങ്ങൾ പഠിക്കാം!",
+          "en": "Let's learn something new every day",
+          "y": 190
+        }
+      ],
+      "narration": "അപ്പോൾ, ഫോളോ ചെയ്തുവെച്ചോളൂ. നമുക്ക് ഓരോ ദിവസവും ഓരോ കാര്യങ്ങൾ പഠിക്കാം!"
+    }
+  ],
+  "audio": {
+    "narration": "audio/narration-channel-intro-v2.wav",
+    "bgm": "audio/bgm-intro2.wav",
+    "bgmVolume": 0.5,
+    "bgmDuckedVolume": 0.16,
+    "narrationOffsetSec": 0,
+    "sfx": {
+      "transition": "audio/sfx/whoosh.wav",
+      "reveal": "audio/sfx/chime.wav",
+      "pop": "audio/sfx/pop.wav",
+      "volume": 0.45
+    }
+  }
+}

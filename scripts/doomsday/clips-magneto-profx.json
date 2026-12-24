@@ -1,0 +1,285 @@
+{
+ "dir": "public/doomsday/magneto-profx",
+ "src": "media-src/doomsday/magneto-profx",
+ "clips": {
+  "fc-pair": {
+   "segs": [
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     110.0,
+     1.5
+    ],
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     111.55,
+     1.2
+    ]
+   ],
+   "min": 4.2
+  },
+  "fc-two": {
+   "segs": [
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     111.55,
+     1.2
+    ]
+   ],
+   "min": 4.2
+  },
+  "fc-jet": {
+   "segs": [
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     138.3,
+     0.95
+    ],
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     136.0,
+     0.75
+    ]
+   ],
+   "min": 4.2
+  },
+  "fc-sub": {
+   "segs": [
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     135.0,
+     1.0
+    ],
+    [
+     "yt-kyQKi5-k0UU.mp4",
+     136.8,
+     1.4
+    ]
+   ],
+   "min": 4.2
+  },
+  "fc-mansion": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     39.6,
+     2.8
+    ]
+   ],
+   "min": 6.5
+  },
+  "fc-students": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     42.1,
+     2.9
+    ]
+   ],
+   "min": 6.5
+  },
+  "fc-guards": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     38.0,
+     0.8
+    ]
+   ],
+   "min": 4.2
+  },
+  "fc-helmet": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     87.5,
+     0.8
+    ],
+    [
+     "yt-UrbHykKUfTM.mp4",
+     94.0,
+     1.25
+    ]
+   ],
+   "min": 6.5
+  },
+  "fc-cerebro": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     88.5,
+     2.5
+    ]
+   ],
+   "min": 4.2
+  },
+  "fc-charles": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     93.1,
+     0.85
+    ]
+   ],
+   "min": 6.5
+  },
+  "fc-erik": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     94.0,
+     1.25
+    ]
+   ],
+   "min": 6.5
+  },
+  "fc-reach": {
+   "segs": [
+    [
+     "yt-UrbHykKUfTM.mp4",
+     97.55,
+     0.9
+    ]
+   ],
+   "min": 4.2
+  },
+  "df-panic": {
+   "segs": [
+    [
+     "yt-6acRHWnfZAE.mp4",
+     118.95,
+     0.5
+    ],
+    [
+     "yt-6acRHWnfZAE.mp4",
+     133.0,
+     0.5
+    ]
+   ],
+   "min": 4.2
+  },
+  "df-erik-dc": {
+   "segs": [
+    [
+     "yt-6acRHWnfZAE.mp4",
+     119.45,
+     0.55
+    ],
+    [
+     "yt-6acRHWnfZAE.mp4",
+     84.3,
+     0.95
+    ],
+    [
+     "yt-6acRHWnfZAE.mp4",
+     85.3,
+     0.6
+    ]
+   ],
+   "min": 4.2
+  },
+  "df-stadium": {
+   "segs": [
+    [
+     "yt-6acRHWnfZAE.mp4",
+     130.0,
+     1.5
+    ],
+    [
+     "yt-6acRHWnfZAE.mp4",
+     132.5,
+     0.5
+    ]
+   ],
+   "min": 4.2
+  },
+  "df-charles": {
+   "segs": [
+    [
+     "yt-6acRHWnfZAE.mp4",
+     117.25,
+     0.5
+    ],
+    [
+     "yt-6acRHWnfZAE.mp4",
+     123.0,
+     0.75
+    ]
+   ],
+   "min": 6.5
+  },
+  "df-shout": {
+   "segs": [
+    [
+     "yt-6acRHWnfZAE.mp4",
+     133.0,
+     0.5
+    ]
+   ],
+   "min": 4.2
+  },
+  "mx-chess": {
+   "segs": [
+    [
+     "yt-kH1XlwHQv9o.mp4",
+     31.8,
+     2.9
+    ]
+   ],
+   "min": 4.2,
+   "eq": "gamma=1.35"
+  },
+  "mx-hand": {
+   "segs": [
+    [
+     "yt-kH1XlwHQv9o.mp4",
+     34.8,
+     3.0
+    ]
+   ],
+   "min": 4.2,
+   "eq": "gamma=1.35"
+  },
+  "mx-xavier": {
+   "segs": [
+    [
+     "yt-kH1XlwHQv9o.mp4",
+     40.0,
+     1.2
+    ],
+    [
+     "yt-kH1XlwHQv9o.mp4",
+     41.3,
+     2.6
+    ]
+   ],
+   "min": 4.2,
+   "eq": "gamma=1.3"
+  },
+  "dt-lineup": {
+   "segs": [
+    [
+     "yt-irVNGjRFZGk.mp4",
+     67.0,
+     2.3
+    ]
+   ],
+   "min": 4.2
+  },
+  "dt-xavier": {
+   "segs": [
+    [
+     "yt-irVNGjRFZGk.mp4",
+     77.5,
+     1.5
+    ],
+    [
+     "yt-irVNGjRFZGk.mp4",
+     79.0,
+     1.45
+    ]
+   ],
+   "min": 4.2,
+   "eq": "gamma=1.2"
+  }
+ }
+}

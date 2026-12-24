@@ -1,0 +1,256 @@
+{
+ "id": "captain-america-first-avenger",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Brooklyn, 1943. Steve Rogers is small and sickly, and the army keeps turning him down.",
+  "Dr. Abraham Erskine sees his heart and picks him for the super-soldier serum. It works, but a Hydra spy kills Erskine moments later.",
+  "Instead of the front line, Steve is sent on stage as 'Captain America' to sell war bonds.",
+  "When he hears Bucky's unit has been captured, he goes behind enemy lines alone and brings back hundreds of soldiers.",
+  "With the Howling Commandos he takes apart Hydra, but Bucky falls from a train and is presumed dead.",
+  "Red Skull plans to bomb American cities with Tesseract-powered weapons. Steve stops him and crashes the plane into the Arctic, and wakes up almost 70 years later in modern New York."
+ ],
+ "matters": "The Tesseract, which holds the Space Stone, starts its long journey here. Bucky's fall leads to the Winter Soldier, and Steve's promised dance with Peggy finally happens at the end of Endgame.",
+ "quiz": [
+  {
+   "q": "Where does Steve Rogers grow up?",
+   "o": [
+    "Queens",
+    "Brooklyn",
+    "Chicago",
+    "Boston"
+   ],
+   "a": 1,
+   "why": "Brooklyn, New York."
+  },
+  {
+   "q": "Who created the super-soldier serum?",
+   "o": [
+    "Howard Stark",
+    "Arnim Zola",
+    "Dr. Abraham Erskine",
+    "Colonel Phillips"
+   ],
+   "a": 2,
+   "why": "Erskine, who is killed right after the experiment."
+  },
+  {
+   "q": "What does Steve do first as 'Captain America'?",
+   "o": [
+    "Leads a commando raid",
+    "Stage shows selling war bonds",
+    "Guards the President",
+    "Trains new recruits"
+   ],
+   "a": 1,
+   "why": "He tours the country in a costume, promoting the war effort."
+  },
+  {
+   "q": "What powers Hydra's weapons?",
+   "o": [
+    "Vibranium",
+    "The Tesseract",
+    "The Aether",
+    "Gamma radiation"
+   ],
+   "a": 1,
+   "why": "The cube that holds the Space Stone."
+  },
+  {
+   "q": "What does Steve promise Peggy before the crash?",
+   "o": [
+    "To come home",
+    "A dance",
+    "To find Bucky",
+    "A letter"
+   ],
+   "a": 1,
+   "why": "Saturday, at the Stork Club. He's late by about 70 years."
+  }
+ ],
+ "games": [
+  {
+   "type": "guess",
+   "title": "Who's that face?",
+   "intro": "A close, blurry look. Name them before the reveal.",
+   "items": [
+    {
+     "img": "films/captain-america-first-avenger/steve.webp",
+     "a": "Steve Rogers"
+    },
+    {
+     "img": "films/captain-america-first-avenger/erskine.webp",
+     "a": "Dr. Erskine"
+    },
+    {
+     "img": "films/captain-america-first-avenger/skull.webp",
+     "a": "Red Skull"
+    },
+    {
+     "img": "films/captain-america-first-avenger/peggy.webp",
+     "a": "Peggy Carter"
+    },
+    {
+     "img": "films/captain-america-first-avenger/bucky.webp",
+     "a": "Bucky Barnes"
+    }
+   ],
+   "pool": [
+    "Steve Rogers",
+    "Dr. Erskine",
+    "Red Skull",
+    "Peggy Carter",
+    "Bucky Barnes",
+    "Howard Stark",
+    "Colonel Phillips",
+    "Arnim Zola",
+    "Dum Dum Dugan"
+   ],
+   "win": "Spot on. You know the 1940s crew.",
+   "lose": "Some faces are harder up close."
+  },
+  {
+   "type": "match",
+   "title": "Who's who?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Peggy Carter",
+     "Agent of the Strategic Scientific Reserve"
+    ],
+    [
+     "Howard Stark",
+     "Gives Steve his round shield"
+    ],
+    [
+     "Red Skull",
+     "The leader of Hydra"
+    ],
+    [
+     "Arnim Zola",
+     "Hydra's scientist"
+    ],
+    [
+     "Bucky Barnes",
+     "Steve's best friend"
+    ],
+    [
+     "Colonel Phillips",
+     "Steve's commanding officer"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the scenes from first to last.",
+   "items": [
+    {
+     "img": "films/captain-america-first-avenger/o-reject.webp",
+     "label": "Rejected again"
+    },
+    {
+     "img": "films/captain-america-first-avenger/o-serum.webp",
+     "label": "The serum"
+    },
+    {
+     "img": "films/captain-america-first-avenger/o-stage.webp",
+     "label": "Stage shows"
+    },
+    {
+     "img": "films/captain-america-first-avenger/o-rescue.webp",
+     "label": "The rescue"
+    },
+    {
+     "img": "films/captain-america-first-avenger/o-newyork.webp",
+     "label": "Awake in New York"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  [
+   "public/doomsday/cap1/a1-m.jpg",
+   "steve.webp",
+   240,
+   [
+    0,
+    0.05,
+    0.7,
+    0.39
+   ]
+  ],
+  [
+   "public/doomsday/cap1/c2-0.jpg",
+   "erskine.webp",
+   240,
+   [
+    0.13,
+    0.05,
+    0.7,
+    0.39
+   ]
+  ],
+  [
+   "public/doomsday/cap1/d1-2.jpg",
+   "skull.webp",
+   240,
+   [
+    0.05,
+    0.15,
+    0.8,
+    0.45
+   ]
+  ],
+  [
+   "public/doomsday/cap1/e6-0.jpg",
+   "peggy.webp",
+   240,
+   [
+    0.06,
+    0.05,
+    0.377,
+    0.9
+   ]
+  ],
+  [
+   "public/doomsday/cap1/d4-c2.jpg",
+   "bucky.webp",
+   240,
+   [
+    0.55,
+    0,
+    0.45,
+    0.6
+   ]
+  ],
+  [
+   "public/doomsday/cap1/c1-3.jpg",
+   "o-reject.webp",
+   400
+  ],
+  [
+   "public/doomsday/cap1/c3-1.jpg",
+   "o-serum.webp",
+   400
+  ],
+  [
+   "public/doomsday/cap1/c4-1.jpg",
+   "o-stage.webp",
+   400
+  ],
+  [
+   "public/doomsday/cap1/d3-0.jpg",
+   "o-rescue.webp",
+   400
+  ],
+  [
+   "public/doomsday/cap1/f2-1.jpg",
+   "o-newyork.webp",
+   400
+  ]
+ ]
+}

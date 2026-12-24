@@ -1,0 +1,352 @@
+{
+ "dir": "public/doomsday/ult",
+ "src": "media-src/doomsday",
+ "h": 1080,
+ "clips": {
+  "iron-man--cave": {
+   "segs": [
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     13.4,
+     6.9
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     27.4,
+     4.2
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "iron-man--mark1": {
+   "segs": [
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     59.5,
+     3.2
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     83.7,
+     4.4
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "iron-man--tony": {
+   "segs": [
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     20.5,
+     2.5
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     25.65,
+     1.7
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     44.2,
+     4.6
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "iron-man--suit": {
+   "segs": [
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     230.7,
+     5.05
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     235.85,
+     1.8
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     237.75,
+     2.2
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "iron-man--flight": {
+   "segs": [
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     168.7,
+     2.05
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     173.4,
+     2.55
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     182.6,
+     4.5
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "iron-man--reactor": {
+   "segs": [
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     7.1,
+     6.2
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     222.95,
+     3.3
+    ],
+    [
+     "ultimate/iron-man/qaeHKoq_CLM.mp4",
+     226.35,
+     4.3
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "iron-man--press": {
+   "segs": [
+    [
+     "ultimate/iron-man/xvceps401Bk.mp4",
+     30.7,
+     3.75
+    ],
+    [
+     "ultimate/iron-man/xvceps401Bk.mp4",
+     36.7,
+     1.3
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "hulk--banner": {
+   "segs": [
+    [
+     "ultimate/hulk/DOA6svw6BAI.mp4",
+     50.95,
+     1.7
+    ],
+    [
+     "ultimate/hulk/DOA6svw6BAI.mp4",
+     64.25,
+     1.75
+    ],
+    [
+     "ultimate/hulk/DOA6svw6BAI.mp4",
+     30.3,
+     2.7
+    ]
+   ]
+  },
+  "hulk--hulk": {
+   "segs": [
+    [
+     "ultimate/hulk/DOA6svw6BAI.mp4",
+     66.05,
+     3.95
+    ],
+    [
+     "ultimate/hulk/DOA6svw6BAI.mp4",
+     70.05,
+     1.9
+    ],
+    [
+     "ultimate/hulk/DOA6svw6BAI.mp4",
+     72.75,
+     2.15
+    ]
+   ]
+  },
+  "dark-world--aether": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     123.95,
+     6.8
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     136.1,
+     1.2
+    ],
+    [
+     "ultimate/dark-world/npvJ9FTgZbM.mp4",
+     55.05,
+     1.3
+    ]
+   ],
+   "crop": "1920:800:0:140",
+   "eq": "gamma=1.35"
+  },
+  "ultron--vision": {
+   "segs": [
+    [
+     "ultimate/ultron/FypmEWNN-XI.mp4",
+     156.0,
+     1.4
+    ],
+    [
+     "ultimate/ultron/FypmEWNN-XI.mp4",
+     157.42,
+     1.45
+    ],
+    [
+     "ultimate/ultron/FypmEWNN-XI.mp4",
+     158.9,
+     1.3
+    ],
+    [
+     "ultimate/ultron/FypmEWNN-XI.mp4",
+     161.25,
+     1.5
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     7.1,
+     2.3
+    ],
+    [
+     "ultimate/ultron/FypmEWNN-XI.mp4",
+     176.6,
+     1.3
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "stones--mind": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     7.1,
+     2.3
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     18.6,
+     3.55
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "stones--time": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     37.15,
+     3.95
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     41.15,
+     7.0
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     54.99,
+     4.4
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "stones--space": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     73.65,
+     1.9
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     75.9,
+     7.25
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     95.9,
+     3.3
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "stones--power": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     221.55,
+     14.6
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     261.2,
+     10.7
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "stones--soul": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     155.97,
+     3.3
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     184.85,
+     5.2
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     218.15,
+     3.35
+    ]
+   ],
+   "crop": "1920:800:0:140"
+  },
+  "stones--reality": {
+   "segs": [
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     123.95,
+     6.8
+    ],
+    [
+     "ultimate/stones/tdS8-jWucWM.mp4",
+     136.1,
+     1.2
+    ]
+   ],
+   "crop": "1920:800:0:140",
+   "eq": "gamma=1.35"
+  },
+  "gotg--team": {
+   "segs": [
+    [
+     "ultimate/gotg/2LIQ2-PZBC8.mp4",
+     137.15,
+     3.4
+    ],
+    [
+     "ultimate/gotg/2LIQ2-PZBC8.mp4",
+     132.45,
+     1.85
+    ],
+    [
+     "ultimate/gotg/2LIQ2-PZBC8.mp4",
+     72.7,
+     1.3
+    ]
+   ],
+   "crop": "1920:816:0:132"
+  }
+ }
+}

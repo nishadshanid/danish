@@ -1,0 +1,56 @@
+[
+ {
+  "file": "clips/c00.mp4",
+  "at": 17.81,
+  "dur": 0.895,
+  "kind": "bowling"
+ },
+ {
+  "file": "clips/c01.mp4",
+  "at": 18.705,
+  "dur": 0.895,
+  "kind": "batting"
+ },
+ {
+  "file": "clips/c02.mp4",
+  "at": 21.36,
+  "dur": 0.895,
+  "kind": "catch"
+ },
+ {
+  "file": "clips/c03.mp4",
+  "at": 28.51,
+  "dur": 0.895,
+  "kind": "stumping"
+ },
+ {
+  "file": "clips/c04.mp4",
+  "at": 29.405,
+  "dur": 0.895,
+  "kind": "celebration"
+ },
+ {
+  "file": "clips/c05.mp4",
+  "at": 33.85,
+  "dur": 0.442,
+  "kind": "catch"
+ },
+ {
+  "file": "clips/c06.mp4",
+  "at": 34.293,
+  "dur": 0.442,
+  "kind": "stumps"
+ },
+ {
+  "file": "clips/c07.mp4",
+  "at": 34.735,
+  "dur": 0.442,
+  "kind": "celebration"
+ },
+ {
+  "file": "clips/c08.mp4",
+  "at": 35.177,
+  "dur": 0.442,
+  "kind": "celebration"
+ }
+]

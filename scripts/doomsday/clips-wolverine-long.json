@@ -1,0 +1,747 @@
+{
+ "dir": "public/doomsday/wolverine-long",
+ "src": "media-src/doomsday/wolverine",
+ "h": 720,
+ "clips": {
+  "war-civil": {
+   "segs": [
+    [
+     "yt-I6c23KxfNtk.mp4",
+     54,
+     2
+    ],
+    [
+     "yt-I6c23KxfNtk.mp4",
+     63,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "war-ww1": {
+   "segs": [
+    [
+     "yt-I6c23KxfNtk.mp4",
+     99,
+     1.5
+    ],
+    [
+     "yt-I6c23KxfNtk.mp4",
+     105,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "war-ww2": {
+   "segs": [
+    [
+     "yt-I6c23KxfNtk.mp4",
+     117,
+     2
+    ],
+    [
+     "yt-I6c23KxfNtk.mp4",
+     126,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "war-vietnam": {
+   "segs": [
+    [
+     "yt-I6c23KxfNtk.mp4",
+     171,
+     2
+    ],
+    [
+     "yt-I6c23KxfNtk.mp4",
+     186,
+     1.5
+    ]
+   ],
+   "min": 5
+  },
+  "brothers": {
+   "segs": [
+    [
+     "yt-I6c23KxfNtk.mp4",
+     234,
+     2.5
+    ],
+    [
+     "yt-I6c23KxfNtk.mp4",
+     207,
+     1.5
+    ]
+   ],
+   "min": 5
+  },
+  "james": {
+   "segs": [
+    [
+     "yt-t5iqIT7YqP4.mp4",
+     20,
+     2.5
+    ]
+   ],
+   "min": 5
+  },
+  "james-claws": {
+   "segs": [
+    [
+     "yt-t5iqIT7YqP4.mp4",
+     31.5,
+     2
+    ]
+   ],
+   "min": 5,
+   "eq": "gamma=1.4"
+  },
+  "tank": {
+   "segs": [
+    [
+     "yt-HhojcbPz_aY.mp4",
+     3,
+     3
+    ],
+    [
+     "yt-HhojcbPz_aY.mp4",
+     18,
+     1.5
+    ]
+   ],
+   "min": 5
+  },
+  "adamantium": {
+   "segs": [
+    [
+     "yt-HhojcbPz_aY.mp4",
+     101.8,
+     2
+    ],
+    [
+     "yt-HhojcbPz_aY.mp4",
+     114.5,
+     2.3
+    ]
+   ],
+   "min": 5
+  },
+  "roar": {
+   "segs": [
+    [
+     "yt-HhojcbPz_aY.mp4",
+     143,
+     0.6
+    ],
+    [
+     "yt-HhojcbPz_aY.mp4",
+     114.5,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "memory": {
+   "segs": [
+    [
+     "yt-BnV-1bb8xIw.mp4",
+     3,
+     3
+    ],
+    [
+     "yt-BnV-1bb8xIw.mp4",
+     21,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "mansion1": {
+   "segs": [
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     63,
+     1.5
+    ],
+    [
+     "yt-o_NIP6Liwcc.mp4",
+     66,
+     2.5
+    ]
+   ],
+   "min": 5
+  },
+  "mansion2": {
+   "segs": [
+    [
+     "yt-Vf4ZUna2y7Q.mp4",
+     112,
+     2
+    ],
+    [
+     "yt-Vf4ZUna2y7Q.mp4",
+     162,
+     1.6
+    ]
+   ],
+   "min": 5
+  },
+  "phoenix": {
+   "segs": [
+    [
+     "yt-_3rnfQohZsI.mp4",
+     12,
+     2
+    ],
+    [
+     "yt-_3rnfQohZsI.mp4",
+     36,
+     2
+    ]
+   ],
+   "min": 5,
+   "crop": "iw*0.86:ih*0.86:iw*0.07:0"
+  },
+  "jean-death": {
+   "segs": [
+    [
+     "yt-_3rnfQohZsI.mp4",
+     92,
+     2.5
+    ],
+    [
+     "yt-_3rnfQohZsI.mp4",
+     96,
+     2.5
+    ]
+   ],
+   "min": 5
+  },
+  "logan-grief": {
+   "segs": [
+    [
+     "yt-_3rnfQohZsI.mp4",
+     114,
+     3
+    ]
+   ],
+   "min": 5
+  },
+  "train": {
+   "segs": [
+    [
+     "yt-DI1yETDtvqY.mp4",
+     63,
+     2
+    ],
+    [
+     "yt-DI1yETDtvqY.mp4",
+     90,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "train2": {
+   "segs": [
+    [
+     "yt-DI1yETDtvqY.mp4",
+     117,
+     2
+    ],
+    [
+     "yt-DI1yETDtvqY.mp4",
+     135,
+     1.5
+    ]
+   ],
+   "min": 5
+  },
+  "samurai": {
+   "segs": [
+    [
+     "yt-601YfnfR6Cc.mp4",
+     57,
+     2
+    ],
+    [
+     "yt-601YfnfR6Cc.mp4",
+     99,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "sentinels": {
+   "segs": [
+    [
+     "yt--R_JbVwydoQ.mp4",
+     72,
+     2
+    ],
+    [
+     "yt--R_JbVwydoQ.mp4",
+     207,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "sentback": {
+   "segs": [
+    [
+     "yt--R_JbVwydoQ.mp4",
+     279,
+     2.5
+    ]
+   ],
+   "min": 5
+  },
+  "wake1973": {
+   "segs": [
+    [
+     "yt-RjE3yhUwz-Q.mp4",
+     9,
+     2
+    ],
+    [
+     "yt-RjE3yhUwz-Q.mp4",
+     174,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "reunion": {
+   "segs": [
+    [
+     "yt-2oN4NM8mzTM.mp4",
+     108,
+     2
+    ],
+    [
+     "yt-2oN4NM8mzTM.mp4",
+     126,
+     2
+    ],
+    [
+     "yt-2oN4NM8mzTM.mp4",
+     141,
+     2
+    ]
+   ],
+   "min": 6
+  },
+  "oldlogan": {
+   "segs": [
+    [
+     "yt-Div0iP65aZo.mp4",
+     45,
+     2.5
+    ],
+    [
+     "yt-Div0iP65aZo.mp4",
+     63,
+     2
+    ]
+   ],
+   "min": 6
+  },
+  "laura": {
+   "segs": [
+    [
+     "yt-Div0iP65aZo.mp4",
+     42,
+     2
+    ],
+    [
+     "yt-Div0iP65aZo.mp4",
+     96,
+     2.5
+    ]
+   ],
+   "min": 5
+  },
+  "forest": {
+   "segs": [
+    [
+     "yt-aVClHSiSlbI.mp4",
+     33,
+     2
+    ],
+    [
+     "yt-aVClHSiSlbI.mp4",
+     54,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "forest2": {
+   "segs": [
+    [
+     "yt-aVClHSiSlbI.mp4",
+     147,
+     2
+    ],
+    [
+     "yt-aVClHSiSlbI.mp4",
+     159,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "death": {
+   "segs": [
+    [
+     "yt-nW0_NXzaeYM.mp4",
+     0,
+     3
+    ],
+    [
+     "yt-nW0_NXzaeYM.mp4",
+     21,
+     3
+    ]
+   ],
+   "min": 6
+  },
+  "grave": {
+   "segs": [
+    [
+     "yt-nftd0FDB2KQ.mp4",
+     113,
+     6
+    ]
+   ],
+   "min": 5
+  },
+  "yellow-walk": {
+   "segs": [
+    [
+     "yt-mmwJsJANSxk.mp4",
+     6,
+     2
+    ],
+    [
+     "yt-mmwJsJANSxk.mp4",
+     24,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "yellow-mask": {
+   "segs": [
+    [
+     "yt-mmwJsJANSxk.mp4",
+     36,
+     3
+    ],
+    [
+     "yt-mmwJsJANSxk.mp4",
+     42,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "dpw-bar": {
+   "segs": [
+    [
+     "yt-73_1biulkYk.mp4",
+     6,
+     2
+    ],
+    [
+     "yt-73_1biulkYk.mp4",
+     30,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "dpw-fight": {
+   "segs": [
+    [
+     "yt-73_1biulkYk.mp4",
+     36,
+     2
+    ],
+    [
+     "yt-73_1biulkYk.mp4",
+     123,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "table": {
+   "segs": [
+    [
+     "yt-pKVeKvdwyXA.mp4",
+     135,
+     3
+    ],
+    [
+     "yt-pKVeKvdwyXA.mp4",
+     183,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "stryker-offer": {
+   "segs": [
+    [
+     "yt-LgSDQmd68B8.mp4",
+     18,
+     2.5
+    ],
+    [
+     "yt-LgSDQmd68B8.mp4",
+     84,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "victor-fight": {
+   "segs": [
+    [
+     "yt--3Z4T0d2UGo.mp4",
+     87,
+     2
+    ],
+    [
+     "yt--3Z4T0d2UGo.mp4",
+     96,
+     2
+    ]
+   ],
+   "min": 5,
+   "eq": "gamma=1.35"
+  },
+  "kayla": {
+   "segs": [
+    [
+     "yt-s7Mqx6J4XHY.mp4",
+     24,
+     2.5
+    ],
+    [
+     "yt-s7Mqx6J4XHY.mp4",
+     48,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "deathstrike": {
+   "segs": [
+    [
+     "yt-wb0N0bT0d8c.mp4",
+     66,
+     2
+    ],
+    [
+     "yt-wb0N0bT0d8c.mp4",
+     81,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "funeral": {
+   "segs": [
+    [
+     "yt-FKcrxWcSqWc.mp4",
+     12,
+     2
+    ],
+    [
+     "yt-FKcrxWcSqWc.mp4",
+     48,
+     2
+    ],
+    [
+     "yt-FKcrxWcSqWc.mp4",
+     213,
+     2
+    ]
+   ],
+   "min": 6
+  },
+  "yashida": {
+   "segs": [
+    [
+     "yt-wdeXedzhHc4.mp4",
+     24,
+     2.5
+    ],
+    [
+     "yt-wdeXedzhHc4.mp4",
+     66,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "dofp-1973": {
+   "segs": [
+    [
+     "yt-_kfzxrHjfM4.mp4",
+     9,
+     2
+    ],
+    [
+     "yt-_kfzxrHjfM4.mp4",
+     39,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "mystique-gun": {
+   "segs": [
+    [
+     "yt-_kfzxrHjfM4.mp4",
+     105,
+     2.5
+    ]
+   ],
+   "min": 5
+  },
+  "kitty": {
+   "segs": [
+    [
+     "yt-_EHBZVY7tb8.mp4",
+     51,
+     2
+    ],
+    [
+     "yt-_EHBZVY7tb8.mp4",
+     114,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "limo": {
+   "segs": [
+    [
+     "yt-pCWh64PSr-I.mp4",
+     30,
+     2
+    ],
+    [
+     "yt-pCWh64PSr-I.mp4",
+     102,
+     2
+    ]
+   ],
+   "min": 5,
+   "eq": "gamma=1.25"
+  },
+  "laura-fight": {
+   "segs": [
+    [
+     "yt-nOPUNHLQBqU.mp4",
+     45,
+     2
+    ],
+    [
+     "yt-nOPUNHLQBqU.mp4",
+     66,
+     2
+    ],
+    [
+     "yt-nOPUNHLQBqU.mp4",
+     90,
+     2
+    ]
+   ],
+   "min": 6
+  },
+  "kids": {
+   "segs": [
+    [
+     "yt-cYkibQV3cUI.mp4",
+     54,
+     2
+    ],
+    [
+     "yt-cYkibQV3cUI.mp4",
+     30,
+     2
+    ]
+   ],
+   "min": 5,
+   "crop": "iw*0.86:ih*0.86:iw*0.14:0"
+  },
+  "car-fight": {
+   "segs": [
+    [
+     "yt-EysICeTUPvs.mp4",
+     6,
+     2
+    ],
+    [
+     "yt-EysICeTUPvs.mp4",
+     168,
+     2
+    ],
+    [
+     "yt-EysICeTUPvs.mp4",
+     186,
+     1.5
+    ]
+   ],
+   "min": 6
+  },
+  "cassandra": {
+   "segs": [
+    [
+     "yt-sFdwhhr9LL8.mp4",
+     15,
+     2.5
+    ],
+    [
+     "yt-sFdwhhr9LL8.mp4",
+     51,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "timeripper": {
+   "segs": [
+    [
+     "yt-ZwwbmN8izHk.mp4",
+     72,
+     2.5
+    ],
+    [
+     "yt-ZwwbmN8izHk.mp4",
+     135,
+     2
+    ]
+   ],
+   "min": 5
+  },
+  "old-xavier": {
+   "segs": [
+    [
+     "yt-Div0iP65aZo.mp4",
+     55.3,
+     1.8
+    ]
+   ],
+   "min": 5
+  }
+ }
+}

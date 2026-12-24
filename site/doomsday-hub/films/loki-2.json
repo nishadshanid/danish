@@ -1,0 +1,132 @@
+{
+ "id": "loki-2",
+ "recap": {
+  "youtube": "",
+  "instagram": "",
+  "long": ""
+ },
+ "story": [
+  "Loki starts 'time-slipping', jumping between past, present and future without control.",
+  "The TVA's Temporal Loom, which weaves all the branching timelines, is close to overloading.",
+  "Ouroboros, or OB, the TVA's repairman, tries to fix it with Loki and Mobius.",
+  "They track down Victor Timely, an 1868 inventor and another version of He Who Remains, and bring him to the TVA.",
+  "The Loom explodes anyway. Loki learns to control time-slipping and relives the moment again and again to fix it, and fails each time.",
+  "He destroys the Loom and holds every branch of time together himself, sitting on a throne at the end of time."
+ ],
+ "matters": "Loki is now the one holding the whole multiverse together. If universes start colliding in Doomsday, his branches are what's at stake.",
+ "quiz": [
+  {
+   "q": "What weaves the TVA's timelines?",
+   "o": [
+    "Cerebro",
+    "The Temporal Loom",
+    "The Time Ripper",
+    "The Quantum Tunnel"
+   ],
+   "a": 1,
+   "why": "A huge machine that can't handle infinite branches."
+  },
+  {
+   "q": "What is Loki's time-jumping problem called?",
+   "o": [
+    "Time-slipping",
+    "Pruning",
+    "Branching",
+    "Time-drifting"
+   ],
+   "a": 0,
+   "why": "He keeps falling between timelines without warning."
+  },
+  {
+   "q": "Who is Victor Timely?",
+   "o": [
+    "A TVA judge",
+    "A variant of He Who Remains",
+    "A Loki variant",
+    "OB's assistant"
+   ],
+   "a": 1,
+   "why": "An inventor from 1868, played by Jonathan Majors."
+  },
+  {
+   "q": "Who is OB?",
+   "o": [
+    "The TVA's repairman",
+    "A Time-Keeper",
+    "Mobius's boss",
+    "A Loki variant"
+   ],
+   "a": 0,
+   "why": "Ouroboros, who wrote the TVA's handbook."
+  },
+  {
+   "q": "Where does Loki end up?",
+   "o": [
+    "Asgard",
+    "On a throne at the end of time",
+    "Back in 2012",
+    "In the Void"
+   ],
+   "a": 1,
+   "why": "Holding every branch of the multiverse."
+  }
+ ],
+ "games": [
+  {
+   "type": "match",
+   "title": "Who's who at the TVA?",
+   "intro": "Tap one on the left, then its match on the right.",
+   "pairs": [
+    [
+     "Mobius",
+     "Loki's best friend at the TVA"
+    ],
+    [
+     "Sylvie",
+     "Killed He Who Remains"
+    ],
+    [
+     "OB",
+     "Runs the TVA repair desk"
+    ],
+    [
+     "Victor Timely",
+     "An inventor from 1868"
+    ],
+    [
+     "Ravonna Renslayer",
+     "A former TVA judge"
+    ],
+    [
+     "Miss Minutes",
+     "The TVA's cartoon clock"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Put the story in order",
+   "intro": "Tap the events from first to last.",
+   "items": [
+    {
+     "label": "Loki starts time-slipping"
+    },
+    {
+     "label": "OB looks at the Loom"
+    },
+    {
+     "label": "Victor Timely is found"
+    },
+    {
+     "label": "The Loom explodes"
+    },
+    {
+     "label": "Loki learns to control time"
+    },
+    {
+     "label": "Loki takes the throne"
+    }
+   ]
+  }
+ ]
+}
