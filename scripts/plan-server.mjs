@@ -108,5 +108,5 @@ server.listen(PORT, "127.0.0.1", () => {
   const link = `http://localhost:${PORT}`;
   console.log(`Road to Doomsday plan → ${link}`);
   console.log(`Saving to GitHub (nishadshanid/dd, clone at ${REPO}); mirror in docs/doomsday-plan.json  (Ctrl+C to stop)`);
-  if (!process.argv.includes("--no-open")) exec(`xdg-open ${link}`, () => {});
+  if (!process.argv.includes("--no-open")) exec(`${process.platform === "darwin" ? "open" : "xdg-open"} ${link}`, () => {});
 });

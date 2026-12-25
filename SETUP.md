@@ -4,7 +4,17 @@ This repo is the **workshop**: everything needed to make a new video with Claude
 
 ## First time
 
-Needs Linux x86-64 with `git`, `node` 20+, `python3`, `curl`, `xz`, and Claude Code.
+Works on Linux x86-64 and on macOS (Apple silicon or Intel). Needs `git`, `node` 20+, `python3` 3.10+, `curl`, and Claude Code.
+
+**Mac, once before anything else** (the Python that ships with macOS is too old):
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"   # if Homebrew is missing
+brew install git node python@3.12 ffmpeg
+python3 -V        # must say 3.10 or newer; if not, open a new terminal
+```
+
+Then, on either system:
 
 ```bash
 git clone git@github.com:nishadshanid/danish.git Videos
@@ -19,18 +29,25 @@ claude                       # start a chat, give the script + recording
 | Step | Result | Used by |
 |---|---|---|
 | `npm ci` | `node_modules/` | Remotion renders |
-| ffmpeg 7.0.2 static | `tools/ffmpeg/` | all audio work, mastering |
+| ffmpeg (Linux: static build; Mac: links to Homebrew's) | `tools/ffmpeg/` | all audio work, mastering |
 | Python audio libraries | `tools/pylib/` | `scripts/voice/*.py` (run with `python3 -I`) |
 | deep-filter 0.5.6 | `tools/deepfilter/` | `process_voice.py --df`, `clean_take.py` |
 | yt-dlp | `tools/ytdlp/` | trailers for movie videos |
 | rembg (skipped by `--lite`) | `tools/pylib-cut/` | `scripts/thumbs/cutout.py` |
-| torch + transformers (skipped by `--lite`, about 1.7 GB) | `tools/tts-venv/` | the `clean-take` skill (Malayalam Whisper, downloaded on first use) |
+| torch + transformers (skipped by `--lite`, about 1 GB) | `tools/tts-venv/` | the `clean-take` skill (Malayalam Whisper, downloaded on first use) |
 | memory notes | `~/.claude/projects/<this folder>/memory/` | Claude's memory of past feedback |
 | `make-audio` | `public/audio/bgm-*.wav`, SFX | default music |
 
 Options: `--upscale` also fetches the RealESRGAN model for `scripts/upscale-photos.py`.
 
 The package versions are pinned in `scripts/setup/requirements-*.txt` (taken from the main machine, Python 3.12). If a pinned install fails on a different Python, the script installs current versions instead.
+
+### Mac notes
+
+- The scripts and docs call `tools/ffmpeg/ffmpeg`; on a Mac that is a link to Homebrew's ffmpeg. The setup prints a warning for any audio filter that build lacks.
+- `remotion.config.ts` picks the GPU renderer by system (`angle` on macOS, `angle-egl` on Linux). If a render shows a blank 3D scene, try `--gl=swangle`.
+- The setup was written on Linux. The Mac branch (Homebrew ffmpeg, the Mac deep-filter binary, Mac torch wheels) was checked for syntax and working download links, but first run on a real Mac is the real test: if a step fails, tell Claude the error and let it fix `scripts/setup.sh`.
+- Memory notes go to `~/.claude/projects/<folder path with dashes>/memory/`, worked out from where you cloned.
 
 ## Copy by hand (never in git)
 
