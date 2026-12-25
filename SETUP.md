@@ -47,6 +47,7 @@ The package versions are pinned in `scripts/setup/requirements-*.txt` (taken fro
 - The scripts and docs call `tools/ffmpeg/ffmpeg`; on a Mac that is a link to Homebrew's ffmpeg. The setup prints a warning for any audio filter that build lacks.
 - `remotion.config.ts` picks the GPU renderer by system (`angle` on macOS, `angle-egl` on Linux). If a render shows a blank 3D scene, try `--gl=swangle`.
 - The setup was written on Linux. The Mac branch (Homebrew ffmpeg, the Mac deep-filter binary, Mac torch wheels) was checked for syntax and working download links, but first run on a real Mac is the real test: if a step fails, tell Claude the error and let it fix `scripts/setup.sh`.
+- Checked from Linux: every pinned Python package has an Apple-silicon build for Python 3.12. On an **Intel** Mac, torch stopped at 2.2.2, so the `clean-take` environment falls back to older versions and may not work; everything else is fine there.
 - Memory notes go to `~/.claude/projects/<folder path with dashes>/memory/`, worked out from where you cloned.
 
 ## Copy by hand (never in git)
